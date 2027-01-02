@@ -173,6 +173,7 @@
   }
   .btn svg { width: 1.05em; height: 1.05em; flex: none; transition: transform var(--dur-2) var(--ease-out); }
   .btn:hover svg.arrow { transform: translateX(3px); }
+  .btn:active { transform: scale(0.97); }
 
   /* Primary: wine core with a rotating conic rim */
   .btn--primary {

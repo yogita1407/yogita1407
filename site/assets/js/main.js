@@ -274,11 +274,12 @@ function initCaseStudies() {
     const panel = document.getElementById(btn.getAttribute("aria-controls"));
     if (!panel) return;
     const label = btn.lastChild;
+    const openLabel = (label?.textContent || "Case study").trim();
     btn.addEventListener("click", () => {
       const open = btn.getAttribute("aria-expanded") !== "true";
       btn.setAttribute("aria-expanded", String(open));
       panel.classList.toggle("is-open", open);
-      label.textContent = open ? " Close case study" : " Case study";
+      label.textContent = open ? ` Close ${openLabel.toLowerCase()}` : ` ${openLabel}`;
     });
   });
 }
@@ -374,6 +375,41 @@ function initTicker() {
   });
 }
 
+/* ----------------------------------------------------------- Counters --- */
+function initCounters() {
+  const els = $$("[data-count]");
+  if (!els.length || reduceMotion.matches || !("IntersectionObserver" in window))
+    return;
+
+  const animate = (el) => {
+    const target = Number(el.dataset.count);
+    if (!Number.isFinite(target)) return;
+    const decimals = Number(el.dataset.decimals || 0);
+    const suffix = el.dataset.suffix || "";
+    const duration = 1100;
+    const start = performance.now();
+    const step = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = (target * eased).toFixed(decimals) + suffix;
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        animate(entry.target);
+        io.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.4 },
+  );
+  els.forEach((el) => io.observe(el));
+}
+
 /* --------------------------------------------------------------- Boot --- */
 initNav();
 initReveals();
@@ -381,6 +417,7 @@ initScrollFallbacks();
 initPointer();
 initCaseStudies();
 initSkills();
+initCounters();
 initCopy();
 initTicker();
 initHeatmap($("[data-heatmap]"));
