@@ -10,14 +10,20 @@
     <radialGradient id="ts-pulse"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#E5B5C7" stop-opacity=".6"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
-    .ts-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
-    .ts-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .ts-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .ts-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .ts-in { animation: ts-in 1.1s cubic-bezier(.16,1,.3,1) both; }
     .ts-d2 { animation-delay: .18s; } .ts-d3 { animation-delay: .38s; }
     .ts-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: ts-draw 1.8s cubic-bezier(.65,0,.35,1) .4s forwards; }
     @keyframes ts-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     @keyframes ts-draw { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .ts-in { animation: none; } .ts-draw { animation: none; stroke-dashoffset: 0; } }
+    @media (prefers-color-scheme: light) {
+      .ts-serif { fill: #190B12; }
+      .ts-serif tspan { fill: #941F4D; }
+      .ts-mono { fill: #6E1738; }
+      .ts-mono tspan { fill: #941F4D; }
+    }
   </style>
   <g class="ts-in"><text class="ts-mono" x="40" y="32" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">02</tspan>   SKILLS</text></g>
   <g class="ts-in ts-d2"><text class="ts-serif" x="38" y="80" font-size="42" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Technologies I work with, <tspan font-style="italic" fill="url(#ts-sheen)">and apply.</tspan></text></g>

@@ -10,14 +10,20 @@
     <radialGradient id="tpl-pulse"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#E5B5C7" stop-opacity=".6"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
-    .tpl-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
-    .tpl-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .tpl-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .tpl-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .tpl-in { animation: tpl-in 1.1s cubic-bezier(.16,1,.3,1) both; }
     .tpl-d2 { animation-delay: .18s; } .tpl-d3 { animation-delay: .38s; }
     .tpl-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: tpl-draw 1.8s cubic-bezier(.65,0,.35,1) .4s forwards; }
     @keyframes tpl-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     @keyframes tpl-draw { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .tpl-in { animation: none; } .tpl-draw { animation: none; stroke-dashoffset: 0; } }
+    @media (prefers-color-scheme: light) {
+      .tpl-serif { fill: #190B12; }
+      .tpl-serif tspan { fill: #941F4D; }
+      .tpl-mono { fill: #6E1738; }
+      .tpl-mono tspan { fill: #941F4D; }
+    }
   </style>
   <g class="tpl-in"><text class="tpl-mono" x="40" y="32" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">05</tspan>   CODING PLATFORMS</text></g>
   <g class="tpl-in tpl-d2"><text class="tpl-serif" x="38" y="80" font-size="42" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Problem solving, <tspan font-style="italic" fill="url(#tpl-sheen)">in practice.</tspan></text></g>

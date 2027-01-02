@@ -4,11 +4,13 @@
   <defs>
     <linearGradient id="ab-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
     <radialGradient id="ab-glow" cx="85%" cy="18%" r="70%"><stop offset="0" stop-color="#6E1738" stop-opacity=".55"/><stop offset="1" stop-color="#190B12" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ab-orb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#941F4D" stop-opacity=".32"/><stop offset="1" stop-color="#941F4D" stop-opacity="0"/></radialGradient>
+    <clipPath id="ab-clip"><rect width="1200" height="470" rx="20"/></clipPath>
   </defs>
   <style>
-    .ab-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
-    .ab-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-    .ab-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .ab-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .ab-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .ab-sans { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .ab-in { animation: ab-in 1s cubic-bezier(.16,1,.3,1) both; }
     .d1 { animation-delay: .1s; } .d2 { animation-delay: .26s; } .d3 { animation-delay: .42s; }
     @keyframes ab-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
@@ -17,6 +19,11 @@
 
   <rect width="1200" height="470" rx="20" fill="url(#ab-bg)"/>
   <rect width="1200" height="470" rx="20" fill="url(#ab-glow)"/>
+  <g clip-path="url(#ab-clip)">
+    <ellipse cx="260" cy="180" rx="340" ry="200" fill="url(#ab-orb)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;220 90;0 0" dur="20s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+    </ellipse>
+  </g>
   <rect x=".5" y=".5" width="1199" height="469" rx="19.5" fill="none" stroke="#D88CA8" stroke-opacity=".18"/>
 
   <!-- Top Left: Exact .about__intro prose -->

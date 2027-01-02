@@ -55,7 +55,11 @@
 <img src="assets/readme/achievements-card.svg" width="100%" alt="Leadership: Joint Secretary · Vice President · Director. Paper Presentation: Won paper presentation competitions across 5+ college symposiums, earning recognition among 200+ papers presented. Academics: CGPA 9.3, B.Tech in Information Technology (2024–2028).">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yogita1407&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E9B9CA&text_color=B7A5AE&icon_color=D88CA8&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub at a glance — yogita1407">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yogita1407&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;border_radius=16&amp;bg_color=190B12&amp;title_color=E9B9CA&amp;text_color=B7A5AE&amp;icon_color=D88CA8&amp;custom_title=GitHub%20at%20a%20glance">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=yogita1407&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;border_radius=16&amp;bg_color=FFF8FA&amp;title_color=6E1738&amp;text_color=4A2E3A&amp;icon_color=941F4D&amp;custom_title=GitHub%20at%20a%20glance">
+    <img src="https://github-readme-stats.vercel.app/api?username=yogita1407&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;border_radius=16&amp;bg_color=190B12&amp;title_color=E9B9CA&amp;text_color=B7A5AE&amp;icon_color=D88CA8&amp;custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub at a glance — yogita1407">
+  </picture>
 </p>
 
 <p align="center">

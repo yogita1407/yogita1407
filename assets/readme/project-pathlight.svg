@@ -4,12 +4,14 @@
   <defs>
     <linearGradient id="pl-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
     <radialGradient id="pl-glow" cx="22%" cy="30%" r="65%"><stop offset="0" stop-color="#941F4D" stop-opacity=".5"/><stop offset="1" stop-color="#190B12" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl-orb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#D88CA8" stop-opacity=".2"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></radialGradient>
+    <clipPath id="pl-clip"><rect width="1200" height="370" rx="20"/></clipPath>
     <linearGradient id="pl-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".45" stop-color="#D88CA8"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
   </defs>
   <style>
-    .pl-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
-    .pl-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-    .pl-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .pl-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pl-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pl-sans { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .pl-trace { stroke-dasharray: 280 2860; stroke-dashoffset: 3140; animation: pl-trace 8s linear infinite; }
     @keyframes pl-trace { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .pl-trace { display: none; } }
@@ -17,6 +19,11 @@
 
   <rect width="1200" height="370" rx="20" fill="url(#pl-bg)"/>
   <rect width="1200" height="370" rx="20" fill="url(#pl-glow)"/>
+  <g clip-path="url(#pl-clip)">
+    <ellipse cx="900" cy="180" rx="320" ry="170" fill="url(#pl-orb)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-240 40;0 0" dur="19s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+    </ellipse>
+  </g>
   <rect x=".5" y=".5" width="1199" height="369" rx="19.5" fill="none" stroke="#D88CA8" stroke-opacity=".22"/>
   <rect class="pl-trace" x=".5" y=".5" width="1199" height="369" rx="19.5" fill="none" stroke="url(#pl-trace)" stroke-width="1.6" stroke-linecap="round"/>
 

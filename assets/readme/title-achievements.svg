@@ -10,14 +10,20 @@
     <radialGradient id="tah-pulse"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#E5B5C7" stop-opacity=".6"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
-    .tah-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
-    .tah-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .tah-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .tah-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .tah-in { animation: tah-in 1.1s cubic-bezier(.16,1,.3,1) both; }
     .tah-d2 { animation-delay: .18s; } .tah-d3 { animation-delay: .38s; }
     .tah-draw { stroke-dasharray: 1200; stroke-dashoffset: 1200; animation: tah-draw 1.8s cubic-bezier(.65,0,.35,1) .4s forwards; }
     @keyframes tah-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     @keyframes tah-draw { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .tah-in { animation: none; } .tah-draw { animation: none; stroke-dashoffset: 0; } }
+    @media (prefers-color-scheme: light) {
+      .tah-serif { fill: #190B12; }
+      .tah-serif tspan { fill: #941F4D; }
+      .tah-mono { fill: #6E1738; }
+      .tah-mono tspan { fill: #941F4D; }
+    }
   </style>
   <g class="tah-in"><text class="tah-mono" x="40" y="32" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">06</tspan>   ACHIEVEMENTS</text></g>
   <g class="tah-in tah-d2"><text class="tah-serif" x="38" y="80" font-size="42" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Recognition &amp; <tspan font-style="italic" fill="url(#tah-sheen)">leadership.</tspan></text></g>

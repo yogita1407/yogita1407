@@ -155,27 +155,84 @@ function renderSVG(days) {
       <stop offset="1" stop-color="#14080E"/>
     </linearGradient>
     <radialGradient id="hm-glow-bg" cx="12%" cy="8%" r="65%">
-      <stop offset="0" stop-color="#6E1738" stop-opacity=".42"/>
+      <stop offset="0" stop-color="#6E1738" stop-opacity=".46"/>
       <stop offset="1" stop-color="#190B12" stop-opacity="0"/>
     </radialGradient>
-    <filter id="hm-glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="3.2" result="b"/>
+    <radialGradient id="hm-orb-a" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#941F4D" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#941F4D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hm-orb-b" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#D88CA8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hm-trace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6EDF0"/>
+      <stop offset=".45" stop-color="#D88CA8"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hm-line" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="1148" y2="0">
+      <stop offset="0" stop-color="#D88CA8" stop-opacity=".45"/>
+      <stop offset=".55" stop-color="#6E1738" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="hm-stat-sheen" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#F6EDF0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#E9B9CA" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#F6EDF0" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.45;1" dur="7.5s" begin="1.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="hm-grid-scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D88CA8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#D88CA8" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hm-pulse">
+      <stop offset="0" stop-color="#F6EDF0"/>
+      <stop offset=".45" stop-color="#E9B9CA" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hm-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.8" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <clipPath id="hm-clip"><rect width="1200" height="504" rx="24"/></clipPath>
+    <clipPath id="hm-grid-clip"><rect x="96" y="266" width="1060" height="140" rx="4"/></clipPath>
   </defs>
   <style>
-    .hm-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
-    .hm-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-    .hm-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .hm-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hm-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hm-sans { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .hm-fade { animation: hm-fade .9s ease both; }
+    .hm-d2 { animation-delay: .18s; }
+    .hm-d3 { animation-delay: .36s; }
+    .hm-trace { stroke-dasharray: 320 3020; stroke-dashoffset: 3340; animation: hm-trace 9s linear infinite; }
+    .hm-draw { stroke-dasharray: 1120; stroke-dashoffset: 1120; animation: hm-draw 1.8s cubic-bezier(.65,0,.35,1) .3s forwards; }
     @keyframes hm-fade { from { opacity: 0; } to { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .hm-fade { animation: none; } }
+    @keyframes hm-trace { to { stroke-dashoffset: 0; } }
+    @keyframes hm-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hm-fade { animation: none; }
+      .hm-trace, .hm-anim { display: none; }
+      .hm-draw { animation: none; stroke-dashoffset: 0; }
+    }
   </style>
 
-  <!-- Card frame matching site/index.html .heatmap -->
-  <rect width="1200" height="504" rx="24" fill="url(#hm-bg)"/>
-  <rect width="1200" height="504" rx="24" fill="url(#hm-glow-bg)"/>
-  <rect x=".5" y=".5" width="1199" height="503" rx="23.5" fill="none" stroke="#D88CA8" stroke-opacity=".18"/>
+  <g clip-path="url(#hm-clip)">
+    <!-- Card frame matching site/index.html .heatmap -->
+    <rect width="1200" height="504" rx="24" fill="url(#hm-bg)"/>
+    <rect width="1200" height="504" rx="24" fill="url(#hm-glow-bg)"/>
+    <g class="hm-anim">
+      <ellipse cx="260" cy="140" rx="340" ry="200" fill="url(#hm-orb-a)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;160 30;0 0" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      </ellipse>
+      <ellipse cx="980" cy="360" rx="320" ry="180" fill="url(#hm-orb-b)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-140 -40;0 0" dur="22s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      </ellipse>
+    </g>
+    <rect x="48" y="106" width="1104" height="106" rx="14" fill="url(#hm-stat-sheen)" class="hm-anim"/>
+    <rect x=".5" y=".5" width="1199" height="503" rx="23.5" fill="none" stroke="#D88CA8" stroke-opacity=".2"/>
+    <rect class="hm-trace" x=".5" y=".5" width="1199" height="503" rx="23.5" fill="none" stroke="url(#hm-trace)" stroke-width="1.8" stroke-linecap="round"/>
 
   <!-- Top bar: Range pill tabs + REAL DATA badge -->
   <g class="hm-fade">
@@ -219,7 +276,11 @@ function renderSVG(days) {
     </g>
   </g>
 
-  <line x1="52" y1="224" x2="1148" y2="224" stroke="#D88CA8" stroke-opacity=".16"/>
+  <path class="hm-draw" d="M52 224 H1148" stroke="url(#hm-line)" stroke-width="1"/>
+  <circle class="hm-anim" cx="52" cy="224" r="8" fill="url(#hm-pulse)" opacity="0">
+    <animate attributeName="cx" values="52;1148" dur="6.5s" begin="1.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6.5s" begin="1.8s" repeatCount="indefinite"/>
+  </circle>
 
   <!-- Month labels -->
   <g class="hm-fade">
@@ -233,12 +294,17 @@ function renderSVG(days) {
     <text x="${gridX - 12}" y="${gridY + 5 * step + 12}">Fri</text>
   </g>
 
-  <!-- Contribution grid -->
-  <g class="hm-fade">
-${cells}  </g>
+  <!-- Contribution grid with gentle light sweep -->
+  <g class="hm-fade hm-d3">
+${cells}    <g clip-path="url(#hm-grid-clip)" class="hm-anim">
+      <rect x="-180" y="266" width="180" height="140" fill="url(#hm-grid-scan)">
+        <animate attributeName="x" values="-180;1220" dur="9s" begin="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
 
   <!-- Footer readout & Legend -->
-  <g class="hm-fade">
+  <g class="hm-fade hm-d3">
     <text class="hm-sans" x="52" y="458" font-size="14" fill="#B7A5AE"><tspan font-weight="600" fill="#F6EDF0">${esc(peakText)}</tspan> · ${esc(peakLong)}</text>
     <g transform="translate(996 446)">
       <text class="hm-mono" x="0" y="11" font-size="11" fill="#B7A5AE">Less</text>
@@ -249,6 +315,7 @@ ${cells}  </g>
       <rect x="104" y="0" width="13" height="13" rx="3" fill="${HEAT[4]}"/>
       <text class="hm-mono" x="125" y="11" font-size="11" fill="#B7A5AE">More</text>
     </g>
+  </g>
   </g>
 </svg>
 `;
