@@ -17,8 +17,7 @@
 <img src="assets/readme/title-skills.svg" width="100%" alt="02 Skills — Technologies I work with, and apply.">
 <img src="assets/readme/skills-constellation.svg" width="100%" alt="Skills: 01 Programming Languages (Java, Python, C++, JavaScript, SQL); 02 Frontend (React.js, HTML5, CSS3); 03 Backend (Node.js, Express.js); 04 Databases (MySQL, MongoDB, PostgreSQL); 05 Tools & Platforms (Git, GitHub, VS Code).">
 
-<img src="assets/readme/title-education.svg" width="100%" alt="03 Education — Academic foundation in IT.">
-<img src="assets/readme/education-card.svg" width="100%" alt="B.Tech in Information Technology, Ganadipathy Tulsi's Jain Engineering College, Vellore, Tamil Nadu (2024–2028), CGPA: 9.3/10. Relevant Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks.">
+<img src="assets/readme/education-section.svg" width="100%" alt="03 Education — Academic foundation in IT. B.Tech in Information Technology, Ganadipathy Tulsi's Jain Engineering College, Vellore, Tamil Nadu (2024–2028), CGPA: 9.3 / 10. Relevant Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks.">
 
 <img src="assets/readme/title-projects.svg" width="100%" alt="04 Projects — Projects built with purpose.">
 
