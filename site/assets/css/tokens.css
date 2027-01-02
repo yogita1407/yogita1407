@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Design tokens — "Burgundy After Dark"
+   Design tokens — "Burgundy After Dark" & "Blush Editorial Light"
    ========================================================================== */
 
 @property --angle {
@@ -8,10 +8,11 @@
   initial-value: 0deg;
 }
 
-:root {
+:root,
+:root[data-theme="dark"] {
   color-scheme: dark;
 
-  /* Palette */
+  /* Core Brand Palette */
   --ink-950: #10070c;
   --ink-900: #190b12;
   --ink-850: #1f0d17;
@@ -27,15 +28,74 @@
   --line-strong: rgba(216, 140, 168, 0.32);
   --brass: #c9a27a;
 
-  /* Semantic */
+  /* Semantic Tokens */
   --bg: var(--ink-950);
   --bg-2: var(--ink-900);
   --surface: var(--ink-800);
   --text: var(--ivory);
   --text-muted: var(--muted);
   --accent: var(--rose-300);
+  --accent-soft: var(--rose-200);
   --accent-strong: var(--wine-600);
   --focus: var(--rose-200);
+
+  /* Theme-aware Surfaces & Overlays */
+  --nav-bg: rgba(16, 7, 12, 0.82);
+  --nav-bg-blur: rgba(16, 7, 12, 0.6);
+  --glass-bg: rgba(25, 11, 18, 0.72);
+  --glass-bg-blur: rgba(25, 11, 18, 0.55);
+  --ghost-bg: rgba(39, 16, 28, 0.35);
+  --ghost-bg-hover: rgba(110, 23, 56, 0.3);
+  --surface-pill: rgba(16, 7, 12, 0.6);
+  --surface-status: rgba(39, 16, 28, 0.5);
+  --surface-card: rgba(25, 11, 18, 0.6);
+  --surface-panel: linear-gradient(180deg, rgba(39, 16, 28, 0.55), rgba(25, 11, 18, 0.4));
+  --surface-honor: linear-gradient(160deg, var(--ink-850), var(--ink-950));
+  --surface-honor-hero: radial-gradient(80% 100% at 85% 0%, rgba(148, 31, 77, 0.55), transparent 60%), linear-gradient(160deg, var(--ink-800), var(--ink-950));
+  --surface-link-hover: rgba(110, 23, 56, 0.25);
+  --tag-bg: rgba(39, 16, 28, 0.6);
+  --badge-bg: rgba(216, 140, 168, 0.12);
+  --code-bg: rgba(110, 23, 56, 0.35);
+  --title-grad-start: var(--ivory);
+  --title-grad-mid: var(--rose-300);
+  --title-grad-end: var(--wine-600);
+  --hero-title-grad-start: #fdf7f9;
+  --hero-title-grad-mid: #f2adc6;
+  --hero-title-grad-end: #d88ca8;
+  --hero-status-bg: rgba(39, 16, 28, 0.72);
+  --hero-status-color: #f3e4ea;
+  --hero-lede-color: #e4d3db;
+  --hero-social-color: #dfd0d7;
+  --hero-chip-bg: rgba(24, 10, 17, 0.9);
+  --hero-chip-bg-blur: rgba(24, 10, 17, 0.82);
+  --hero-bg-wash:
+    radial-gradient(60% 50% at 78% 40%, rgba(110, 23, 56, 0.45), transparent 70%),
+    radial-gradient(40% 40% at 10% 90%, rgba(148, 31, 77, 0.18), transparent 70%),
+    radial-gradient(120% 80% at 50% 0%, var(--ink-900), var(--ink-950) 70%);
+  --hero-field-a: radial-gradient(closest-side, rgba(148, 31, 77, 0.55), transparent);
+  --hero-field-b: radial-gradient(closest-side, rgba(110, 23, 56, 0.45), transparent);
+  --hero-grid-line: rgba(216, 140, 168, 0.06);
+  --hero-spot: rgba(216, 140, 168, 0.13);
+  --contact-glow: radial-gradient(closest-side, rgba(110, 23, 56, 0.5), transparent);
+  --heatmap-bg:
+    radial-gradient(80% 120% at 100% 0%, rgba(110, 23, 56, 0.28), transparent 60%),
+    linear-gradient(180deg, var(--ink-900), var(--ink-950));
+  --vis-star-bg:
+    radial-gradient(70% 60% at 85% 0%, rgba(148, 31, 77, 0.55), transparent 70%),
+    radial-gradient(50% 50% at 0% 100%, rgba(201, 162, 122, 0.14), transparent 70%),
+    linear-gradient(180deg, var(--ink-850), var(--ink-950));
+  --vis-star-prompt: rgba(246, 237, 240, 0.08);
+  --vis-star-node: rgba(39, 16, 28, 0.7);
+  --vis-star-active: rgba(110, 23, 56, 0.75);
+  --vis-policy-bg:
+    radial-gradient(60% 80% at 30% 20%, rgba(148, 31, 77, 0.45), transparent 70%),
+    linear-gradient(135deg, var(--ink-800), var(--ink-950));
+  --vis-doc-bg: linear-gradient(180deg, #2f1422, #210d18);
+  --vis-doc-line: rgba(246, 237, 240, 0.14);
+  --cell-ring: rgba(246, 237, 240, 0.03);
+  --portrait-frame-bg: var(--ink-900);
+  --honor-stroke: rgba(216, 140, 168, 0.22);
+  --grain-opacity: 0.06;
 
   /* Heatmap scale (near-black → wine → rose) */
   --heat-0: #1c0c15;
@@ -44,10 +104,11 @@
   --heat-3: #a12556;
   --heat-4: #e09ab4;
 
-  /* Typography */
-  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --font-sans: "Geist", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  /* Typography — single unified family matching GitHub README SVGs */
+  --font-primary: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+  --font-display: var(--font-primary);
+  --font-sans: var(--font-primary);
+  --font-mono: var(--font-primary);
 
   --step--2: clamp(0.69rem, 0.66rem + 0.12vw, 0.76rem);
   --step--1: clamp(0.8rem, 0.77rem + 0.16vw, 0.89rem);
@@ -89,6 +150,91 @@
   --dur-4: 1100ms;
 
   --nav-h: 68px;
+}
+
+/* Light Theme — coordinated warm blush, soft white & deep burgundy */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #fdf6f8;
+  --bg-2: #f7eaf0;
+  --surface: #ffffff;
+  --text: #2a0c19;
+  --text-muted: #6b4554;
+  --faint: #8e6877;
+  --accent: #941f4d;
+  --accent-soft: #6e1738;
+  --accent-strong: #6e1738;
+  --focus: #941f4d;
+  --line: rgba(110, 23, 56, 0.14);
+  --line-strong: rgba(110, 23, 56, 0.28);
+
+  --nav-bg: rgba(253, 246, 248, 0.9);
+  --nav-bg-blur: rgba(253, 246, 248, 0.78);
+  --glass-bg: rgba(255, 250, 252, 0.88);
+  --glass-bg-blur: rgba(255, 250, 252, 0.76);
+  --ghost-bg: rgba(255, 255, 255, 0.72);
+  --ghost-bg-hover: rgba(148, 31, 77, 0.08);
+  --surface-pill: rgba(244, 228, 235, 0.75);
+  --surface-status: rgba(255, 255, 255, 0.78);
+  --surface-card: rgba(255, 255, 255, 0.9);
+  --surface-panel: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(249, 238, 243, 0.82));
+  --surface-honor: linear-gradient(160deg, #ffffff, #f8ecf1);
+  --surface-honor-hero: radial-gradient(80% 100% at 85% 0%, rgba(216, 140, 168, 0.28), transparent 62%), linear-gradient(160deg, #ffffff, #f5e5ec);
+  --surface-link-hover: rgba(148, 31, 77, 0.07);
+  --tag-bg: rgba(244, 228, 235, 0.75);
+  --badge-bg: rgba(148, 31, 77, 0.1);
+  --code-bg: rgba(148, 31, 77, 0.09);
+  --title-grad-start: #2a0c19;
+  --title-grad-mid: #941f4d;
+  --title-grad-end: #6e1738;
+  --hero-title-grad-start: #2a0c19;
+  --hero-title-grad-mid: #7d173f;
+  --hero-title-grad-end: #a12556;
+  --hero-status-bg: rgba(255, 255, 255, 0.92);
+  --hero-status-color: #3a1425;
+  --hero-lede-color: #4a2634;
+  --hero-social-color: #4a2634;
+  --hero-chip-bg: rgba(255, 250, 252, 0.96);
+  --hero-chip-bg-blur: rgba(255, 250, 252, 0.9);
+  --hero-bg-wash:
+    radial-gradient(60% 50% at 78% 40%, rgba(216, 140, 168, 0.28), transparent 70%),
+    radial-gradient(40% 40% at 10% 90%, rgba(148, 31, 77, 0.1), transparent 70%),
+    radial-gradient(120% 80% at 50% 0%, #fff8fa, #fdf6f8 70%);
+  --hero-field-a: radial-gradient(closest-side, rgba(216, 140, 168, 0.34), transparent);
+  --hero-field-b: radial-gradient(closest-side, rgba(148, 31, 77, 0.14), transparent);
+  --hero-grid-line: rgba(110, 23, 56, 0.06);
+  --hero-spot: rgba(216, 140, 168, 0.18);
+  --contact-glow: radial-gradient(closest-side, rgba(216, 140, 168, 0.28), transparent);
+  --heatmap-bg:
+    radial-gradient(80% 120% at 100% 0%, rgba(216, 140, 168, 0.22), transparent 60%),
+    linear-gradient(180deg, #ffffff, #f8edf1);
+  --vis-star-bg:
+    radial-gradient(70% 60% at 85% 0%, rgba(216, 140, 168, 0.3), transparent 70%),
+    radial-gradient(50% 50% at 0% 100%, rgba(201, 162, 122, 0.16), transparent 70%),
+    linear-gradient(180deg, #fff9fb, #f6e7ee);
+  --vis-star-prompt: rgba(255, 255, 255, 0.92);
+  --vis-star-node: rgba(255, 255, 255, 0.88);
+  --vis-star-active: #6e1738;
+  --vis-policy-bg:
+    radial-gradient(60% 80% at 30% 20%, rgba(216, 140, 168, 0.28), transparent 70%),
+    linear-gradient(135deg, #fff9fb, #f4e3eb);
+  --vis-doc-bg: linear-gradient(180deg, #ffffff, #f7eaef);
+  --vis-doc-line: rgba(110, 23, 56, 0.14);
+  --cell-ring: rgba(110, 23, 56, 0.08);
+  --portrait-frame-bg: #fff9fb;
+  --honor-stroke: rgba(110, 23, 56, 0.18);
+  --grain-opacity: 0.03;
+
+  --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 18px 38px -26px rgba(110, 23, 56, 0.24);
+  --shadow-2: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 34px 70px -36px rgba(110, 23, 56, 0.28);
+
+  /* Heatmap scale (soft blush → rose → deep burgundy) */
+  --heat-0: #f0dfe5;
+  --heat-1: #dfacc0;
+  --heat-2: #bf6c8c;
+  --heat-3: #941f4d;
+  --heat-4: #6e1738;
 }
 
 @media (prefers-reduced-motion: reduce) {

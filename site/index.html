@@ -12,7 +12,24 @@
       content="L Yogita — Aspiring Software Developer pursuing B.Tech in Information Technology (CGPA 9.3) at Ganadipathy Tulsi's Jain Engineering College, Vellore. Passionate about AI, ML, and Full-Stack Development."
     />
     <meta name="author" content="L Yogita" />
-    <meta name="theme-color" content="#10070C" />
+    <meta name="theme-color" content="#10070C" data-theme-color />
+    <script>
+      try {
+        var saved = localStorage.getItem("ly-theme");
+        var theme =
+          saved === "light" || saved === "dark"
+            ? saved
+            : window.matchMedia("(prefers-color-scheme: light)").matches
+              ? "light"
+              : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        document
+          .querySelector('meta[data-theme-color]')
+          ?.setAttribute("content", theme === "light" ? "#FDF6F8" : "#10070C");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
     <link rel="canonical" href="https://yogita1407.github.io/yogita1407/" />
 
     <meta property="og:type" content="profile" />
@@ -49,7 +66,7 @@
     <link
       rel="preload"
       as="image"
-      href="assets/img/yogita-portrait.jpg"
+      href="assets/img/profile.png"
       fetchpriority="high"
     />
 
@@ -57,7 +74,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,200..700,0..100,0..1;1,9..144,200..700,0..100,0..1&family=Geist:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,200..700,0..100,0..1;1,9..144,200..700,0..100,0..1&display=swap"
     />
 
     <link rel="stylesheet" href="assets/css/tokens.css" />
@@ -207,6 +224,27 @@
           d="M11.6 10.6H6.9a3.4 3.4 0 1 1 2.7-5.4l1.5-1.4A5.4 5.4 0 1 0 6.9 14h4.7v-3.4Zm.8 0V14h4.7a5.4 5.4 0 1 0-4.2-8.8l1.5 1.4a3.4 3.4 0 1 1 2.7 5.4h-4.7v-1.4Z"
         />
       </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        >
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6" />
+        </g>
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"
+        />
+      </symbol>
     </svg>
 
     <a class="skip-link" href="#main">Skip to content</a>
@@ -242,6 +280,21 @@
             <li><a href="#achievements" data-navlink>Achievements</a></li>
           </ul>
         </nav>
+
+        <button
+          class="theme-toggle"
+          type="button"
+          data-theme-toggle
+          aria-label="Switch to light theme"
+          aria-pressed="false"
+        >
+          <svg class="icon theme-toggle__sun" aria-hidden="true">
+            <use href="#i-sun" />
+          </svg>
+          <svg class="icon theme-toggle__moon" aria-hidden="true">
+            <use href="#i-moon" />
+          </svg>
+        </button>
 
         <a class="btn btn--ghost btn--small nav__cta" href="resume.html"
           >Resume</a
@@ -360,7 +413,6 @@
             </p>
 
             <h1 class="hero__title" id="hero-title">
-              <span class="line-mask"><span style="--d: 0"></span></span>
               <span class="line-mask"
                 ><span style="--d: 1" class="italic"
                   >L Yogita<span class="hero__period"></span></span
@@ -368,7 +420,7 @@
             </h1>
 
             <p class="hero__lede" data-reveal style="--d: 5">
-              Aspiring <em>Software Developer · </em><em>AI Engineer</em>,
+              Aspiring <em>Software Developer</em> · <em>AI Engineer</em>,
               developing intelligent applications, automating processes, and
               solving real-world problems.
             </p>
@@ -447,40 +499,47 @@
 
           <figure class="portrait" data-tilt>
             <div class="portrait__frame">
+              <div class="portrait__glow" aria-hidden="true"></div>
+              <div class="portrait__arch" aria-hidden="true">
+                <svg class="portrait__rings" viewBox="0 0 520 580" fill="none">
+                  <defs>
+                    <linearGradient id="pr-ring-grad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="currentColor" stop-opacity="0.55" />
+                      <stop offset="1" stop-color="currentColor" stop-opacity="0.06" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="260" cy="276" r="228" stroke="url(#pr-ring-grad)" stroke-width="1" />
+                  <circle class="portrait__ring-spin" cx="260" cy="276" r="196" stroke="currentColor" stroke-opacity="0.24" stroke-dasharray="3 9" />
+                  <circle cx="260" cy="276" r="164" stroke="currentColor" stroke-opacity="0.14" />
+                  <circle cx="488" cy="276" r="4" fill="currentColor" opacity="0.85" />
+                  <circle cx="260" cy="112" r="2.5" fill="currentColor" opacity="0.55" />
+                </svg>
+                <span class="portrait__monogram">LY</span>
+              </div>
               <div class="portrait__photo">
                 <img
-                  src="assets/img/yogita-portrait.jpg"
+                  src="assets/img/profile.png"
                   alt="Portrait of L Yogita"
+                  width="900"
+                  height="1125"
                   fetchpriority="high"
                   decoding="async"
+                  onerror="this.onerror=null;this.src='../profile.png';"
                 />
               </div>
-              <span
-                class="portrait__corner portrait__corner--tl"
-                aria-hidden="true"
-              ></span>
-              <span
-                class="portrait__corner portrait__corner--br"
-                aria-hidden="true"
-              ></span>
+            </div>
+            <div class="portrait__chips">
+              <p class="portrait__chip portrait__chip--a glass">
+                <span class="mono">Symposiums</span><b>5+ Paper Wins</b>
+              </p>
+              <p class="portrait__chip portrait__chip--b glass">
+                <span class="mono">Leadership</span>
+                <b>Joint Secretary, Vice President &amp; Director</b>
+              </p>
             </div>
             <figcaption class="portrait__meta">
-              <span class="mono"></span>
               <span class="mono">B.Tech IT · CGPA 9.3</span>
             </figcaption>
-            <p
-              class="portrait__chip portrait__chip--a glass"
-              aria-hidden="true"
-            >
-              <span class="mono">Symposiums</span><b>5+ Paper Wins</b>
-            </p>
-            <p
-              class="portrait__chip portrait__chip--b glass"
-              aria-hidden="true"
-            >
-              <span class="mono">Leadership</span
-              ><b>Joint Secretary, Vice President &amp; Director</b>
-            </p>
           </figure>
         </div>
 
