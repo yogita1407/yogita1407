@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 504" width="1200" height="504" role="img" aria-labelledby="hm-title hm-desc">
+  <title id="hm-title">GitHub contributions for @yogita1407</title>
+  <desc id="hm-desc">3 contributions from 28 Dec 2025 to 2 Jan 2027: 1 active day of 371, longest streak 1 consecutive day, busiest day 3 (2 Jan 2027). Source: public GitHub contribution calendar for @yogita1407.</desc>
+  <defs>
+    <linearGradient id="hm-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#270D19"/>
+      <stop offset=".55" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#14080E"/>
+    </linearGradient>
+    <radialGradient id="hm-glow-bg" cx="12%" cy="8%" r="65%">
+      <stop offset="0" stop-color="#6E1738" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#190B12" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hm-empty-cells" x="96" y="266" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0.5" y="0.5" width="15" height="15" rx="3.2" fill="#1C0C15" stroke="#F6EDF0" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="hm-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .hm-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hm-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .hm-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .hm-fade { animation: hm-fade .9s ease both; }
+    @keyframes hm-fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .hm-fade { animation: none; } }
+  </style>
+
+  <!-- Card frame matching site/index.html .heatmap -->
+  <rect width="1200" height="504" rx="24" fill="url(#hm-bg)"/>
+  <rect width="1200" height="504" rx="24" fill="url(#hm-glow-bg)"/>
+  <rect x=".5" y=".5" width="1199" height="503" rx="23.5" fill="none" stroke="#D88CA8" stroke-opacity=".18"/>
+
+  <!-- Top bar: Range pill tabs + REAL DATA badge -->
+  <g class="hm-fade">
+    <g transform="translate(52 44)">
+      <rect width="268" height="44" rx="22" fill="#10070C" fill-opacity=".68" stroke="#D88CA8" stroke-opacity=".18"/>
+      <rect x="4" y="4" width="88" height="36" rx="18" fill="#6E1738"/>
+      <text class="hm-sans" x="48" y="27" text-anchor="middle" font-size="13.5" font-weight="500" fill="#F6EDF0">Full year</text>
+      <text class="hm-sans" x="136" y="27" text-anchor="middle" font-size="13.5" fill="#B7A5AE">6 months</text>
+      <text class="hm-sans" x="220" y="27" text-anchor="middle" font-size="13.5" fill="#B7A5AE">90 days</text>
+    </g>
+
+    <g transform="translate(885 50)">
+      <rect x="0" y="-12" width="76" height="20" rx="4" fill="#D88CA8" fill-opacity=".14"/>
+      <text class="hm-mono" x="38" y="2" text-anchor="middle" font-size="9.5" letter-spacing="1.2" fill="#E9B9CA">REAL DATA</text>
+      <text class="hm-mono" x="86" y="2" font-size="11.5" fill="#B7A5AE">Public GitHub calendar for</text>
+      <text class="hm-mono" x="263" y="22" text-anchor="end" font-size="11.5" fill="#E9B9CA">@yogita1407<tspan fill="#B7A5AE"> · snapshot 2 Jan 2027</tspan></text>
+    </g>
+  </g>
+
+  <!-- 4-column Stats Row -->
+  <g class="hm-fade">
+    <g transform="translate(52 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">CONTRIBUTIONS</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">3</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">28 Dec 2025 – 2 Jan 2027</text>
+    </g>
+    <g transform="translate(332 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">ACTIVE DAYS</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">1</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">of 371 days</text>
+    </g>
+    <g transform="translate(600 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">LONGEST STREAK</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">1</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">consecutive days</text>
+    </g>
+    <g transform="translate(868 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">BUSIEST DAY</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">3</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">2 Jan 2027</text>
+    </g>
+  </g>
+
+  <line x1="52" y1="224" x2="1148" y2="224" stroke="#D88CA8" stroke-opacity=".16"/>
+
+  <!-- Month labels aligned to exact column starts -->
+  <g class="hm-fade hm-mono" font-size="11" fill="#B7A5AE">
+    <text x="96" y="252">Jan</text>
+    <text x="196" y="252">Feb</text>
+    <text x="276" y="252">Mar</text>
+    <text x="356" y="252">Apr</text>
+    <text x="436" y="252">May</text>
+    <text x="536" y="252">Jun</text>
+    <text x="616" y="252">Jul</text>
+    <text x="696" y="252">Aug</text>
+    <text x="796" y="252">Sept</text>
+    <text x="876" y="252">Oct</text>
+    <text x="976" y="252">Nov</text>
+    <text x="1056" y="252">Dec</text>
+    <text x="1136" y="252">Jan</text>
+  </g>
+
+  <!-- Weekday labels -->
+  <g class="hm-mono" font-size="10.5" fill="#B7A5AE" text-anchor="end">
+    <text x="84" y="298">Mon</text>
+    <text x="84" y="338">Wed</text>
+    <text x="84" y="378">Fri</text>
+  </g>
+
+  <!-- Exact 53x7 contribution grid (371 days: 28 Dec 2025 – 2 Jan 2027) -->
+  <g class="hm-fade">
+    <rect x="96" y="266" width="1060" height="140" fill="url(#hm-empty-cells)"/>
+    <!-- Real active day: Saturday, 2 January 2027 — 3 contributions (level 4) -->
+    <rect x="1136" y="386" width="16" height="16" rx="3.5" fill="#E09AB4" filter="url(#hm-glow)">
+      <title>3 contributions · Saturday, 2 January 2027</title>
+    </rect>
+  </g>
+
+  <!-- Footer readout & Legend -->
+  <g class="hm-fade">
+    <text class="hm-sans" x="52" y="458" font-size="14" fill="#B7A5AE"><tspan font-weight="600" fill="#F6EDF0">3 contributions</tspan> · Saturday, 2 January 2027</text>
+    <g transform="translate(996 446)">
+      <text class="hm-mono" x="0" y="11" font-size="11" fill="#B7A5AE">Less</text>
+      <rect x="36" y="0" width="13" height="13" rx="3" fill="#1C0C15" stroke="#F6EDF0" stroke-opacity=".08"/>
+      <rect x="53" y="0" width="13" height="13" rx="3" fill="#45122A"/>
+      <rect x="70" y="0" width="13" height="13" rx="3" fill="#6E1738"/>
+      <rect x="87" y="0" width="13" height="13" rx="3" fill="#A12556"/>
+      <rect x="104" y="0" width="13" height="13" rx="3" fill="#E09AB4"/>
+      <text class="hm-mono" x="125" y="11" font-size="11" fill="#B7A5AE">More</text>
+    </g>
+  </g>
+</svg>

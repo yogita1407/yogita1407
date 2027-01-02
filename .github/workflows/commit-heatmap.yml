@@ -1,0 +1,40 @@
+name: Update commit heatmap SVG
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate-commit-heatmap.mjs"
+      - ".github/workflows/commit-heatmap.yml"
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate real burgundy commit heatmap SVG
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-commit-heatmap.mjs
+
+      - name: Commit updated SVG
+        run: |
+          if [ -n "$(git status --porcelain assets/readme/github-commit-heatmap.svg)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/readme/github-commit-heatmap.svg
+            git commit -m "chore: refresh GitHub commit heatmap SVG"
+            git push
+          fi

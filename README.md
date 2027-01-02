@@ -55,11 +55,13 @@
 <img src="assets/readme/achievements-card.svg" width="100%" alt="Leadership: Joint Secretary · Vice President · Director. Paper Presentation: Won paper presentation competitions across 5+ college symposiums, earning recognition among 200+ papers presented. Academics: CGPA 9.3, B.Tech in Information Technology (2024–2028).">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yogita1407&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E9B9CA&text_color=B7A5AE&icon_color=D88CA8&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub stats for yogita1407">
+  <img src="https://github-readme-stats.vercel.app/api?username=yogita1407&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=190B12&title_color=E9B9CA&text_color=B7A5AE&icon_color=D88CA8&custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub at a glance — yogita1407">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yogita1407/yogita1407/main/dist/github-jet.svg" alt="GitHub jet heatmap for yogita1407">
+  <a href="https://github.com/yogita1407">
+    <img src="assets/readme/github-commit-heatmap.svg" width="100%" alt="GitHub commit activity heatmap for yogita1407">
+  </a>
 </p>
 
 <a href="https://yogita1407.github.io/yogita1407/">

@@ -1,0 +1,277 @@
+#!/usr/bin/env node
+/**
+ * Generates assets/readme/github-commit-heatmap.svg from a GitHub user's
+ * REAL public contribution calendar — matching site/index.html's #activity
+ * (.heatmap) card design and tokens.css palette pixel-for-pixel.
+ *
+ * Env:
+ *   GH_USERNAME  (default: yogita1407)
+ *   GH_TOKEN     (optional; uses public calendar fallback when omitted)
+ *   OUTPUT_PATH  (default: assets/readme/github-commit-heatmap.svg)
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+
+const LOGIN = process.env.GH_USERNAME || "yogita1407";
+const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
+const OUTPUT = process.env.OUTPUT_PATH || "assets/readme/github-commit-heatmap.svg";
+
+const HEAT = ["#1C0C15", "#45122A", "#6E1738", "#A12556", "#E09AB4"];
+const MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+const fmtShort = (iso) => {
+  const d = new Date(`${iso}T00:00:00Z`);
+  return `${d.getUTCDate()} ${MONTHS_SHORT[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+};
+const fmtLong = (iso) => {
+  const d = new Date(`${iso}T00:00:00Z`);
+  return `${WEEKDAYS[d.getUTCDay()]}, ${d.getUTCDate()} ${MONTHS_LONG[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+};
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+async function viaGraphQL() {
+  const query = `query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount contributionLevel}}}}}}`;
+  const res = await fetch("https://api.github.com/graphql", {
+    method: "POST",
+    headers: { Authorization: `bearer ${TOKEN}`, "Content-Type": "application/json" },
+    body: JSON.stringify({ query, variables: { login: LOGIN } }),
+  });
+  if (!res.ok) throw new Error(`GraphQL ${res.status}`);
+  const json = await res.json();
+  if (json.errors) throw new Error(JSON.stringify(json.errors));
+  const levels = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
+  return json.data.user.contributionsCollection.contributionCalendar.weeks.flatMap((w) =>
+    w.contributionDays.map((d) => ({
+      date: d.date,
+      count: d.contributionCount,
+      level: levels[d.contributionLevel] ?? 0,
+    }))
+  );
+}
+
+async function viaPublicCalendar() {
+  const res = await fetch(`https://github.com/users/${LOGIN}/contributions`, {
+    headers: { "User-Agent": "portfolio-commit-heatmap" },
+  });
+  if (!res.ok) throw new Error(`Calendar ${res.status}`);
+  const html = await res.text();
+  const counts = new Map();
+  for (const m of html.matchAll(/<tool-tip[^>]*\bfor="([^"]+)"[^>]*>([^<]*)</g)) {
+    const n = m[2].trim().match(/^(\d+)\s+contribution/);
+    counts.set(m[1], n ? Number(n[1]) : 0);
+  }
+  const days = [];
+  for (const m of html.matchAll(/<td[^>]*class="ContributionCalendar-day"[^>]*>/g)) {
+    const tag = m[0];
+    const date = tag.match(/data-date="([^"]+)"/)?.[1];
+    const id = tag.match(/\bid="([^"]+)"/)?.[1];
+    const level = Number(tag.match(/data-level="(\d)"/)?.[1] ?? 0);
+    if (date) days.push({ date, count: counts.get(id) ?? 0, level });
+  }
+  if (days.length === 0) throw new Error("No contribution days parsed");
+  return days.sort((a, b) => a.date.localeCompare(b.date));
+}
+
+function computeStats(days) {
+  let total = 0, active = 0, run = 0, best = 0, peak = null;
+  for (const d of days) {
+    total += d.count;
+    if (d.count > 0) {
+      active++;
+      run++;
+      best = Math.max(best, run);
+      if (!peak || d.count > peak.count) peak = d;
+    } else {
+      run = 0;
+    }
+  }
+  return { total, active, best, peak };
+}
+
+function renderSVG(days) {
+  const stats = computeStats(days);
+  const firstDate = days[0].date;
+  const lastDate = days[days.length - 1].date;
+  const rangeLabel = `${fmtShort(firstDate)} – ${fmtShort(lastDate)}`;
+  const snapLabel = fmtShort(lastDate);
+  const peakValue = stats.peak ? stats.peak.count.toLocaleString("en-GB") : "0";
+  const peakShort = stats.peak ? fmtShort(stats.peak.date) : "—";
+  const peakLong = stats.peak ? fmtLong(stats.peak.date) : "No contributions yet";
+  const peakText = stats.peak
+    ? `${stats.peak.count.toLocaleString("en-GB")} contribution${stats.peak.count === 1 ? "" : "s"}`
+    : "No contributions";
+
+  const startDow = new Date(`${firstDate}T00:00:00Z`).getUTCDay();
+  const padded = Array.from({ length: startDow }, () => null).concat(days);
+  const weeks = [];
+  for (let i = 0; i < padded.length; i += 7) weeks.push(padded.slice(i, i + 7));
+
+  const cell = 16;
+  const gap = 4;
+  const step = cell + gap;
+  const totalW = weeks.length * step - gap;
+  const gridX = Math.max(96, 1152 - totalW);
+  const gridY = 266;
+
+  let monthLabels = "";
+  let lastMonth = -1;
+  let lastCol = -99;
+  weeks.forEach((w, col) => {
+    const firstOfMonth = w.find((d) => d && d.date.endsWith("-01")) || (col === 0 ? w.find(Boolean) : null);
+    if (!firstOfMonth) return;
+    const m = new Date(`${firstOfMonth.date}T00:00:00Z`).getUTCMonth();
+    if (m === lastMonth || col - lastCol < 2) return;
+    const lbl = m === 8 ? "Sept" : MONTHS_SHORT[m];
+    monthLabels += `<text class="hm-mono" x="${gridX + col * step}" y="${gridY - 14}" font-size="11" fill="#B7A5AE">${lbl}</text>\n    `;
+    lastMonth = m;
+    lastCol = col;
+  });
+
+  let cells = "";
+  weeks.forEach((w, col) => {
+    w.forEach((d, row) => {
+      if (!d) return;
+      const x = gridX + col * step;
+      const y = gridY + row * step;
+      const lvl = Math.max(0, Math.min(4, d.level || 0));
+      const color = HEAT[lvl];
+      const stroke = lvl === 0 ? ` stroke="#F6EDF0" stroke-opacity=".06" stroke-width="1"` : "";
+      const glow = lvl === 4 ? ` filter="url(#hm-glow)"` : "";
+      const label = `${d.count} contribution${d.count === 1 ? "" : "s"} · ${fmtLong(d.date)}`;
+      cells += `    <rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3.5" fill="${color}"${stroke}${glow}><title>${esc(label)}</title></rect>\n`;
+    });
+  });
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 504" width="1200" height="504" role="img" aria-labelledby="hm-title hm-desc">
+  <title id="hm-title">GitHub contributions for @${esc(LOGIN)}</title>
+  <desc id="hm-desc">${stats.total} contributions from ${fmtShort(firstDate)} to ${fmtShort(lastDate)}: ${stats.active} active days of ${days.length}, longest streak ${stats.best} days, busiest day ${peakValue} (${peakShort}). Source: public GitHub contribution calendar for @${esc(LOGIN)}.</desc>
+  <defs>
+    <linearGradient id="hm-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#270D19"/>
+      <stop offset=".55" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#14080E"/>
+    </linearGradient>
+    <radialGradient id="hm-glow-bg" cx="12%" cy="8%" r="65%">
+      <stop offset="0" stop-color="#6E1738" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#190B12" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hm-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .hm-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hm-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .hm-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .hm-fade { animation: hm-fade .9s ease both; }
+    @keyframes hm-fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .hm-fade { animation: none; } }
+  </style>
+
+  <!-- Card frame matching site/index.html .heatmap -->
+  <rect width="1200" height="504" rx="24" fill="url(#hm-bg)"/>
+  <rect width="1200" height="504" rx="24" fill="url(#hm-glow-bg)"/>
+  <rect x=".5" y=".5" width="1199" height="503" rx="23.5" fill="none" stroke="#D88CA8" stroke-opacity=".18"/>
+
+  <!-- Top bar: Range pill tabs + REAL DATA badge -->
+  <g class="hm-fade">
+    <g transform="translate(52 44)">
+      <rect width="268" height="44" rx="22" fill="#10070C" fill-opacity=".68" stroke="#D88CA8" stroke-opacity=".18"/>
+      <rect x="4" y="4" width="88" height="36" rx="18" fill="#6E1738"/>
+      <text class="hm-sans" x="48" y="27" text-anchor="middle" font-size="13.5" font-weight="500" fill="#F6EDF0">Full year</text>
+      <text class="hm-sans" x="136" y="27" text-anchor="middle" font-size="13.5" fill="#B7A5AE">6 months</text>
+      <text class="hm-sans" x="220" y="27" text-anchor="middle" font-size="13.5" fill="#B7A5AE">90 days</text>
+    </g>
+
+    <g transform="translate(885 50)">
+      <rect x="0" y="-12" width="76" height="20" rx="4" fill="#D88CA8" fill-opacity=".14"/>
+      <text class="hm-mono" x="38" y="2" text-anchor="middle" font-size="9.5" letter-spacing="1.2" fill="#E9B9CA">REAL DATA</text>
+      <text class="hm-mono" x="86" y="2" font-size="11.5" fill="#B7A5AE">Public GitHub calendar for</text>
+      <text class="hm-mono" x="263" y="22" text-anchor="end" font-size="11.5" fill="#E9B9CA">@${esc(LOGIN)}<tspan fill="#B7A5AE"> · snapshot ${esc(snapLabel)}</tspan></text>
+    </g>
+  </g>
+
+  <!-- 4-column Stats Row -->
+  <g class="hm-fade">
+    <g transform="translate(52 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">CONTRIBUTIONS</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">${stats.total.toLocaleString("en-GB")}</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">${esc(rangeLabel)}</text>
+    </g>
+    <g transform="translate(332 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">ACTIVE DAYS</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">${stats.active.toLocaleString("en-GB")}</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">of ${days.length} days</text>
+    </g>
+    <g transform="translate(600 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">LONGEST STREAK</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">${stats.best}</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">consecutive days</text>
+    </g>
+    <g transform="translate(868 132)">
+      <text class="hm-mono" x="0" y="0" font-size="10.5" letter-spacing="1.8" fill="#B7A5AE">BUSIEST DAY</text>
+      <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#F6EDF0">${peakValue}</text>
+      <text class="hm-mono" x="0" y="70" font-size="11.5" fill="#B7A5AE">${esc(peakShort)}</text>
+    </g>
+  </g>
+
+  <line x1="52" y1="224" x2="1148" y2="224" stroke="#D88CA8" stroke-opacity=".16"/>
+
+  <!-- Month labels -->
+  <g class="hm-fade">
+    ${monthLabels}
+  </g>
+
+  <!-- Weekday labels -->
+  <g class="hm-mono" font-size="10.5" fill="#B7A5AE" text-anchor="end">
+    <text x="${gridX - 12}" y="${gridY + 1 * step + 12}">Mon</text>
+    <text x="${gridX - 12}" y="${gridY + 3 * step + 12}">Wed</text>
+    <text x="${gridX - 12}" y="${gridY + 5 * step + 12}">Fri</text>
+  </g>
+
+  <!-- Contribution grid -->
+  <g class="hm-fade">
+${cells}  </g>
+
+  <!-- Footer readout & Legend -->
+  <g class="hm-fade">
+    <text class="hm-sans" x="52" y="458" font-size="14" fill="#B7A5AE"><tspan font-weight="600" fill="#F6EDF0">${esc(peakText)}</tspan> · ${esc(peakLong)}</text>
+    <g transform="translate(996 446)">
+      <text class="hm-mono" x="0" y="11" font-size="11" fill="#B7A5AE">Less</text>
+      <rect x="36" y="0" width="13" height="13" rx="3" fill="${HEAT[0]}" stroke="#F6EDF0" stroke-opacity=".08"/>
+      <rect x="53" y="0" width="13" height="13" rx="3" fill="${HEAT[1]}"/>
+      <rect x="70" y="0" width="13" height="13" rx="3" fill="${HEAT[2]}"/>
+      <rect x="87" y="0" width="13" height="13" rx="3" fill="${HEAT[3]}"/>
+      <rect x="104" y="0" width="13" height="13" rx="3" fill="${HEAT[4]}"/>
+      <text class="hm-mono" x="125" y="11" font-size="11" fill="#B7A5AE">More</text>
+    </g>
+  </g>
+</svg>
+`;
+}
+
+async function main() {
+  let days;
+  try {
+    if (!TOKEN) throw new Error("no token");
+    days = await viaGraphQL();
+  } catch (err) {
+    if (TOKEN) console.warn(`GraphQL failed (${err.message}); falling back to public calendar`);
+    days = await viaPublicCalendar();
+  }
+  const svg = renderSVG(days);
+  const out = path.resolve(OUTPUT);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, svg, "utf8");
+  const total = days.reduce((s, d) => s + d.count, 0);
+  console.log(`Wrote ${days.length} days (${total} contributions) → ${OUTPUT}`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
