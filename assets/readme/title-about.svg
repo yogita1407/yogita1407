@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" role="img" aria-label="01 About: Building intelligent applications.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="01 About: Building intelligent applications — from ideas to real-world solutions.">
   <defs>
     <linearGradient id="ta-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0">
-      <stop offset="0" stop-color="#C77B9B"/><stop offset=".6" stop-color="#701A3D"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+      <stop offset="0" stop-color="#D88CA8"/><stop offset=".6" stop-color="#6E1738"/><stop offset="1" stop-color="#6E1738" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ta-sheen" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
-      <stop offset="0" stop-color="#E5B5C7"/><stop offset=".5" stop-color="#F6EDF0"/><stop offset="1" stop-color="#E5B5C7"/>
+      <stop offset="0" stop-color="#E9B9CA"/><stop offset=".5" stop-color="#F6EDF0"/><stop offset="1" stop-color="#E9B9CA"/>
       <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.4;1" dur="7s" begin="1.5s" repeatCount="indefinite"/>
     </linearGradient>
-    <radialGradient id="ta-pulse"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#E5B5C7" stop-opacity=".6"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ta-pulse"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#E9B9CA" stop-opacity=".6"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></radialGradient>
   </defs>
   <style>
     .ta-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
@@ -19,11 +19,11 @@
     @keyframes ta-draw { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .ta-in { animation: none; } .ta-draw { animation: none; stroke-dashoffset: 0; } }
   </style>
-  <g class="ta-in"><text class="ta-mono" x="40" y="32" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">01</tspan>   ABOUT</text></g>
-  <g class="ta-in ta-d2"><text class="ta-serif" x="38" y="80" font-size="42" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Building intelligent <tspan font-style="italic" fill="url(#ta-sheen)">applications.</tspan></text></g>
-  <g class="ta-in ta-d3"><text class="ta-mono" x="1160" y="32" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#B6A3AC">WHO I AM</text></g>
-  <path class="ta-draw" d="M40 100 H1160" stroke="url(#ta-line)" stroke-width="1"/>
-  <circle cx="40" cy="100" r="7" fill="url(#ta-pulse)" opacity="0">
+  <g class="ta-in"><text class="ta-mono" x="40" y="30" font-size="12" letter-spacing="3" fill="#B7A5AE"><tspan fill="#D88CA8" font-weight="500">01</tspan>   ABOUT</text></g>
+  <g class="ta-in ta-d2"><text class="ta-serif" x="38" y="76" font-size="36" font-weight="300" letter-spacing="-0.8" fill="#F6EDF0">Building intelligent applications — from <tspan font-style="italic" fill="url(#ta-sheen)">ideas</tspan> to real-world solutions.</text></g>
+  <g class="ta-in ta-d3"><text class="ta-mono" x="1160" y="30" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#B7A5AE">WHO I AM</text></g>
+  <path class="ta-draw" d="M40 108 H1160" stroke="url(#ta-line)" stroke-width="1"/>
+  <circle cx="40" cy="108" r="7" fill="url(#ta-pulse)" opacity="0">
     <animate attributeName="cx" values="40;1160" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
     <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2s" repeatCount="indefinite"/>
   </circle>

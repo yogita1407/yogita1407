@@ -1,80 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="pl-title pl-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="pl-title pl-desc">
   <title id="pl-title">Pathlight — AI-Powered Personalized DSA Learning Platform</title>
-  <desc id="pl-desc">Developed an AI-driven DSA learning platform that generates personalized learning roadmaps based on users' career goals, knowledge levels, and preferred programming languages. Tech Stack: React.js, JavaScript, Node.js, Express.js, SQLite, REST APIs, AI/LLM Integration, LeetCode API.</desc>
+  <desc id="pl-desc">Developed an AI-driven DSA learning platform that generates personalized learning roadmaps based on users' career goals, knowledge levels, and preferred programming languages.</desc>
   <defs>
     <linearGradient id="pl-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
-    <radialGradient id="pl-glow" cx="22%" cy="30%" r="65%"><stop offset="0" stop-color="#941F4D" stop-opacity=".55"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
-    <linearGradient id="pl-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".45" stop-color="#E5B5C7"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></linearGradient>
+    <radialGradient id="pl-glow" cx="22%" cy="30%" r="65%"><stop offset="0" stop-color="#941F4D" stop-opacity=".5"/><stop offset="1" stop-color="#190B12" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pl-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".45" stop-color="#D88CA8"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
   </defs>
   <style>
     .pl-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .pl-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
     .pl-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .pl-trace { stroke-dasharray: 280 2820; stroke-dashoffset: 3100; animation: pl-trace 8s linear infinite; }
+    .pl-trace { stroke-dasharray: 280 2860; stroke-dashoffset: 3140; animation: pl-trace 8s linear infinite; }
     @keyframes pl-trace { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .pl-trace { display: none; } }
   </style>
 
-  <rect width="1200" height="350" rx="20" fill="url(#pl-bg)"/>
-  <rect width="1200" height="350" rx="20" fill="url(#pl-glow)"/>
-  <rect x=".5" y=".5" width="1199" height="349" rx="19.5" fill="none" stroke="#C77B9B" stroke-opacity=".24"/>
-  <rect class="pl-trace" x=".5" y=".5" width="1199" height="349" rx="19.5" fill="none" stroke="url(#pl-trace)" stroke-width="1.6" stroke-linecap="round"/>
+  <rect width="1200" height="370" rx="20" fill="url(#pl-bg)"/>
+  <rect width="1200" height="370" rx="20" fill="url(#pl-glow)"/>
+  <rect x=".5" y=".5" width="1199" height="369" rx="19.5" fill="none" stroke="#D88CA8" stroke-opacity=".22"/>
+  <rect class="pl-trace" x=".5" y=".5" width="1199" height="369" rx="19.5" fill="none" stroke="url(#pl-trace)" stroke-width="1.6" stroke-linecap="round"/>
 
-  <!-- Left: 5-stage visual mirroring .vis-star in index.html -->
+  <!-- Left: exact .vis-star visual from site/index.html -->
   <g transform="translate(36 36)">
-    <rect width="460" height="278" rx="16" fill="#10070C" stroke="#C77B9B" stroke-opacity=".28"/>
-    <rect x="28" y="34" width="290" height="36" rx="10" fill="#27101C" stroke="#C77B9B" stroke-opacity=".24"/>
-    <text class="pl-mono" x="44" y="57" font-size="11.5" fill="#F6EDF0">“personalized DSA roadmap · Java”</text>
+    <rect width="460" height="298" rx="16" fill="#10070C" stroke="#D88CA8" stroke-opacity=".26"/>
+    <rect x="28" y="38" width="234" height="36" rx="10" fill="#27101C" stroke="#D88CA8" stroke-opacity=".22"/>
+    <text class="pl-mono" x="44" y="61" font-size="11.5" fill="#F6EDF0">“personalized DSA tutor”</text>
 
-    <!-- 5 pipeline steps -->
-    <g transform="translate(28 112)" class="pl-mono" font-size="10">
-      <rect x="0" y="0" width="74" height="44" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".45"/>
-      <text x="37" y="26" text-anchor="middle" fill="#F6EDF0">Roadmap</text>
-      <rect x="82" y="0" width="74" height="44" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".45"/>
-      <text x="119" y="26" text-anchor="middle" fill="#F6EDF0">AI Tutor</text>
-      <rect x="164" y="0" width="74" height="44" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".45"/>
-      <text x="201" y="26" text-anchor="middle" fill="#F6EDF0">Hints</text>
-      <rect x="246" y="0" width="74" height="44" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".45"/>
-      <text x="283" y="26" text-anchor="middle" fill="#F6EDF0">LeetCode</text>
-      <rect x="328" y="0" width="74" height="44" rx="8" fill="#6E1738" fill-opacity=".65" stroke="#E5B5C7" stroke-opacity=".75"/>
-      <text x="365" y="26" text-anchor="middle" fill="#F6EDF0">Progress</text>
+    <g transform="translate(28 118)" class="pl-mono" font-size="10">
+      <rect x="0" y="0" width="74" height="46" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".42"/>
+      <text x="37" y="27" text-anchor="middle" fill="#F6EDF0">Roadmap</text>
+      <rect x="82" y="0" width="74" height="46" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".42"/>
+      <text x="119" y="27" text-anchor="middle" fill="#F6EDF0">AI Tutor</text>
+      <rect x="164" y="0" width="74" height="46" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".42"/>
+      <text x="201" y="27" text-anchor="middle" fill="#F6EDF0">Hints</text>
+      <rect x="246" y="0" width="74" height="46" rx="8" fill="#1F0D17" stroke="#D88CA8" stroke-opacity=".42"/>
+      <text x="283" y="27" text-anchor="middle" fill="#F6EDF0">LeetCode</text>
+      <rect x="328" y="0" width="74" height="46" rx="8" fill="#6E1738" fill-opacity=".68" stroke="#E9B9CA" stroke-opacity=".75"/>
+      <text x="365" y="27" text-anchor="middle" fill="#F6EDF0">Progress</text>
 
-      <!-- Traveling light pulse -->
-      <circle cx="37" cy="60" r="4" fill="#E5B5C7">
+      <line x1="37" y1="62" x2="365" y2="62" stroke="#D88CA8" stroke-opacity=".28" stroke-width="1"/>
+      <circle cx="37" cy="62" r="4" fill="#E9B9CA">
         <animate attributeName="cx" values="37;119;201;283;365;37" dur="5s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values=".4;1;1;1;1;.4" dur="5s" repeatCount="indefinite"/>
       </circle>
-      <line x1="37" y1="60" x2="365" y2="60" stroke="#C77B9B" stroke-opacity=".28" stroke-width="1"/>
     </g>
 
-    <rect x="28" y="206" width="402" height="42" rx="10" fill="#190B12" stroke="#C77B9B" stroke-opacity=".2"/>
-    <text class="pl-mono" x="46" y="231" font-size="11" letter-spacing=".8" fill="#E5B5C7">progressive hints  ·  live LeetCode test cases</text>
+    <rect x="28" y="220" width="402" height="42" rx="10" fill="#190B12" stroke="#D88CA8" stroke-opacity=".2"/>
+    <text class="pl-mono" x="46" y="245" font-size="11" letter-spacing=".8" fill="#E9B9CA">progressive hints · live test cases</text>
   </g>
 
-  <!-- Right: Details -->
-  <g transform="translate(534 52)">
-    <text class="pl-mono" x="0" y="0" font-size="11.5" letter-spacing="2.4" fill="#C77B9B"><tspan fill="#E5B5C7">01</tspan>   AI · EDTECH · FULL-STACK</text>
-    <text class="pl-serif" x="0" y="48" font-size="44" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Pathlight</text>
-    <text class="pl-serif" x="0" y="76" font-size="18" font-style="italic" fill="#E9B9CA">AI-Powered Personalized DSA Learning Platform</text>
+  <!-- Right: exact copy & metrics from site/index.html -->
+  <g transform="translate(534 46)">
+    <text class="pl-mono" x="0" y="0" font-size="11" letter-spacing="2.2" fill="#B7A5AE"><tspan fill="#D88CA8">01</tspan>   AI · EDTECH · FULL-STACK</text>
+    <text class="pl-serif" x="0" y="44" font-size="42" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Pathlight</text>
+    <text class="pl-serif" x="0" y="70" font-size="17" font-style="italic" fill="#E9B9CA">AI-Powered Personalized DSA Learning Platform</text>
 
-    <g class="pl-sans" font-size="13.5" fill="#B6A3AC">
-      <text x="0" y="114">• Personalized DSA learning roadmaps based on career goals &amp; skill level.</text>
-      <text x="0" y="138">• Pathlight AI Tutor with progressive AI-generated hints.</text>
-      <text x="0" y="162">• LeetCode integration for code execution against actual test cases.</text>
-      <text x="0" y="186">• Personalized practice recommendations &amp; learning progress tracking.</text>
+    <text class="pl-sans" x="0" y="102" font-size="13.5" fill="#B7A5AE">Developed an AI-driven DSA learning platform that generates personalized</text>
+    <text class="pl-sans" x="0" y="122" font-size="13.5" fill="#B7A5AE">learning roadmaps based on users' career goals, knowledge levels, and</text>
+    <text class="pl-sans" x="0" y="142" font-size="13.5" fill="#B7A5AE">preferred programming languages.</text>
+
+    <!-- 3 aligned metric columns matching .case__metrics -->
+    <line x1="0" y1="162" x2="620" y2="162" stroke="#D88CA8" stroke-opacity=".18"/>
+    <g transform="translate(0 188)">
+      <text class="pl-serif" x="0" y="0" font-size="22" font-weight="300" fill="#F6EDF0">AI Tutor</text>
+      <text class="pl-sans" x="0" y="18" font-size="11.5" fill="#B7A5AE">progressive AI-generated hints</text>
+
+      <text class="pl-serif" x="210" y="0" font-size="22" font-weight="300" fill="#F6EDF0">LeetCode</text>
+      <text class="pl-sans" x="210" y="18" font-size="11.5" fill="#B7A5AE">live test case execution</text>
+
+      <text class="pl-serif" x="420" y="0" font-size="22" font-weight="300" fill="#F6EDF0">Tracking</text>
+      <text class="pl-sans" x="420" y="18" font-size="11.5" fill="#B7A5AE">personalized practice &amp; progress</text>
     </g>
+    <line x1="0" y1="222" x2="620" y2="222" stroke="#D88CA8" stroke-opacity=".18"/>
 
     <!-- Tech Stack pills -->
-    <g transform="translate(0 212)" class="pl-mono" font-size="10.5" fill="#E9B9CA">
-      <rect x="0" y="0" width="82" height="26" rx="13" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="41" y="17" text-anchor="middle">React.js</text>
-      <rect x="90" y="0" width="96" height="26" rx="13" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="138" y="17" text-anchor="middle">JavaScript</text>
-      <rect x="194" y="0" width="76" height="26" rx="13" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="232" y="17" text-anchor="middle">Node.js</text>
-      <rect x="278" y="0" width="94" height="26" rx="13" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="325" y="17" text-anchor="middle">Express.js</text>
-      <rect x="380" y="0" width="70" height="26" rx="13" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="415" y="17" text-anchor="middle">SQLite</text>
-      <rect x="458" y="0" width="88" height="26" rx="13" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="502" y="17" text-anchor="middle">REST APIs</text>
+    <g transform="translate(0 242)" class="pl-mono" font-size="10.5" fill="#E9B9CA">
+      <rect x="0" y="0" width="82" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="41" y="17" text-anchor="middle">React.js</text>
+      <rect x="90" y="0" width="96" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="138" y="17" text-anchor="middle">JavaScript</text>
+      <rect x="194" y="0" width="76" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="232" y="17" text-anchor="middle">Node.js</text>
+      <rect x="278" y="0" width="94" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="325" y="17" text-anchor="middle">Express.js</text>
+      <rect x="380" y="0" width="70" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="415" y="17" text-anchor="middle">SQLite</text>
+      <rect x="458" y="0" width="88" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="502" y="17" text-anchor="middle">REST APIs</text>
 
-      <rect x="0" y="34" width="154" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".4"/><text x="77" y="51" text-anchor="middle">AI/LLM Integration</text>
-      <rect x="162" y="34" width="114" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".4"/><text x="219" y="51" text-anchor="middle">LeetCode API</text>
+      <rect x="0" y="34" width="154" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".36"/><text x="77" y="51" text-anchor="middle">AI/LLM Integration</text>
+      <rect x="162" y="34" width="114" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".36"/><text x="219" y="51" text-anchor="middle">LeetCode API</text>
     </g>
   </g>
 </svg>

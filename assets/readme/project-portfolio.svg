@@ -1,50 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="pp-title pp-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="pp-title pp-desc">
   <title id="pp-title">Personal Portfolio Website</title>
   <desc id="pp-desc">Designed and developed a modern, responsive personal portfolio website featuring interactive layouts, smooth animations, intuitive navigation, and modern UI/UX principles. Tech Stack: React.js, HTML5, CSS3, JavaScript.</desc>
   <defs>
     <linearGradient id="pp-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
-    <radialGradient id="pp-glow" cx="78%" cy="30%" r="60%"><stop offset="0" stop-color="#941F4D" stop-opacity=".45"/><stop offset="1" stop-color="#451126" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pp-glow" cx="78%" cy="30%" r="60%"><stop offset="0" stop-color="#941F4D" stop-opacity=".45"/><stop offset="1" stop-color="#190B12" stop-opacity="0"/></radialGradient>
     <linearGradient id="pp-scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D88CA8" stop-opacity="0"/><stop offset=".5" stop-color="#D88CA8" stop-opacity=".22"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
-    <linearGradient id="pp-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".45" stop-color="#E5B5C7"/><stop offset="1" stop-color="#C77B9B" stop-opacity="0"/></linearGradient>
+    <linearGradient id="pp-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".45" stop-color="#D88CA8"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
   </defs>
   <style>
     .pp-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .pp-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
     .pp-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    .pp-trace { stroke-dasharray: 280 2720; stroke-dashoffset: 3000; animation: pp-trace 8s linear -4s infinite; }
+    .pp-trace { stroke-dasharray: 280 2760; stroke-dashoffset: 3040; animation: pp-trace 8s linear -4s infinite; }
     @keyframes pp-trace { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .pp-trace { display: none; } }
   </style>
 
-  <rect width="1200" height="300" rx="20" fill="url(#pp-bg)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#pp-glow)"/>
-  <rect x=".5" y=".5" width="1199" height="299" rx="19.5" fill="none" stroke="#C77B9B" stroke-opacity=".24"/>
-  <rect class="pp-trace" x=".5" y=".5" width="1199" height="299" rx="19.5" fill="none" stroke="url(#pp-trace)" stroke-width="1.6" stroke-linecap="round"/>
+  <rect width="1200" height="320" rx="20" fill="url(#pp-bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#pp-glow)"/>
+  <rect x=".5" y=".5" width="1199" height="319" rx="19.5" fill="none" stroke="#D88CA8" stroke-opacity=".22"/>
+  <rect class="pp-trace" x=".5" y=".5" width="1199" height="319" rx="19.5" fill="none" stroke="url(#pp-trace)" stroke-width="1.6" stroke-linecap="round"/>
 
-  <!-- Left: Details -->
-  <g transform="translate(52 54)">
-    <text class="pp-mono" x="0" y="0" font-size="11.5" letter-spacing="2.4" fill="#C77B9B"><tspan fill="#E5B5C7">02</tspan>   FRONTEND · UI/UX</text>
-    <text class="pp-serif" x="0" y="48" font-size="40" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Personal Portfolio Website</text>
-    <text class="pp-sans" x="0" y="92" font-size="14.5" fill="#B6A3AC">Designed and developed a modern, responsive personal portfolio website</text>
-    <text class="pp-sans" x="0" y="116" font-size="14.5" fill="#B6A3AC">featuring interactive layouts, smooth animations, intuitive navigation,</text>
-    <text class="pp-sans" x="0" y="140" font-size="14.5" fill="#B6A3AC">and modern UI/UX principles.</text>
+  <!-- Left: Exact copy & 3 non-overlapping metrics -->
+  <g transform="translate(52 48)">
+    <text class="pp-mono" x="0" y="0" font-size="11" letter-spacing="2.2" fill="#B7A5AE"><tspan fill="#D88CA8">02</tspan>   FRONTEND · UI/UX</text>
+    <text class="pp-serif" x="0" y="46" font-size="40" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Personal Portfolio Website</text>
+    <text class="pp-sans" x="0" y="82" font-size="14" fill="#B7A5AE">Designed and developed a modern, responsive personal portfolio website</text>
+    <text class="pp-sans" x="0" y="104" font-size="14" fill="#B7A5AE">featuring interactive layouts, smooth animations, intuitive navigation,</text>
+    <text class="pp-sans" x="0" y="126" font-size="14" fill="#B7A5AE">and modern UI/UX principles.</text>
 
-    <g transform="translate(0 172)" class="pp-mono" font-size="10.5" fill="#E9B9CA">
-      <rect x="0" y="0" width="84" height="28" rx="14" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="42" y="18" text-anchor="middle">React.js</text>
-      <rect x="94" y="0" width="76" height="28" rx="14" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="132" y="18" text-anchor="middle">HTML5</text>
-      <rect x="180" y="0" width="68" height="28" rx="14" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="214" y="18" text-anchor="middle">CSS3</text>
-      <rect x="258" y="0" width="98" height="28" rx="14" fill="#27101C" stroke="#C77B9B" stroke-opacity=".35"/><text x="307" y="18" text-anchor="middle">JavaScript</text>
+    <line x1="0" y1="148" x2="610" y2="148" stroke="#D88CA8" stroke-opacity=".18"/>
+    <g transform="translate(0 174)">
+      <text class="pp-serif" x="0" y="0" font-size="22" font-weight="300" fill="#F6EDF0">Responsive</text>
+      <text class="pp-sans" x="0" y="18" font-size="11.5" fill="#B7A5AE">mobile to desktop layouts</text>
+
+      <text class="pp-serif" x="210" y="0" font-size="22" font-weight="300" fill="#F6EDF0">Interactive</text>
+      <text class="pp-sans" x="210" y="18" font-size="11.5" fill="#B7A5AE">smooth motion &amp; layouts</text>
+
+      <text class="pp-serif" x="420" y="0" font-size="22" font-weight="300" fill="#F6EDF0">Intuitive</text>
+      <text class="pp-sans" x="420" y="18" font-size="11.5" fill="#B7A5AE">modern UI/UX navigation</text>
+    </g>
+    <line x1="0" y1="208" x2="610" y2="208" stroke="#D88CA8" stroke-opacity=".18"/>
+
+    <g transform="translate(0 226)" class="pp-mono" font-size="10.5" fill="#E9B9CA">
+      <rect x="0" y="0" width="84" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="42" y="17" text-anchor="middle">React.js</text>
+      <rect x="94" y="0" width="76" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="132" y="17" text-anchor="middle">HTML5</text>
+      <rect x="180" y="0" width="68" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="214" y="17" text-anchor="middle">CSS3</text>
+      <rect x="258" y="0" width="98" height="26" rx="13" fill="#27101C" stroke="#D88CA8" stroke-opacity=".3"/><text x="307" y="17" text-anchor="middle">JavaScript</text>
     </g>
   </g>
 
-  <!-- Right: Layered UI cards mirroring .vis-policy in index.html -->
-  <g transform="translate(708 32)">
-    <rect width="456" height="236" rx="16" fill="#10070C" stroke="#C77B9B" stroke-opacity=".28"/>
-    <!-- Back card -->
-    <rect x="86" y="34" width="150" height="176" rx="10" fill="#210D18" stroke="#C77B9B" stroke-opacity=".22" transform="rotate(-8 160 120)"/>
-    <!-- Front card -->
-    <g transform="translate(150 26) rotate(3 75 90)">
-      <rect width="150" height="180" rx="10" fill="#2F1422" stroke="#D88CA8" stroke-opacity=".35"/>
+  <!-- Right: exact layered card visual mirroring .vis-policy -->
+  <g transform="translate(708 36)">
+    <rect width="456" height="248" rx="16" fill="#10070C" stroke="#D88CA8" stroke-opacity=".26"/>
+    <rect x="86" y="34" width="150" height="184" rx="10" fill="#210D18" stroke="#D88CA8" stroke-opacity=".22" transform="rotate(-8 160 124)"/>
+    <g transform="translate(150 28) rotate(3 75 92)">
+      <rect width="150" height="186" rx="10" fill="#2F1422" stroke="#D88CA8" stroke-opacity=".35"/>
       <rect x="20" y="28" width="110" height="6" rx="3" fill="#F6EDF0" fill-opacity=".18"/>
       <rect x="20" y="48" width="82" height="6" rx="3" fill="#F6EDF0" fill-opacity=".18"/>
       <rect x="20" y="68" width="110" height="6" rx="3" fill="#D88CA8"/>
@@ -52,12 +63,11 @@
       <rect x="20" y="108" width="72" height="6" rx="3" fill="#941F4D"/>
       <rect x="20" y="128" width="102" height="6" rx="3" fill="#F6EDF0" fill-opacity=".18"/>
       <rect x="0" y="0" width="150" height="44" fill="url(#pp-scan)">
-        <animate attributeName="y" values="-44;180" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-44;186" dur="3.8s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <!-- Floating badge -->
-    <g transform="translate(212 162)">
-      <rect width="218" height="48" rx="10" fill="#190B12" fill-opacity=".92" stroke="#C77B9B" stroke-opacity=".35"/>
+    <g transform="translate(212 172)">
+      <rect width="218" height="48" rx="10" fill="#190B12" fill-opacity=".92" stroke="#D88CA8" stroke-opacity=".35"/>
       <text class="pp-mono" x="14" y="20" font-size="9.5" fill="#F6EDF0">UI · Responsive &amp; Interactive</text>
       <text class="pp-mono" x="14" y="36" font-size="9.5" fill="#E9B9CA">UX · Smooth animations</text>
     </g>

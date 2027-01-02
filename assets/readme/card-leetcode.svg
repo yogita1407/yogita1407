@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 96" width="380" height="96" role="img" aria-label="LeetCode @Yogita14">
+  <defs>
+    <linearGradient id="lc-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#27101C"/></linearGradient>
+    <linearGradient id="lc-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#D88CA8"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .t { stroke-dasharray: 120 820; stroke-dashoffset: 940; animation: t 5s linear infinite; }
+    @keyframes t { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .t { display: none; } }
+  </style>
+  <rect width="380" height="96" rx="14" fill="url(#lc-bg)"/>
+  <rect x=".5" y=".5" width="379" height="95" rx="13.5" fill="none" stroke="#D88CA8" stroke-opacity=".28"/>
+  <rect class="t" x=".5" y=".5" width="379" height="95" rx="13.5" fill="none" stroke="url(#lc-trace)" stroke-width="1.4" stroke-linecap="round"/>
+  <g transform="translate(26 34) scale(1.15)" fill="#D88CA8">
+    <path d="M13.48 2.76a1.1 1.1 0 0 1 1.56.04 1.1 1.1 0 0 1-.04 1.56l-6.1 5.79a4.6 4.6 0 0 0-.1 6.53 4.6 4.6 0 0 0 6.51.16l2.47-2.29a1.1 1.1 0 1 1 1.5 1.61l-2.47 2.3a6.8 6.8 0 0 1-9.62-.24 6.8 6.8 0 0 1 .14-9.64l6.15-5.82Zm2.34 4.27a1.1 1.1 0 0 1 1.56-.04l2.92 2.77a1.1 1.1 0 0 1 0 1.59l-2.92 2.78a1.1 1.1 0 1 1-1.52-1.59l2.08-1.99-2.08-1.97a1.1 1.1 0 0 1-.04-1.55ZM11.5 12.1a1.1 1.1 0 0 1 1.1-1.1h6.8a1.1 1.1 0 1 1 0 2.2h-6.8a1.1 1.1 0 0 1-1.1-1.1Z"/>
+  </g>
+  <text x="72" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" fill="#F6EDF0">LeetCode</text>
+  <text x="72" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B7A5AE">@Yogita14</text>
+  <path d="M336 54 L348 42 M338 42 H348 V52" fill="none" stroke="#B7A5AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
