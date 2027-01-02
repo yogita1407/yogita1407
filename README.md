@@ -25,19 +25,15 @@
 </p>
 
 <p>
-<a href="https://github.com/yogita1407?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/projects-section.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/readme/projects-section-light.svg">
-    <img src="assets/readme/projects-section-light.svg" width="100%" alt="03 Projects — Projects built with purpose. 01 Pathlight: AI-Powered Personalized DSA Learning Platform (React.js, JavaScript, Node.js, Express.js, SQLite, REST APIs, AI/LLM Integration, LeetCode API). 02 Personal Portfolio Website (React.js, HTML5, CSS3, JavaScript).">
+    <img
+      src="assets/readme/projects-section-light.svg"
+      width="100%"
+      alt="Projects — Pathlight and Personal Portfolio Website"
+    >
   </picture>
-</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yogita1407/pathlight"><strong>Pathlight ↗</strong></a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://github.com/yogita1407/portfolio_yogita"><strong>Personal Portfolio Website ↗</strong></a>
 </p>
 
 <p>

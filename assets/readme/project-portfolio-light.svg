@@ -31,7 +31,7 @@
   <!-- Left copy & metrics -->
   <g transform="translate(52 48)">
     <text class="pp-mono" x="0" y="0" font-size="14.5" letter-spacing="2.2" fill="#6B4554"><tspan fill="#941F4D">02</tspan>   FRONTEND · UI/UX</text>
-    <text class="pp-serif" x="0" y="46" font-size="34" font-weight="300" letter-spacing="-1" fill="#2A0C19">Personal Portfolio Website</text>
+    <text class="pp-serif" x="0" y="46" font-size="34" font-weight="300" letter-spacing="-1" fill="#2A0C19"><a href="https://github.com/yogita1407/portfolio" target="_blank">Personal Portfolio Website</a></text>
     <text class="pp-sans" x="0" y="82" font-size="16.5" fill="#6B4554">Designed and developed a modern, responsive personal portfolio website</text>
     <text class="pp-sans" x="0" y="104" font-size="16.5" fill="#6B4554">featuring interactive layouts, smooth animations, intuitive navigation,</text>
     <text class="pp-sans" x="0" y="126" font-size="16.5" fill="#6B4554">and modern UI/UX principles.</text>
