@@ -24,7 +24,7 @@
               : "dark";
         document.documentElement.setAttribute("data-theme", theme);
         document
-          .querySelector('meta[data-theme-color]')
+          .querySelector("meta[data-theme-color]")
           ?.setAttribute("content", theme === "light" ? "#FDF6F8" : "#10070C");
       } catch (e) {
         document.documentElement.setAttribute("data-theme", "dark");
@@ -42,7 +42,10 @@
       property="og:description"
       content="Aspiring Software Developer pursuing B.Tech in Information Technology, passionate about Artificial Intelligence, Machine Learning, and Full-Stack Development."
     />
-    <meta property="og:url" content="https://yogita1407.github.io/yogita1407/" />
+    <meta
+      property="og:url"
+      content="https://yogita1407.github.io/yogita1407/"
+    />
     <meta
       property="og:image"
       content="https://yogita1407.github.io/yogita1407/assets/img/yogita-portrait.jpg"
@@ -232,7 +235,9 @@
           stroke-linecap="round"
         >
           <circle cx="12" cy="12" r="4.2" />
-          <path d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6" />
+          <path
+            d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"
+          />
         </g>
       </symbol>
       <symbol id="i-moon" viewBox="0 0 24 24">
@@ -503,16 +508,62 @@
               <div class="portrait__arch" aria-hidden="true">
                 <svg class="portrait__rings" viewBox="0 0 520 580" fill="none">
                   <defs>
-                    <linearGradient id="pr-ring-grad" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0" stop-color="currentColor" stop-opacity="0.55" />
-                      <stop offset="1" stop-color="currentColor" stop-opacity="0.06" />
+                    <linearGradient
+                      id="pr-ring-grad"
+                      x1="0"
+                      y1="0"
+                      x2="1"
+                      y2="1"
+                    >
+                      <stop
+                        offset="0"
+                        stop-color="currentColor"
+                        stop-opacity="0.55"
+                      />
+                      <stop
+                        offset="1"
+                        stop-color="currentColor"
+                        stop-opacity="0.06"
+                      />
                     </linearGradient>
                   </defs>
-                  <circle cx="260" cy="276" r="228" stroke="url(#pr-ring-grad)" stroke-width="1" />
-                  <circle class="portrait__ring-spin" cx="260" cy="276" r="196" stroke="currentColor" stroke-opacity="0.24" stroke-dasharray="3 9" />
-                  <circle cx="260" cy="276" r="164" stroke="currentColor" stroke-opacity="0.14" />
-                  <circle cx="488" cy="276" r="4" fill="currentColor" opacity="0.85" />
-                  <circle cx="260" cy="112" r="2.5" fill="currentColor" opacity="0.55" />
+                  <circle
+                    cx="260"
+                    cy="276"
+                    r="228"
+                    stroke="url(#pr-ring-grad)"
+                    stroke-width="1"
+                  />
+                  <circle
+                    class="portrait__ring-spin"
+                    cx="260"
+                    cy="276"
+                    r="196"
+                    stroke="currentColor"
+                    stroke-opacity="0.24"
+                    stroke-dasharray="3 9"
+                  />
+                  <circle
+                    cx="260"
+                    cy="276"
+                    r="164"
+                    stroke="currentColor"
+                    stroke-opacity="0.14"
+                  />
+                  <circle
+                    cx="488"
+                    cy="276"
+                    r="4"
+                    fill="currentColor"
+                    opacity="0.85"
+                  />
+                  <circle
+                    cx="260"
+                    cy="112"
+                    r="2.5"
+                    fill="currentColor"
+                    opacity="0.55"
+                  />
                 </svg>
                 <span class="portrait__monogram">LY</span>
               </div>
@@ -524,7 +575,10 @@
                   height="1125"
                   fetchpriority="high"
                   decoding="async"
-                  onerror="this.onerror=null;this.src='../profile.png';"
+                  onerror="
+                    this.onerror = null;
+                    this.src = '../profile.png';
+                  "
                 />
               </div>
             </div>
@@ -963,7 +1017,8 @@
                 <li><span class="skill skill--lg">SQL</span></li>
               </ul>
               <p class="panel__note" aria-live="polite">
-                Java, Python, C++, JavaScript, and SQL.
+                Core programming languages for software development, AI/ML, and
+                web applications.
               </p>
             </section>
 
@@ -1082,9 +1137,9 @@
 
           <div class="wall">
             <article class="honor honor--hero" data-reveal style="--d: 2">
-              <p class="honor__label" aria-hidden="true">Rotaract</p>
+              <p class="honor__label" aria-hidden="true">Leadership</p>
               <div class="honor__body">
-                <p class="mono">Rotaract Club Leadership</p>
+                <p class="mono">Leadership</p>
                 <h3>Joint Secretary · Vice President · Director</h3>
                 <p>
                   Demonstrated leadership through team management, event
@@ -1094,7 +1149,14 @@
             </article>
 
             <article class="honor" data-reveal>
-              <p class="honor__label" aria-hidden="true" data-count="5" data-suffix="+ Wins">5+ Wins</p>
+              <p
+                class="honor__label"
+                aria-hidden="true"
+                data-count="5"
+                data-suffix="+ Wins"
+              >
+                5+ Wins
+              </p>
               <div class="honor__body">
                 <p class="mono">College symposiums · Top in 200+ papers</p>
                 <h3>Paper Presentation</h3>
@@ -1109,7 +1171,14 @@
             </article>
 
             <article class="honor" data-reveal style="--d: 2">
-              <p class="honor__label" aria-hidden="true" data-count="9.3" data-decimals="1">9.3</p>
+              <p
+                class="honor__label"
+                aria-hidden="true"
+                data-count="9.3"
+                data-decimals="1"
+              >
+                9.3
+              </p>
               <div class="honor__body">
                 <p class="mono">Academics</p>
                 <h3>CGPA 9.3</h3>

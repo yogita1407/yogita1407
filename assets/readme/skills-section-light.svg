@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="sk-t sk-d">
-  <title id="sk-t">02 Skills — Technologies I work with, and apply.</title>
+  <title id="sk-t">04 Skills — Technologies I work with, and apply.</title>
   <desc id="sk-d">01 Programming Languages: Java, Python, C++, JavaScript, SQL. 02 Frontend: React.js, HTML5, CSS3. 03 Backend: Node.js, Express.js. 04 Databases: MySQL, MongoDB, PostgreSQL. 05 Tools &amp; Platforms: Git, GitHub, VS Code.</desc>
   <defs>
     <linearGradient id="sk-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDF6F8"/><stop offset="1" stop-color="#F5E5EC"/></linearGradient>
@@ -38,7 +38,7 @@
 
   <!-- Heading band -->
   <g class="sk-in d1">
-    <text class="sk-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">02</tspan>   SKILLS</text>
+    <text class="sk-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">04</tspan>   SKILLS</text>
     <text class="sk-mono" x="1152" y="46" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#6B4554">TOOLKIT</text>
   </g>
   <g class="sk-in d2">
