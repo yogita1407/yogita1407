@@ -94,7 +94,8 @@
   --vis-doc-line: rgba(246, 237, 240, 0.14);
   --cell-ring: rgba(246, 237, 240, 0.03);
   --portrait-frame-bg: var(--ink-900);
-  --honor-stroke: rgba(216, 140, 168, 0.22);
+  --honor-stroke: rgba(216, 140, 168, 0.24);
+  --honor-hero-label-fill: rgba(216, 140, 168, 0.42);
   --grain-opacity: 0.06;
 
   /* Heatmap scale (near-black → wine → rose) */
@@ -223,7 +224,8 @@
   --vis-doc-line: rgba(110, 23, 56, 0.14);
   --cell-ring: rgba(110, 23, 56, 0.08);
   --portrait-frame-bg: #fff9fb;
-  --honor-stroke: rgba(110, 23, 56, 0.18);
+  --honor-stroke: rgba(110, 23, 56, 0.2);
+  --honor-hero-label-fill: rgba(148, 31, 77, 0.24);
   --grain-opacity: 0.03;
 
   --shadow-1: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 18px 38px -26px rgba(110, 23, 56, 0.24);
