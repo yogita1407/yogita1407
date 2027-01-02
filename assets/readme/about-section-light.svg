@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="ab-t ab-d">
+  <title id="ab-t">01 About — Building intelligent applications — from ideas to real-world solutions.</title>
+  <desc id="ab-d">Aspiring Software Developer pursuing B.Tech in Information Technology, passionate about Artificial Intelligence, Machine Learning, and Full-Stack Development. Proficient in Java, Python and web technologies, with an interest in developing intelligent applications, automating processes, and solving real-world problems through technology.</desc>
+  <defs>
+    <linearGradient id="ab-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F7EAF0"/></linearGradient>
+    <radialGradient id="ab-glow" cx="85%" cy="18%" r="70%"><stop offset="0" stop-color="#D88CA8" stop-opacity=".28"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ab-glow-h" cx="18%" cy="14%" r="55%"><stop offset="0" stop-color="#D88CA8" stop-opacity=".2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ab-orb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#941F4D" stop-opacity=".1"/><stop offset="1" stop-color="#941F4D" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ab-line" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="1152" y2="0">
+      <stop offset="0" stop-color="#941F4D"/><stop offset=".6" stop-color="#D88CA8"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ab-sheen" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#941F4D"/><stop offset=".5" stop-color="#6E1738"/><stop offset="1" stop-color="#941F4D"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.4;1" dur="7s" begin="1.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="ab-pulse"><stop offset="0" stop-color="#6E1738"/><stop offset=".5" stop-color="#941F4D" stop-opacity=".55"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></radialGradient>
+    <clipPath id="ab-clip"><rect width="1200" height="600" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .ab-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .ab-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .ab-sans { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .ab-in { animation: ab-in 1s cubic-bezier(.16,1,.3,1) both; }
+    .d1 { animation-delay: .08s; } .d2 { animation-delay: .2s; } .d3 { animation-delay: .34s; }
+    .ab-draw { stroke-dasharray: 1120; stroke-dashoffset: 1120; animation: ab-draw 1.8s cubic-bezier(.65,0,.35,1) .35s forwards; }
+    @keyframes ab-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes ab-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ab-in { animation: none; } .ab-draw { animation: none; stroke-dashoffset: 0; } }
+  </style>
+
+  <!-- Unified outer section container -->
+  <rect width="1200" height="600" rx="20" fill="url(#ab-bg)"/>
+  <rect width="1200" height="600" rx="20" fill="url(#ab-glow)"/>
+  <rect width="1200" height="600" rx="20" fill="url(#ab-glow-h)"/>
+  <g clip-path="url(#ab-clip)">
+    <ellipse cx="260" cy="280" rx="340" ry="200" fill="url(#ab-orb)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;220 90;0 0" dur="20s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+    </ellipse>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="599" rx="19.5" fill="none" stroke="#6E1738" stroke-opacity=".16"/>
+
+  <!-- Heading band: aligned to x=48..1152 -->
+  <g class="ab-in d1">
+    <text class="ab-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">01</tspan>   ABOUT</text>
+    <text class="ab-mono" x="1152" y="46" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#6B4554">WHO I AM</text>
+  </g>
+  <g class="ab-in d2">
+    <text class="ab-serif" x="46" y="92" font-size="35" font-weight="300" letter-spacing="-0.8" fill="#2A0C19">Building intelligent applications — from <tspan font-style="italic" fill="url(#ab-sheen)">ideas</tspan> to real-world solutions.</text>
+  </g>
+  <path class="ab-draw" d="M48 116 H1152" stroke="url(#ab-line)" stroke-width="1"/>
+  <circle cx="48" cy="116" r="7" fill="url(#ab-pulse)" opacity="0">
+    <animate attributeName="cx" values="48;1152" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Left column: Exact .about__intro prose -->
+  <g class="ab-in d1"><g transform="translate(48 164)">
+    <text class="ab-serif" x="0" y="0" font-size="23" font-weight="300" fill="#2A0C19">Aspiring <tspan font-style="italic">Software Developer</tspan> pursuing B.Tech in</text>
+    <text class="ab-serif" x="0" y="34" font-size="23" font-weight="300" fill="#2A0C19">Information Technology, passionate about</text>
+    <text class="ab-serif" x="0" y="68" font-size="23" font-style="italic" fill="#6E1738">Artificial Intelligence, Machine Learning,</text>
+    <text class="ab-serif" x="0" y="102" font-size="23" font-weight="300" fill="#2A0C19"><tspan font-style="italic" fill="#6E1738">and Full-Stack Development</tspan>.</text>
+
+    <text class="ab-sans" x="0" y="148" font-size="15.5" fill="#6B4554">Proficient in Java, Python and web technologies, with an interest in</text>
+    <text class="ab-sans" x="0" y="174" font-size="15.5" fill="#6B4554">developing intelligent applications, automating processes, and</text>
+    <text class="ab-sans" x="0" y="200" font-size="15.5" fill="#6B4554">solving real-world problems through technology.</text>
+  </g></g>
+
+  <!-- Right column: Exact 3 .principles -->
+  <g class="ab-in d2"><g transform="translate(640 144)">
+    <line x1="0" y1="0" x2="512" y2="0" stroke="#6E1738" stroke-opacity=".16"/>
+    <line x1="0" y1="0" x2="48" y2="0" stroke="#941F4D"/>
+    <text class="ab-mono" x="0" y="32" font-size="14" fill="#941F4D">i.</text>
+    <text class="ab-serif" x="42" y="32" font-size="21" font-weight="300" fill="#2A0C19">CS Fundamentals</text>
+    <text class="ab-sans" x="42" y="57" font-size="14.5" fill="#6B4554">Applying Data Structures &amp; Algorithms, OOP, DBMS, Operating</text>
+    <text class="ab-sans" x="42" y="77" font-size="14.5" fill="#6B4554">Systems, and Computer Networks directly in software projects.</text>
+
+    <line x1="0" y1="94" x2="512" y2="94" stroke="#6E1738" stroke-opacity=".14"/>
+    <text class="ab-mono" x="0" y="124" font-size="14" fill="#941F4D">ii.</text>
+    <text class="ab-serif" x="42" y="124" font-size="21" font-weight="300" fill="#2A0C19">Intelligent Systems</text>
+    <text class="ab-sans" x="42" y="149" font-size="14.5" fill="#6B4554">Combining AI/LLM integrations with full-stack web architectures</text>
+    <text class="ab-sans" x="42" y="169" font-size="14.5" fill="#6B4554">to personalize learning and automate workflows.</text>
+
+    <line x1="0" y1="186" x2="512" y2="186" stroke="#6E1738" stroke-opacity=".14"/>
+    <text class="ab-mono" x="0" y="216" font-size="14" fill="#941F4D">iii.</text>
+    <text class="ab-serif" x="42" y="216" font-size="21" font-weight="300" fill="#2A0C19">Leadership &amp; Teamwork</text>
+    <text class="ab-sans" x="42" y="241" font-size="14.5" fill="#6B4554">Coordinating teams, symposium presentations, and student</text>
+    <text class="ab-sans" x="42" y="261" font-size="14.5" fill="#6B4554">initiatives through the Rotaract Club.</text>
+    <line x1="0" y1="278" x2="512" y2="278" stroke="#6E1738" stroke-opacity=".14"/>
+  </g></g>
+
+  <!-- Bottom Row: Facts + Aligned Highlights -->
+  <line x1="48" y1="444" x2="1152" y2="444" stroke="#6E1738" stroke-opacity=".14"/>
+
+  <g class="ab-in d3"><g transform="translate(48 468)">
+    <g transform="translate(0 0)">
+      <text class="ab-mono" x="0" y="12" font-size="12" letter-spacing="1.8" fill="#6B4554">DEGREE</text>
+      <text class="ab-sans" x="0" y="34" font-size="15.5" fill="#2A0C19">B.Tech in Information Technology</text>
+    </g>
+    <g transform="translate(282 0)">
+      <text class="ab-mono" x="0" y="12" font-size="12" letter-spacing="1.8" fill="#6B4554">COLLEGE</text>
+      <text class="ab-sans" x="0" y="34" font-size="15.5" fill="#2A0C19">Ganadipathy Tulsi's Jain Engg. College</text>
+    </g>
+    <g transform="translate(0 60)">
+      <text class="ab-mono" x="0" y="12" font-size="12" letter-spacing="1.8" fill="#6B4554">CGPA</text>
+      <text class="ab-serif" x="0" y="42" font-size="29" font-style="italic" font-weight="300" fill="#6E1738">9.3</text>
+    </g>
+    <g transform="translate(282 60)">
+      <text class="ab-mono" x="0" y="12" font-size="12" letter-spacing="1.8" fill="#6B4554">LOCATION</text>
+      <text class="ab-sans" x="0" y="34" font-size="15.5" fill="#2A0C19">Vellore, Tamil Nadu, India</text>
+    </g>
+  </g></g>
+
+  <g class="ab-in d3"><g transform="translate(640 468)">
+    <text class="ab-mono" x="0" y="12" font-size="12" letter-spacing="2" fill="#941F4D">HIGHLIGHTS</text>
+    <g font-size="14">
+      <text class="ab-mono" x="0" y="36" font-size="12" fill="#6E1738">2024–2028</text>
+      <text class="ab-sans" x="114" y="36" fill="#6B4554">B.Tech IT, Ganadipathy Tulsi's Jain Engg. College (9.3).</text>
+
+      <text class="ab-mono" x="0" y="59" font-size="12" fill="#6E1738">SYMPOSIUMS</text>
+      <text class="ab-sans" x="114" y="59" fill="#6B4554">Won paper presentations in 5+ symposiums (200+ papers).</text>
+
+      <text class="ab-mono" x="0" y="82" font-size="12" fill="#6E1738">LEADERSHIP</text>
+      <text class="ab-sans" x="114" y="82" fill="#6B4554">Joint Secretary, Vice President &amp; Director — Rotaract.</text>
+
+      <text class="ab-mono" x="0" y="105" font-size="12" fill="#6E1738">PROJECTS</text>
+      <text class="ab-sans" x="114" y="105" fill="#6B4554">Pathlight (AI DSA Platform) &amp; Personal Portfolio.</text>
+    </g>
+  </g></g>
+</svg>
