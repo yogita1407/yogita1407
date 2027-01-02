@@ -24,9 +24,9 @@
   <rect width="1200" height="124" rx="16" fill="url(#ta-bg)"/>
   <rect width="1200" height="124" rx="16" fill="url(#ta-glow)"/>
   <rect x=".5" y=".5" width="1199" height="123" rx="15.5" fill="none" stroke="#D88CA8" stroke-opacity=".16"/>
-  <g class="ta-in"><text class="ta-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#B7A5AE"><tspan fill="#D88CA8" font-weight="500">01</tspan>   ABOUT</text></g>
-  <g class="ta-in ta-d2"><text class="ta-serif" x="38" y="80" font-size="36" font-weight="300" letter-spacing="-0.8" fill="#F6EDF0">Building intelligent applications — from <tspan font-style="italic" fill="url(#ta-sheen)">ideas</tspan> to real-world solutions.</text></g>
-  <g class="ta-in ta-d3"><text class="ta-mono" x="1160" y="34" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#B7A5AE">WHO I AM</text></g>
+  <g class="ta-in"><text class="ta-mono" x="40" y="34" font-size="13.5" letter-spacing="3" fill="#B7A5AE"><tspan fill="#D88CA8" font-weight="500">01</tspan>   ABOUT</text></g>
+  <g class="ta-in ta-d2"><text class="ta-serif" x="38" y="80" font-size="39.5" font-weight="300" letter-spacing="-0.8" fill="#F6EDF0">Building intelligent applications — from <tspan font-style="italic" fill="url(#ta-sheen)">ideas</tspan> to real-world solutions.</text></g>
+  <g class="ta-in ta-d3"><text class="ta-mono" x="1160" y="34" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#B7A5AE">WHO I AM</text></g>
   <path class="ta-draw" d="M40 106 H1160" stroke="url(#ta-line)" stroke-width="1"/>
   <circle cx="40" cy="106" r="7" fill="url(#ta-pulse)" opacity="0">
     <animate attributeName="cx" values="40;1160" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>

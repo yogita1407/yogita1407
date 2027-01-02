@@ -24,9 +24,9 @@
   <rect width="1200" height="112" rx="16" fill="url(#tah-bg)"/>
   <rect width="1200" height="112" rx="16" fill="url(#tah-glow)"/>
   <rect x=".5" y=".5" width="1199" height="111" rx="15.5" fill="none" stroke="#6E1738" stroke-opacity=".16"/>
-  <g class="tah-in"><text class="tah-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">06</tspan>   ACHIEVEMENTS</text></g>
+  <g class="tah-in"><text class="tah-mono" x="40" y="34" font-size="13.5" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">06</tspan>   ACHIEVEMENTS</text></g>
   <g class="tah-in tah-d2"><text class="tah-serif" x="38" y="78" font-size="42" font-weight="300" letter-spacing="-1" fill="#2A0C19">Recognition &amp; <tspan font-style="italic" fill="url(#tah-sheen)">leadership.</tspan></text></g>
-  <g class="tah-in tah-d3"><text class="tah-mono" x="1160" y="34" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#6B4554">ON THE RECORD</text></g>
+  <g class="tah-in tah-d3"><text class="tah-mono" x="1160" y="34" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#6B4554">ON THE RECORD</text></g>
   <path class="tah-draw" d="M40 98 H1160" stroke="url(#tah-line)" stroke-width="1"/>
   <circle cx="40" cy="98" r="7" fill="url(#tah-pulse)" opacity="0">
     <animate attributeName="cx" values="40;1160" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>

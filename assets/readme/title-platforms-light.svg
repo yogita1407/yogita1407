@@ -24,9 +24,9 @@
   <rect width="1200" height="112" rx="16" fill="url(#tpl-bg)"/>
   <rect width="1200" height="112" rx="16" fill="url(#tpl-glow)"/>
   <rect x=".5" y=".5" width="1199" height="111" rx="15.5" fill="none" stroke="#6E1738" stroke-opacity=".16"/>
-  <g class="tpl-in"><text class="tpl-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">05</tspan>   CODING PLATFORMS</text></g>
+  <g class="tpl-in"><text class="tpl-mono" x="40" y="34" font-size="13.5" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">05</tspan>   CODING PLATFORMS</text></g>
   <g class="tpl-in tpl-d2"><text class="tpl-serif" x="38" y="78" font-size="42" font-weight="300" letter-spacing="-1" fill="#2A0C19">Problem solving, <tspan font-style="italic" fill="url(#tpl-sheen)">in practice.</tspan></text></g>
-  <g class="tpl-in tpl-d3"><text class="tpl-mono" x="1160" y="34" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#6B4554">PROFILES</text></g>
+  <g class="tpl-in tpl-d3"><text class="tpl-mono" x="1160" y="34" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#6B4554">PROFILES</text></g>
   <path class="tpl-draw" d="M40 98 H1160" stroke="url(#tpl-line)" stroke-width="1"/>
   <circle cx="40" cy="98" r="7" fill="url(#tpl-pulse)" opacity="0">
     <animate attributeName="cx" values="40;1160" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
