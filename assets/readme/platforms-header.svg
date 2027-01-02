@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-labelledby="pfh-t pfh-d">
+  <title id="pfh-t">06 Coding Platforms — Problem solving, in practice.</title>
+  <desc id="pfh-d">Profiles on LeetCode, GeeksforGeeks, and GitHub.</desc>
+  <defs>
+    <linearGradient id="pfh-bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#12070D"/></linearGradient>
+    <radialGradient id="pfh-glow" cx="18%" cy="46%" r="68%"><stop offset="0" stop-color="#6E1738" stop-opacity=".42"/><stop offset="1" stop-color="#190B12" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pfh-line" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="1152" y2="0"><stop offset="0" stop-color="#D88CA8"/><stop offset=".6" stop-color="#6E1738"/><stop offset="1" stop-color="#6E1738" stop-opacity="0"/></linearGradient>
+    <linearGradient id="pfh-sheen" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#E9B9CA"/><stop offset=".5" stop-color="#F6EDF0"/><stop offset="1" stop-color="#E9B9CA"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.4;1" dur="7s" begin="1.4s" repeatCount="indefinite"/></linearGradient>
+    <radialGradient id="pfh-pulse"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#E9B9CA" stop-opacity=".6"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    .pf-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pf-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pf-in { animation: pf-in 1s cubic-bezier(.16,1,.3,1) both; }
+    .d1 { animation-delay: .06s; } .d2 { animation-delay: .16s; }
+    .pf-draw { stroke-dasharray: 1120; stroke-dashoffset: 1120; animation: pf-draw 1.8s cubic-bezier(.65,0,.35,1) .35s forwards; }
+    @keyframes pf-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pf-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pf-in { animation: none; } .pf-draw { animation: none; stroke-dashoffset: 0; } }
+  </style>
+  <path d="M0 132 V20 A20 20 0 0 1 20 0 H1180 A20 20 0 0 1 1200 20 V132 Z" fill="url(#pfh-bg)"/>
+  <path d="M0 132 V20 A20 20 0 0 1 20 0 H1180 A20 20 0 0 1 1200 20 V132 Z" fill="url(#pfh-glow)"/>
+  <path d="M.5 132 V20 A19.5 19.5 0 0 1 20 .5 H1180 A19.5 19.5 0 0 1 1199.5 20 V132" fill="none" stroke="#D88CA8" stroke-opacity=".18"/>
+  <g class="pf-in d1">
+    <text class="pf-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#B7A5AE"><tspan fill="#D88CA8" font-weight="500">06</tspan>   CODING PLATFORMS</text>
+    <text class="pf-mono" x="1152" y="46" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#B7A5AE">PROFILES</text>
+  </g>
+  <g class="pf-in d2">
+    <text class="pf-serif" x="46" y="94" font-size="40" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Problem solving, <tspan font-style="italic" fill="url(#pfh-sheen)">in practice.</tspan></text>
+  </g>
+  <path class="pf-draw" d="M48 118 H1152" stroke="url(#pfh-line)" stroke-width="1"/>
+  <circle cx="48" cy="118" r="7" fill="url(#pfh-pulse)" opacity="0">
+    <animate attributeName="cx" values="48;1152" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

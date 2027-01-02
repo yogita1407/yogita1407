@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 148" width="400" height="148" role="img" aria-label="GeeksforGeeks @yogita14">
+  <defs>
+    <linearGradient id="pgfg-bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#160910"/><stop offset="1" stop-color="#14080E"/></linearGradient>
+    <linearGradient id="pgfg-card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#27101C"/></linearGradient>
+    <linearGradient id="pgfg-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6EDF0"/><stop offset=".5" stop-color="#D88CA8"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .t { stroke-dasharray: 120 820; stroke-dashoffset: 940; animation: t 5s linear -1.6s infinite; }
+    @keyframes t { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .t { display: none; } }
+  </style>
+  <rect width="400" height="148" fill="url(#pgfg-bg)"/>
+  <line x1="0" y1="147.5" x2="400" y2="147.5" stroke="#D88CA8" stroke-opacity=".18"/>
+  <g transform="translate(16 14)">
+    <rect width="368" height="104" rx="14" fill="url(#pgfg-card)" stroke="#D88CA8" stroke-opacity=".28"/>
+    <rect class="t" width="368" height="104" rx="14" fill="none" stroke="url(#pgfg-trace)" stroke-width="1.4" stroke-linecap="round"/>
+    <g transform="translate(26 42) scale(1.18)" fill="#D88CA8">
+      <path d="M11.6 10.6H6.9a3.4 3.4 0 1 1 2.7-5.4l1.5-1.4A5.4 5.4 0 1 0 6.9 14h4.7v-3.4Zm.8 0V14h4.7a5.4 5.4 0 1 0-4.2-8.8l1.5 1.4a3.4 3.4 0 1 1 2.7 5.4h-4.7v-1.4Z"/>
+    </g>
+    <text x="74" y="48" font-family='"Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif' font-size="21" font-weight="400" fill="#F6EDF0">GeeksforGeeks</text>
+    <text x="74" y="72" font-family='"Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif' font-size="14.5" font-style="italic" fill="#B7A5AE">@yogita14</text>
+    <path d="M328 58 L340 46 M330 46 H340 V56" fill="none" stroke="#B7A5AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
