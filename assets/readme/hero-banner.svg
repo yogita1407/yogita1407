@@ -129,7 +129,7 @@
 
     <!-- B.Tech IT caption (arched frame removed) -->
     <g class="h-fade d2">
-      <text class="h-mono" x="1168" y="466" text-anchor="end" font-size="10.5" letter-spacing="1.4" fill="#B7A5AE">B.TECH IT · CGPA 9.3</text>
+      <text class="h-mono" x="1168" y="466" text-anchor="end" font-size="12" letter-spacing="1.4" fill="#B7A5AE">B.TECH IT · CGPA 9.3</text>
     </g>
 
     <!-- Layered cutout portrait slot (auto-populated by scripts/make-hero-portrait.py) -->
@@ -139,16 +139,16 @@
     <g class="h-fade d4"><g transform="translate(632 96)">
       <animateTransform attributeName="transform" type="translate" values="632 96;632 88;632 96" dur="6.5s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
       <rect width="144" height="50" rx="12" fill="#190B12" fill-opacity=".92" stroke="#D88CA8" stroke-opacity=".32"/>
-      <text class="h-mono" x="16" y="20" font-size="9" letter-spacing="1.2" fill="#B7A5AE">SYMPOSIUMS</text>
-      <text class="h-sans" x="16" y="39" font-size="13" font-weight="500" fill="#F6EDF0">5+ Paper Wins</text>
+      <text class="h-mono" x="16" y="20" font-size="10.5" letter-spacing="1.2" fill="#B7A5AE">SYMPOSIUM</text>
+      <text class="h-sans" x="16" y="39" font-size="15" font-weight="500" fill="#F6EDF0">5+ Paper Wins</text>
     </g></g>
 
     <!-- Floating chip B (bottom-right of portrait stage, clear of face) -->
     <g class="h-fade d5"><g transform="translate(838 394)">
       <animateTransform attributeName="transform" type="translate" values="838 394;838 386;838 394" dur="7s" begin="-3.2s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
       <rect width="330" height="50" rx="12" fill="#190B12" fill-opacity=".94" stroke="#D88CA8" stroke-opacity=".32"/>
-      <text class="h-mono" x="16" y="20" font-size="9" letter-spacing="1.2" fill="#B7A5AE">LEADERSHIP</text>
-      <text class="h-sans" x="16" y="38" font-size="12" font-weight="500" fill="#F6EDF0">Joint Secretary, Vice President &amp; Director</text>
+      <text class="h-mono" x="16" y="20" font-size="10.5" letter-spacing="1.2" fill="#B7A5AE">LEADERSHIP</text>
+      <text class="h-sans" x="16" y="38" font-size="14" font-weight="500" fill="#F6EDF0">Joint Secretary, Vice President &amp; Director</text>
     </g></g>
 
     <!-- LEFT COLUMN: EXACT copy & order from site/index.html (all transforms nested safely) -->
@@ -158,12 +158,12 @@
         <animate attributeName="r" values="3.5;4.5;3.5" dur="2.4s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="1;.5;1" dur="2.4s" repeatCount="indefinite"/>
       </circle>
-      <text class="h-sans" x="34" y="21.5" font-size="12.5" fill="#B7A5AE">Aspiring Software Developer · AI/ML &amp; Full-Stack</text>
+      <text class="h-sans" x="34" y="21.5" font-size="14.5" fill="#B7A5AE">Aspiring Software Developer · AI/ML &amp; Full-Stack</text>
     </g></g>
 
     <g class="h-rise d2">
       <line x1="68" y1="130" x2="104" y2="130" stroke="#D88CA8" stroke-opacity=".85"/>
-      <text class="h-mono" x="116" y="134" font-size="11.5" letter-spacing="3.2" fill="#D88CA8">AI · MACHINE LEARNING · FULL-STACK</text>
+      <text class="h-mono" x="116" y="134" font-size="13" letter-spacing="3.2" fill="#D88CA8">AI · MACHINE LEARNING · FULL-STACK</text>
     </g>
 
     <text class="h-serif h-rise d3" x="64" y="240" font-size="108" font-style="italic" font-weight="300" letter-spacing="-3" fill="url(#hero-name-grad)">L Yogita</text>
@@ -179,12 +179,12 @@
 
     <g class="h-rise d5"><g transform="translate(68 380)">
       <rect width="192" height="44" rx="22" fill="#6E1738" stroke="url(#hero-btn-grad)" stroke-width="1.2"/>
-      <text class="h-sans" x="96" y="27" text-anchor="middle" font-size="13.5" font-weight="500" fill="#F6EDF0">Explore My Work  →</text>
+      <text class="h-sans" x="96" y="27" text-anchor="middle" font-size="15.5" font-weight="500" fill="#F6EDF0">Explore My Work  →</text>
       <rect x="208" y="0" width="154" height="44" rx="22" fill="#27101C" fill-opacity=".4" stroke="#D88CA8" stroke-opacity=".35"/>
-      <text class="h-sans" x="285" y="27" text-anchor="middle" font-size="13.5" font-weight="500" fill="#F6EDF0">View Resume  ↗</text>
+      <text class="h-sans" x="285" y="27" text-anchor="middle" font-size="15.5" font-weight="500" fill="#F6EDF0">View Resume  ↗</text>
     </g></g>
 
-    <g class="h-fade d6"><g transform="translate(68 456)" font-size="12.5" fill="#B7A5AE">
+    <g class="h-fade d6"><g transform="translate(68 456)" font-size="14.5" fill="#B7A5AE">
       <text class="h-sans" x="0" y="0">Mail</text>
       <text class="h-sans" x="58" y="0">GitHub</text>
       <text class="h-sans" x="132" y="0">LinkedIn</text>
@@ -197,21 +197,21 @@
     <g clip-path="url(#ticker-clip)">
       <g>
         <animateTransform attributeName="transform" type="translate" from="0 0" to="-1360 0" dur="30s" repeatCount="indefinite"/>
-        <g transform="translate(0 516)" class="h-sans" font-size="13" fill="#B7A5AE">
-          <text x="24"><tspan class="h-serif" font-size="19" fill="#F6EDF0">9.3</tspan>  CGPA, B.Tech IT</text><text x="196" fill="#941F4D" font-size="10">✦</text>
-          <text x="234"><tspan class="h-serif" font-size="19" fill="#F6EDF0">5+</tspan>  Paper Presentation Wins</text><text x="458" fill="#941F4D" font-size="10">✦</text>
-          <text x="496"><tspan class="h-serif" font-size="19" fill="#F6EDF0">200+</tspan>  Competing Papers</text><text x="692" fill="#941F4D" font-size="10">✦</text>
-          <text x="730"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Java · Python</tspan>  Core Languages</text><text x="974" fill="#941F4D" font-size="10">✦</text>
-          <text x="1012"><tspan class="h-serif" font-size="19" fill="#F6EDF0">React · Node</tspan>  Full-Stack</text><text x="1210" fill="#941F4D" font-size="10">✦</text>
-          <text x="1248"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Leadership</tspan></text><text x="1352" fill="#941F4D" font-size="10">✦</text>
+        <g transform="translate(0 516)" class="h-sans" font-size="15" fill="#B7A5AE">
+          <text x="24"><tspan class="h-serif" font-size="19" fill="#F6EDF0">9.3</tspan>  CGPA, B.Tech IT</text><text x="196" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="234"><tspan class="h-serif" font-size="19" fill="#F6EDF0">5+</tspan>  Paper Presentation Wins</text><text x="458" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="496"><tspan class="h-serif" font-size="19" fill="#F6EDF0">200+</tspan>  Competing Papers</text><text x="692" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="730"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Java · Python</tspan>  Core Languages</text><text x="974" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="1012"><tspan class="h-serif" font-size="19" fill="#F6EDF0">React · Node</tspan>  Full-Stack</text><text x="1210" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="1248"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Leadership</tspan></text><text x="1352" fill="#941F4D" font-size="11.5">✦</text>
         </g>
-        <g transform="translate(1360 516)" class="h-sans" font-size="13" fill="#B7A5AE">
-          <text x="24"><tspan class="h-serif" font-size="19" fill="#F6EDF0">9.3</tspan>  CGPA, B.Tech IT</text><text x="196" fill="#941F4D" font-size="10">✦</text>
-          <text x="234"><tspan class="h-serif" font-size="19" fill="#F6EDF0">5+</tspan>  Paper Presentation Wins</text><text x="458" fill="#941F4D" font-size="10">✦</text>
-          <text x="496"><tspan class="h-serif" font-size="19" fill="#F6EDF0">200+</tspan>  Competing Papers</text><text x="692" fill="#941F4D" font-size="10">✦</text>
-          <text x="730"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Java · Python</tspan>  Core Languages</text><text x="974" fill="#941F4D" font-size="10">✦</text>
-          <text x="1012"><tspan class="h-serif" font-size="19" fill="#F6EDF0">React · Node</tspan>  Full-Stack</text><text x="1210" fill="#941F4D" font-size="10">✦</text>
-          <text x="1248"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Leadership</tspan></text><text x="1352" fill="#941F4D" font-size="10">✦</text>
+        <g transform="translate(1360 516)" class="h-sans" font-size="15" fill="#B7A5AE">
+          <text x="24"><tspan class="h-serif" font-size="19" fill="#F6EDF0">9.3</tspan>  CGPA, B.Tech IT</text><text x="196" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="234"><tspan class="h-serif" font-size="19" fill="#F6EDF0">5+</tspan>  Paper Presentation Wins</text><text x="458" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="496"><tspan class="h-serif" font-size="19" fill="#F6EDF0">200+</tspan>  Competing Papers</text><text x="692" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="730"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Java · Python</tspan>  Core Languages</text><text x="974" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="1012"><tspan class="h-serif" font-size="19" fill="#F6EDF0">React · Node</tspan>  Full-Stack</text><text x="1210" fill="#941F4D" font-size="11.5">✦</text>
+          <text x="1248"><tspan class="h-serif" font-size="19" fill="#F6EDF0">Leadership</tspan></text><text x="1352" fill="#941F4D" font-size="11.5">✦</text>
         </g>
       </g>
     </g>
