@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" role="img" aria-label="05 Coding Platforms: Problem solving, in practice.">
   <defs>
+    <linearGradient id="tpl-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190B12"/><stop offset="1" stop-color="#10070C"/></linearGradient>
+    <radialGradient id="tpl-glow" cx="18%" cy="20%" r="70%"><stop offset="0" stop-color="#6E1738" stop-opacity=".35"/><stop offset="1" stop-color="#190B12" stop-opacity="0"/></radialGradient>
     <linearGradient id="tpl-line" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0">
       <stop offset="0" stop-color="#C77B9B"/><stop offset=".6" stop-color="#701A3D"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
     </linearGradient>
@@ -18,18 +20,15 @@
     @keyframes tpl-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
     @keyframes tpl-draw { to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: reduce) { .tpl-in { animation: none; } .tpl-draw { animation: none; stroke-dashoffset: 0; } }
-    @media (prefers-color-scheme: light) {
-      .tpl-serif { fill: #190B12; }
-      .tpl-serif tspan { fill: #941F4D; }
-      .tpl-mono { fill: #6E1738; }
-      .tpl-mono tspan { fill: #941F4D; }
-    }
   </style>
-  <g class="tpl-in"><text class="tpl-mono" x="40" y="32" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">05</tspan>   CODING PLATFORMS</text></g>
-  <g class="tpl-in tpl-d2"><text class="tpl-serif" x="38" y="80" font-size="42" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Problem solving, <tspan font-style="italic" fill="url(#tpl-sheen)">in practice.</tspan></text></g>
-  <g class="tpl-in tpl-d3"><text class="tpl-mono" x="1160" y="32" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#B6A3AC">PROFILES</text></g>
-  <path class="tpl-draw" d="M40 100 H1160" stroke="url(#tpl-line)" stroke-width="1"/>
-  <circle cx="40" cy="100" r="7" fill="url(#tpl-pulse)" opacity="0">
+  <rect width="1200" height="112" rx="16" fill="url(#tpl-bg)"/>
+  <rect width="1200" height="112" rx="16" fill="url(#tpl-glow)"/>
+  <rect x=".5" y=".5" width="1199" height="111" rx="15.5" fill="none" stroke="#D88CA8" stroke-opacity=".16"/>
+  <g class="tpl-in"><text class="tpl-mono" x="40" y="34" font-size="12" letter-spacing="3" fill="#C77B9B"><tspan fill="#E5B5C7">05</tspan>   CODING PLATFORMS</text></g>
+  <g class="tpl-in tpl-d2"><text class="tpl-serif" x="38" y="78" font-size="42" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Problem solving, <tspan font-style="italic" fill="url(#tpl-sheen)">in practice.</tspan></text></g>
+  <g class="tpl-in tpl-d3"><text class="tpl-mono" x="1160" y="34" text-anchor="end" font-size="10.5" letter-spacing="2.4" fill="#B6A3AC">PROFILES</text></g>
+  <path class="tpl-draw" d="M40 98 H1160" stroke="url(#tpl-line)" stroke-width="1"/>
+  <circle cx="40" cy="98" r="7" fill="url(#tpl-pulse)" opacity="0">
     <animate attributeName="cx" values="40;1160" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
     <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2s" repeatCount="indefinite"/>
   </circle>
