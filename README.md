@@ -57,32 +57,14 @@
 </picture>
 </p>
 
-<p align="center">
+<p>
+<a href="https://yogita1407.github.io/yogita1407/#platforms">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/platforms-header.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/platforms-header-light.svg">
-    <img src="assets/readme/platforms-header-light.svg" width="99%" alt="06 Coding Platforms — Problem solving, in practice.">
-  </picture><br><a href="https://leetcode.com/u/Yogita14/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/platforms-leetcode.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/platforms-leetcode-light.svg">
-    <img src="assets/readme/platforms-leetcode-light.svg" width="33%" alt="LeetCode @Yogita14">
-  </picture></a><a href="https://www.geeksforgeeks.org/profile/yogita14?tab=overview"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/platforms-gfg.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/platforms-gfg-light.svg">
-    <img src="assets/readme/platforms-gfg-light.svg" width="33%" alt="GeeksforGeeks @yogita14">
-  </picture></a><a href="https://github.com/yogita1407"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/platforms-github.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/platforms-github-light.svg">
-    <img src="assets/readme/platforms-github-light.svg" width="33%" alt="GitHub @yogita1407">
-  </picture></a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yogita1407&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;border_radius=16&amp;bg_color=190B12&amp;title_color=E9B9CA&amp;text_color=B7A5AE&amp;icon_color=D88CA8&amp;custom_title=GitHub%20at%20a%20glance">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=yogita1407&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;border_radius=16&amp;bg_color=FDF6F8&amp;title_color=6E1738&amp;text_color=6B4554&amp;icon_color=941F4D&amp;custom_title=GitHub%20at%20a%20glance">
-    <img src="https://github-readme-stats.vercel.app/api?username=yogita1407&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;border_radius=16&amp;bg_color=FDF6F8&amp;title_color=6E1738&amp;text_color=6B4554&amp;icon_color=941F4D&amp;custom_title=GitHub%20at%20a%20glance" width="400" alt="GitHub at a glance — yogita1407">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/platforms-section.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/platforms-section-light.svg">
+    <img src="assets/readme/platforms-section-light.svg" width="100%" alt="06 Coding Platforms — Problem solving, in practice. LeetCode @Yogita14, GeeksforGeeks @yogita14, GitHub @yogita1407.">
   </picture>
+</a>
 </p>
 
 <p align="center">
