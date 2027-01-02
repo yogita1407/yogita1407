@@ -11,6 +11,26 @@
     <radialGradient id="pj-pulse"><stop offset="0" stop-color="#6E1738"/><stop offset=".5" stop-color="#941F4D" stop-opacity=".55"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></radialGradient>
     <linearGradient id="pj-scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#941F4D" stop-opacity="0"/><stop offset=".5" stop-color="#941F4D" stop-opacity=".14"/><stop offset="1" stop-color="#941F4D" stop-opacity="0"/></linearGradient>
     <linearGradient id="pj-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6E1738"/><stop offset=".45" stop-color="#941F4D"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
+    <radialGradient id="pl-stage-glow" cx="79%" cy="29%" r="65%"><stop offset="0" stop-color="#D88CA8" stop-opacity=".46"/><stop offset=".45" stop-color="#E9B9CA" stop-opacity=".28"/><stop offset="1" stop-color="#FDF6F8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pl-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF9FB"/><stop offset=".58" stop-color="#F6E2EA"/><stop offset="1" stop-color="#E9C2D2"/></linearGradient>
+    <linearGradient id="pl-hill-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D88CA8" stop-opacity=".62"/><stop offset="1" stop-color="#F4DEE7"/></linearGradient>
+    <linearGradient id="pl-hill-near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#941F4D" stop-opacity=".86"/><stop offset=".68" stop-color="#6E1738"/><stop offset="1" stop-color="#4B1128"/></linearGradient>
+    <linearGradient id="pl-road" x1="250" y1="226" x2="340" y2="76" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E9B9CA"/><stop offset=".5" stop-color="#FFF5F8"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+    <linearGradient id="pl-logo-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#941F4D"/><stop offset="1" stop-color="#6E1738"/></linearGradient>
+    <linearGradient id="pl-screen-glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#941F4D" stop-opacity=".2"/><stop offset="1" stop-color="#941F4D" stop-opacity="0"/></linearGradient>
+    <linearGradient id="pl-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/><stop offset="1" stop-color="#F6E4EC" stop-opacity=".72"/></linearGradient>
+    <radialGradient id="pl-beacon-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset=".42" stop-color="#E9B9CA" stop-opacity=".5"/><stop offset="1" stop-color="#FDF6F8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pl-bot-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F0DAE4"/></linearGradient>
+    <linearGradient id="pl-desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E7EE"/><stop offset="1" stop-color="#EAD0DC"/></linearGradient>
+    <clipPath id="pl-vis-clip"><rect width="420" height="288" rx="14"/></clipPath>
+    <clipPath id="pl-ide-clip"><rect x="64" y="140" width="96" height="100" rx="5"/></clipPath>
+    <radialGradient id="pf-stage-glow" cx="30%" cy="22%" r="72%"><stop offset="0" stop-color="#D88CA8" stop-opacity=".42"/><stop offset=".55" stop-color="#E9B9CA" stop-opacity=".22"/><stop offset="1" stop-color="#FDF6F8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pf-orb-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset=".45" stop-color="#E9B9CA" stop-opacity=".4"/><stop offset="1" stop-color="#FDF6F8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pf-win-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F7E8EF"/></linearGradient>
+    <linearGradient id="pf-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".94"/><stop offset="1" stop-color="#F5E3EB" stop-opacity=".78"/></linearGradient>
+    <pattern id="pf-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".95" fill="#6E1738" fill-opacity=".1"/></pattern>
+    <clipPath id="pf-vis-clip"><rect width="420" height="244" rx="14"/></clipPath>
+    <clipPath id="pf-screen-clip"><rect x="28" y="44" width="280" height="156" rx="0"/></clipPath>
     <clipPath id="pj-clip"><rect width="1200" height="840" rx="20"/></clipPath>
   </defs>
   <style>
@@ -22,10 +42,36 @@
     .pj-draw { stroke-dasharray: 1120; stroke-dashoffset: 1120; animation: pj-draw 1.8s cubic-bezier(.65,0,.35,1) .35s forwards; }
     .pj-trace-a { stroke-dasharray: 280 2620; stroke-dashoffset: 2900; animation: pj-trace 8s linear infinite; }
     .pj-trace-b { stroke-dasharray: 280 2520; stroke-dashoffset: 2800; animation: pj-trace 8s linear -4s infinite; }
+    .pl-flow { stroke-dasharray: 76 320; stroke-dashoffset: 396; animation: pl-flow 4.2s linear infinite; }
+    .pl-bob-1 { animation: pl-bob 4.8s ease-in-out infinite; }
+    .pl-bob-2 { animation: pl-bob 5.4s ease-in-out -1.8s infinite; }
+    .pl-bob-3 { animation: pl-bob 5s ease-in-out -3.1s infinite; }
+    .pl-bot-bob { animation: pl-bob-sm 4.2s ease-in-out infinite; }
+    .pl-flag { transform-box: view-box; transform-origin: 334px 48px; animation: pl-wave 2.8s ease-in-out infinite; }
+    .pl-blink { transform-box: fill-box; transform-origin: center; animation: pl-blink 4.6s infinite; }
+    .pl-caret { animation: pl-caret 1.1s steps(2, start) infinite; }
+    .pl-steam { animation: pl-steam 3.8s ease-in-out infinite; }
+    .pl-steam-2 { animation: pl-steam 3.8s ease-in-out 1.8s infinite; }
+    .pf-phone { animation: pl-bob 5.2s ease-in-out -1.1s infinite; }
+    .pf-float-a { animation: pl-bob-sm 4.4s ease-in-out -.6s infinite; }
+    .pf-float-b { animation: pl-bob-sm 4.9s ease-in-out -2.4s infinite; }
+    .pf-scroll { animation: pf-scroll 7s ease-in-out infinite; }
+    .pf-spin { transform-box: fill-box; transform-origin: center; animation: pf-spin 34s linear infinite; }
+    .pf-ring-pulse { transform-box: fill-box; transform-origin: center; animation: pf-pulse 3.6s ease-out infinite; }
+    @keyframes pf-scroll { 0%, 16% { transform: translateY(0); } 48%, 64% { transform: translateY(-20px); } 96%, 100% { transform: translateY(0); } }
+    @keyframes pf-spin { to { transform: rotate(360deg); } }
+    @keyframes pf-pulse { 0% { transform: scale(.6); opacity: .75; } 70%, 100% { transform: scale(1.9); opacity: 0; } }
     @keyframes pj-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes pj-draw { to { stroke-dashoffset: 0; } }
     @keyframes pj-trace { to { stroke-dashoffset: 0; } }
-    @media (prefers-reduced-motion: reduce) { .pj-in { animation: none; } .pj-draw { animation: none; stroke-dashoffset: 0; } .pj-trace-a, .pj-trace-b { display: none; } }
+    @keyframes pl-flow { to { stroke-dashoffset: 0; } }
+    @keyframes pl-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes pl-bob-sm { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3.5px); } }
+    @keyframes pl-wave { 0%, 100% { transform: skewY(0deg); } 50% { transform: skewY(-5deg); } }
+    @keyframes pl-blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(0.12); } }
+    @keyframes pl-caret { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes pl-steam { 0% { opacity: 0; transform: translateY(2px); } 35% { opacity: .65; } 100% { opacity: 0; transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) { .pj-in { animation: none; } .pj-draw { animation: none; stroke-dashoffset: 0; } .pj-trace-a, .pj-trace-b, .pl-flow, .pl-steam, .pl-steam-2, .pf-ring-pulse { display: none; } .pl-bob-1, .pl-bob-2, .pl-bob-3, .pl-bot-bob, .pl-flag, .pl-blink, .pl-caret, .pf-phone, .pf-float-a, .pf-float-b, .pf-scroll, .pf-spin { animation: none; } }
   </style>
 
   <rect width="1200" height="840" rx="20" fill="url(#pj-bg)"/>
@@ -57,33 +103,213 @@
     <rect width="1104" height="344" rx="16" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
     <rect class="pj-trace-a" width="1104" height="344" rx="16" fill="none" stroke="url(#pj-trace)" stroke-width="1.5" stroke-linecap="round"/>
 
-    <!-- Visual -->
+    <!-- Dynamic Pathlight scene (reference-inspired: summit road, floating cards, laptop learning path & AI tutor bot) -->
     <g transform="translate(26 28)">
-      <rect width="420" height="288" rx="14" fill="#FDF6F8" stroke="#6E1738" stroke-opacity=".18"/>
-      <rect x="20" y="34" width="240" height="38" rx="10" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
-      <text class="pj-mono" x="36" y="58" font-size="13.5" fill="#2A0C19">“personalized DSA tutor”</text>
-
-      <g transform="translate(16 114)" class="pj-mono" font-size="11.5">
-        <rect x="0" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
-        <text x="36" y="27" text-anchor="middle" fill="#2A0C19">Roadmap</text>
-        <rect x="79" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
-        <text x="115" y="27" text-anchor="middle" fill="#2A0C19">AI Tutor</text>
-        <rect x="158" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
-        <text x="194" y="27" text-anchor="middle" fill="#2A0C19">Hints</text>
-        <rect x="237" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
-        <text x="273" y="27" text-anchor="middle" fill="#2A0C19">LeetCode</text>
-        <rect x="316" y="0" width="72" height="46" rx="8" fill="#6E1738" stroke="#6E1738"/>
-        <text x="352" y="27" text-anchor="middle" fill="#F6EDF0">Progress</text>
-
-        <line x1="36" y1="62" x2="352" y2="62" stroke="#6E1738" stroke-opacity=".2" stroke-width="1"/>
-        <circle cx="36" cy="62" r="4" fill="#941F4D">
-          <animate attributeName="cx" values="36;115;194;273;352;36" dur="5s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values=".4;1;1;1;1;.4" dur="5s" repeatCount="indefinite"/>
+      <g clip-path="url(#pl-vis-clip)">
+        <rect width="420" height="288" fill="url(#pl-sky)"/>
+        <rect width="420" height="288" fill="url(#pl-stage-glow)"/>
+        <circle cx="334" cy="78" r="88" fill="url(#pl-beacon-glow)" opacity=".72">
+          <animate attributeName="r" values="80;98;80" dur="5.6s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".58;.85;.58" dur="5.6s" repeatCount="indefinite"/>
         </circle>
-      </g>
 
-      <rect x="20" y="216" width="380" height="42" rx="10" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".16"/>
-      <text class="pj-mono" x="36" y="242" font-size="13" letter-spacing=".5" fill="#6E1738">progressive hints · live test cases</text>
+        <!-- Distant hills & summit peak -->
+        <path d="M0 176 Q68 122 146 154 Q218 118 286 146 Q336 106 420 138 L420 288 L0 288 Z" fill="url(#pl-hill-far)"/>
+        <path d="M168 232 Q232 186 278 150 L334 78 L384 148 Q402 172 420 182 L420 288 L168 288 Z" fill="url(#pl-hill-near)"/>
+        <path d="M334 78 L314 140 L346 148 Z" fill="#FFFFFF" opacity=".16"/>
+
+        <!-- Summit Flag -->
+        <line x1="334" y1="44" x2="334" y2="80" stroke="#6E1738" stroke-width="1.8" stroke-linecap="round"/>
+        <path class="pl-flag" d="M334 45 L358 51.5 L334 58 Z" fill="#941F4D"/>
+        <circle cx="334" cy="43.5" r="2.2" fill="#6E1738"/>
+
+        <!-- Winding path climbing toward summit -->
+        <path d="M250 232 C292 222, 392 212, 376 182 C360 152, 294 156, 308 128 C320 106, 352 108, 334 80" fill="none" stroke="#2A0C19" stroke-opacity=".2" stroke-width="13" stroke-linecap="round"/>
+        <path d="M250 232 C292 222, 392 212, 376 182 C360 152, 294 156, 308 128 C320 106, 352 108, 334 80" fill="none" stroke="url(#pl-road)" stroke-width="5.5" stroke-linecap="round"/>
+        <path class="pl-flow" d="M250 232 C292 222, 392 212, 376 182 C360 152, 294 156, 308 128 C320 106, 352 108, 334 80" fill="none" stroke="#6E1738" stroke-width="2" stroke-linecap="round" stroke-opacity=".75"/>
+        <circle r="4" fill="#6E1738">
+          <animateMotion dur="4.2s" repeatCount="indefinite" path="M250 232 C292 222, 392 212, 376 182 C360 152, 294 156, 308 128 C320 106, 352 108, 334 80"/>
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="4.2s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Ambient sky sparkles -->
+        <g fill="#941F4D">
+          <circle cx="148" cy="24" r="1.2"><animate attributeName="opacity" values=".15;.65;.15" dur="3.6s" repeatCount="indefinite"/></circle>
+          <circle cx="298" cy="28" r="1.2"><animate attributeName="opacity" values=".15;.6;.15" dur="4.2s" begin="1s" repeatCount="indefinite"/></circle>
+          <circle cx="384" cy="48" r="1.1"><animate attributeName="opacity" values=".12;.55;.12" dur="3.9s" begin=".5s" repeatCount="indefinite"/></circle>
+          <circle cx="62" cy="96" r="1"><animate attributeName="opacity" values=".12;.5;.12" dur="4.8s" begin="2s" repeatCount="indefinite"/></circle>
+        </g>
+
+        <!-- Pathlight P + 4-point star emblem -->
+        <g transform="translate(20 20)">
+          <circle cx="18" cy="18" r="24" fill="url(#pl-beacon-glow)" opacity=".55"/>
+          <path d="M2 8 C2 3.6 5.6 0 10 0 L20 0 C31 0 38 7.6 38 17.5 C38 27.6 30.8 34.5 20 34.5 L12.5 34.5 L2 44 Z" fill="url(#pl-logo-grad)"/>
+          <g transform="translate(18.5 17.3)">
+            <path d="M0 -9.3 L2.4 -2.4 L9.3 0 L2.4 2.4 L0 9.3 L-2.4 2.4 L-9.3 0 L-2.4 -2.4 Z" fill="#FFF9FB">
+              <animateTransform attributeName="transform" type="scale" values="1;1.1;1" dur="3.4s" repeatCount="indefinite"/>
+            </path>
+          </g>
+        </g>
+
+        <!-- Subtle connecting arcs between floating cards -->
+        <path d="M142 74 Q162 60 176 58 M240 60 Q258 64 268 74" fill="none" stroke="#941F4D" stroke-opacity=".28" stroke-width="1" stroke-dasharray="3 4"/>
+
+        <!-- Floating Card 1: Better Coding (< />) -->
+        <g class="pl-bob-1">
+          <g transform="translate(82 48)">
+            <rect width="62" height="48" rx="10" fill="url(#pl-glass)" stroke="#941F4D" stroke-opacity=".3" stroke-width="1.1"/>
+            <path d="M23 16 L17 22 L23 28 M39 16 L45 22 L39 28 M33 13 L29 31" fill="none" stroke="#6E1738" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="17" y="36" width="28" height="3" rx="1.5" fill="#941F4D" fill-opacity=".42"/>
+          </g>
+        </g>
+
+        <!-- Floating Card 2: Smarter Learning (AI nodes) -->
+        <g class="pl-bob-2">
+          <g transform="translate(168 28)">
+            <rect width="66" height="50" rx="10" fill="url(#pl-glass)" stroke="#941F4D" stroke-opacity=".34" stroke-width="1.1"/>
+            <g stroke="#941F4D" stroke-width="1.2" fill="none">
+              <circle cx="23" cy="21" r="6" stroke-opacity=".8"/>
+              <circle cx="43" cy="21" r="6" stroke-opacity=".8"/>
+              <path d="M29 21 L37 21 M33 14 L33 28"/>
+            </g>
+            <circle cx="33" cy="21" r="2.6" fill="#6E1738">
+              <animate attributeName="opacity" values=".5;1;.5" dur="2.6s" repeatCount="indefinite"/>
+            </circle>
+            <rect x="18" y="37" width="30" height="3" rx="1.5" fill="#941F4D" fill-opacity=".45"/>
+          </g>
+        </g>
+
+        <!-- Floating Card 3: Brighter Future (Growth chart) -->
+        <g class="pl-bob-3">
+          <g transform="translate(254 58)">
+            <rect width="60" height="46" rx="10" fill="url(#pl-glass)" stroke="#941F4D" stroke-opacity=".3" stroke-width="1.1"/>
+            <rect x="15" y="24" width="5.5" height="9" rx="1.5" fill="#D88CA8"/>
+            <rect x="24" y="19" width="5.5" height="14" rx="1.5" fill="#941F4D"/>
+            <rect x="33" y="14" width="5.5" height="19" rx="1.5" fill="#6E1738"/>
+            <path d="M14 21 L26 14 L35 16 L45 8 M40 8 L45 8 L45 13" fill="none" stroke="#6E1738" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="16" y="37" width="28" height="3" rx="1.5" fill="#941F4D" fill-opacity=".4"/>
+          </g>
+        </g>
+
+        <!-- Desk surface -->
+        <path d="M0 244 L420 244 L420 288 L0 288 Z" fill="url(#pl-desk)"/>
+        <line x1="0" y1="244" x2="420" y2="244" stroke="#6E1738" stroke-opacity=".14"/>
+        <ellipse cx="162" cy="252" rx="112" ry="18" fill="url(#pl-screen-glow)"/>
+
+        <!-- Stacked DSA Books -->
+        <g transform="translate(324 210)">
+          <rect x="0" y="30" width="84" height="14" rx="3" fill="#4B132B" stroke="#FFFFFF" stroke-opacity=".2"/>
+          <rect x="6" y="33" width="6" height="8" rx="1" fill="#E9B9CA" fill-opacity=".55"/>
+          <rect x="18" y="35.5" width="44" height="2.6" rx="1.3" fill="#FFFFFF" fill-opacity=".6"/>
+          <rect x="5" y="16" width="76" height="14" rx="3" fill="#6E1738" stroke="#FFFFFF" stroke-opacity=".22"/>
+          <rect x="11" y="19" width="6" height="8" rx="1" fill="#E9B9CA" fill-opacity=".6"/>
+          <rect x="23" y="21.5" width="38" height="2.6" rx="1.3" fill="#FFFFFF" fill-opacity=".7"/>
+          <rect x="10" y="2" width="68" height="14" rx="3" fill="#941F4D" stroke="#FFFFFF" stroke-opacity=".25"/>
+          <rect x="16" y="5" width="5" height="8" rx="1" fill="#FFFFFF" fill-opacity=".65"/>
+          <rect x="27" y="7.5" width="28" height="2.6" rx="1.3" fill="#FFFFFF" fill-opacity=".85"/>
+        </g>
+
+        <!-- Mug + Steam -->
+        <g transform="translate(310 248)">
+          <path class="pl-steam" d="M10 -2 Q7 -8 10 -14" fill="none" stroke="#941F4D" stroke-width="1.2" stroke-linecap="round"/>
+          <path class="pl-steam-2" d="M17 -2 Q20 -9 17 -15" fill="none" stroke="#941F4D" stroke-width="1.2" stroke-linecap="round"/>
+          <rect x="4" y="0" width="20" height="22" rx="4" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+          <path d="M24 5 C29 5 29 16 24 16" fill="none" stroke="#DFC4CF" stroke-width="2.4" stroke-linecap="round"/>
+          <rect x="4" y="0" width="20" height="4" rx="2" fill="#D88CA8" fill-opacity=".3"/>
+          <path d="M14 9.5 C12.5 7.5 9.8 8.8 11.2 11.5 L14 14.5 L16.8 11.5 C18.2 8.8 15.5 7.5 14 9.5 Z" fill="#941F4D"/>
+        </g>
+
+        <!-- Open Laptop Frame -->
+        <g>
+          <rect x="54" y="130" width="218" height="122" rx="10" fill="#2A0C19" stroke="#6E1738" stroke-opacity=".35" stroke-width="1.5"/>
+          <!-- IDE Code Editor -->
+          <rect x="64" y="140" width="96" height="100" rx="5" fill="#190B12"/>
+          <g clip-path="url(#pl-ide-clip)">
+            <rect x="64" y="114" width="96" height="26" fill="url(#pj-scan)">
+              <animate attributeName="y" values="114;240" dur="4.2s" repeatCount="indefinite"/>
+            </rect>
+          </g>
+          <circle cx="72" cy="148" r="2" fill="#D88CA8"/>
+          <circle cx="79" cy="148" r="2" fill="#941F4D"/>
+          <circle cx="86" cy="148" r="2" fill="#F6EDF0" fill-opacity=".35"/>
+          <line x1="64" y1="154" x2="160" y2="154" stroke="#D88CA8" stroke-opacity=".14"/>
+          <rect x="72" y="162" width="28" height="3.2" rx="1.6" fill="#E9B9CA"/>
+          <rect x="104" y="162" width="22" height="3.2" rx="1.6" fill="#F6EDF0" fill-opacity=".35"/>
+          <rect x="80" y="172" width="44" height="3.2" rx="1.6" fill="#D88CA8" fill-opacity=".75"/>
+          <rect x="80" y="182" width="24" height="3.2" rx="1.6" fill="#941F4D"/>
+          <rect x="108" y="182" width="32" height="3.2" rx="1.6" fill="#F6EDF0" fill-opacity=".28"/>
+          <rect x="88" y="192" width="52" height="3.2" rx="1.6" fill="#E9B9CA" fill-opacity=".7"/>
+          <rect x="88" y="202" width="30" height="3.2" rx="1.6" fill="#D88CA8" fill-opacity=".6"/>
+          <rect x="122" y="202" width="2" height="6" rx="1" fill="#F6EDF0" class="pl-caret"/>
+          <rect x="80" y="214" width="38" height="3.2" rx="1.6" fill="#941F4D" fill-opacity=".8"/>
+          <rect x="72" y="224" width="18" height="3.2" rx="1.6" fill="#E9B9CA" fill-opacity=".65"/>
+
+          <!-- Learning Path Checklist -->
+          <rect x="168" y="140" width="94" height="100" rx="6" fill="#FFFFFF"/>
+          <rect x="176" y="148" width="46" height="4.5" rx="2.2" fill="#6E1738"/>
+          <rect x="176" y="155" width="28" height="2.4" rx="1.2" fill="#941F4D" fill-opacity=".4"/>
+          <line x1="183" y1="169" x2="183" y2="227" stroke="#D88CA8" stroke-width="1.6"/>
+          <circle cx="183" cy="169" r="5" fill="#6E1738"/>
+          <path d="M181 169 L182.5 170.5 L185.3 167.5" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="194" y="167.2" width="48" height="3.6" rx="1.8" fill="#2A0C19" fill-opacity=".75"/>
+          <circle cx="183" cy="183.5" r="5" fill="#6E1738"/>
+          <path d="M181 183.5 L182.5 185 L185.3 182" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="194" y="181.7" width="42" height="3.6" rx="1.8" fill="#2A0C19" fill-opacity=".7"/>
+          <circle cx="183" cy="198" r="5.5" fill="#FFFFFF" stroke="#941F4D" stroke-width="1.8"/>
+          <circle cx="183" cy="198" r="2.5" fill="#941F4D">
+            <animate attributeName="r" values="2;3.3;2" dur="1.8s" repeatCount="indefinite"/>
+          </circle>
+          <rect x="191" y="192.5" width="62" height="11" rx="4" fill="#941F4D" fill-opacity=".12"/>
+          <rect x="194" y="196.2" width="52" height="3.6" rx="1.8" fill="#6E1738"/>
+          <circle cx="183" cy="212.5" r="4" fill="#FFFFFF" stroke="#D88CA8" stroke-width="1.5"/>
+          <rect x="194" y="210.7" width="32" height="3.6" rx="1.8" fill="#6B4554" fill-opacity=".35"/>
+          <circle cx="183" cy="227" r="4" fill="#FFFFFF" stroke="#D88CA8" stroke-width="1.5"/>
+          <rect x="194" y="225.2" width="38" height="3.6" rx="1.8" fill="#6B4554" fill-opacity=".3"/>
+
+          <!-- Laptop Metallic Base -->
+          <path d="M32 252 L294 252 L286 262 Q284 265 278 265 L48 265 Q42 265 40 262 Z" fill="#C9A2B2" stroke="#6E1738" stroke-opacity=".22" stroke-width="1"/>
+          <rect x="138" y="254" width="50" height="3" rx="1.5" fill="#FFFFFF" fill-opacity=".55"/>
+        </g>
+
+        <!-- AI Tutor Robot Companion -->
+        <g class="pl-bot-bob">
+          <g transform="translate(274 148)">
+            <g transform="translate(-52 -42)">
+              <rect width="54" height="26" rx="11" fill="#FFFFFF" stroke="#941F4D" stroke-opacity=".22"/>
+              <path d="M40 25 L48 33 L45 24 Z" fill="#FFFFFF"/>
+              <circle cx="17" cy="13" r="2.6" fill="#941F4D"><animate attributeName="opacity" values=".3;1;.3" dur="1.4s" repeatCount="indefinite"/></circle>
+              <circle cx="27" cy="13" r="2.6" fill="#941F4D"><animate attributeName="opacity" values=".3;1;.3" dur="1.4s" begin=".25s" repeatCount="indefinite"/></circle>
+              <circle cx="37" cy="13" r="2.6" fill="#941F4D"><animate attributeName="opacity" values=".3;1;.3" dur="1.4s" begin=".5s" repeatCount="indefinite"/></circle>
+            </g>
+            <path d="M26 2 Q26 -8 18 -10" fill="none" stroke="#941F4D" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M18 -10 Q10 -15 11 -6 Q16 -3 18 -10 Z" fill="#941F4D"/>
+            <path d="M26 -4 Q32 -12 37 -7 Q34 -1 26 -4 Z" fill="#D88CA8"/>
+            <rect x="-3" y="13" width="8" height="16" rx="4" fill="#941F4D" stroke="#FFFFFF" stroke-width="1"/>
+            <rect x="47" y="13" width="8" height="16" rx="4" fill="#941F4D" stroke="#FFFFFF" stroke-width="1"/>
+            <rect x="2" y="2" width="48" height="36" rx="16" fill="url(#pl-bot-body)" stroke="#941F4D" stroke-opacity=".22"/>
+            <rect x="8" y="9" width="36" height="22" rx="10" fill="#2A0C19"/>
+            <g class="pl-blink" stroke="#F6EDF0" stroke-width="2.2" fill="none" stroke-linecap="round">
+              <path d="M15.5 20 Q19.5 14 23.5 20"/>
+              <path d="M28.5 20 Q32.5 14 36.5 20"/>
+            </g>
+            <circle cx="13.5" cy="24" r="2" fill="#D88CA8" opacity=".68"/>
+            <circle cx="38.5" cy="24" r="2" fill="#D88CA8" opacity=".68"/>
+            <rect x="11" y="40" width="30" height="22" rx="11" fill="url(#pl-bot-body)" stroke="#941F4D" stroke-opacity=".2"/>
+            <path d="M26 46 L27.6 50 L31.6 51.4 L27.6 52.8 L26 56.8 L24.4 52.8 L20.4 51.4 L24.4 50 Z" fill="#941F4D"/>
+            <path d="M11 46 Q0 44 -6 36" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+            <circle cx="-7" cy="35" r="3" fill="#941F4D"/>
+            <path d="M41 47 Q49 52 50 57" fill="none" stroke="#F0DAE4" stroke-width="4.5" stroke-linecap="round"/>
+          </g>
+        </g>
+
+        <!-- Foreground botanical corner leaves -->
+        <g fill="#941F4D" fill-opacity=".26" stroke="#6E1738" stroke-opacity=".18" stroke-width=".8">
+          <path d="M-4 288 Q4 242 28 228 Q26 264 6 288 Z"/>
+          <path d="M6 288 Q28 258 54 260 Q38 282 18 288 Z" fill="#6E1738" fill-opacity=".34"/>
+          <path d="M-6 254 Q18 248 26 268 Q8 274 -6 254 Z"/>
+        </g>
+      </g>
+      <rect width="420" height="288" rx="14" fill="none" stroke="#6E1738" stroke-opacity=".22"/>
     </g>
 
     <!-- Copy -->
@@ -157,27 +383,155 @@
       </g>
     </g>
 
-    <!-- Visual -->
+    <!-- Dynamic Personal Portfolio visual (responsive desktop + mobile mockup, circular hero preview, motion curve & theme switcher) -->
     <g transform="translate(656 26)">
-      <rect width="420" height="244" rx="14" fill="#FDF6F8" stroke="#6E1738" stroke-opacity=".18"/>
-      <rect x="74" y="30" width="146" height="180" rx="10" fill="#F4E3EB" stroke="#6E1738" stroke-opacity=".16" transform="rotate(-8 147 120)"/>
-      <g transform="translate(134 24) rotate(3 73 90)">
-        <rect width="146" height="182" rx="10" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".24"/>
-        <rect x="18" y="26" width="110" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
-        <rect x="18" y="46" width="82" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
-        <rect x="18" y="66" width="110" height="6" rx="3" fill="#D88CA8"/>
-        <rect x="18" y="86" width="94" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
-        <rect x="18" y="106" width="72" height="6" rx="3" fill="#941F4D"/>
-        <rect x="18" y="126" width="102" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
-        <rect x="0" y="0" width="146" height="44" fill="url(#pj-scan)">
-          <animate attributeName="y" values="-44;182" dur="3.8s" repeatCount="indefinite"/>
-        </rect>
+      <g clip-path="url(#pf-vis-clip)">
+        <rect width="420" height="244" fill="#FDF6F8"/>
+        <rect width="420" height="244" fill="url(#pf-stage-glow)"/>
+        <rect width="420" height="244" fill="url(#pf-dots)"/>
+        <circle cx="244" cy="102" r="96" fill="url(#pf-orb-glow)" opacity=".65">
+          <animate attributeName="r" values="88;106;88" dur="5.8s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Ambient sky sparkles -->
+        <g fill="#941F4D">
+          <circle cx="20" cy="18" r="1.1"><animate attributeName="opacity" values=".15;.65;.15" dur="3.8s" repeatCount="indefinite"/></circle>
+          <circle cx="394" cy="24" r="1.2"><animate attributeName="opacity" values=".12;.6;.12" dur="4.4s" begin="1s" repeatCount="indefinite"/></circle>
+          <circle cx="388" cy="222" r="1.1"><animate attributeName="opacity" values=".15;.55;.15" dur="4s" begin=".6s" repeatCount="indefinite"/></circle>
+        </g>
+
+        <!-- Desktop Browser Window (Portfolio Live Preview) -->
+        <g>
+          <rect x="28" y="22" width="280" height="178" rx="12" fill="url(#pf-win-bg)" stroke="#6E1738" stroke-opacity=".24" stroke-width="1.2"/>
+          <!-- Browser top chrome -->
+          <rect x="28" y="22" width="280" height="22" rx="12" fill="#F2E0E8"/>
+          <rect x="28" y="34" width="280" height="10" fill="#F2E0E8"/>
+          <line x1="28" y1="44" x2="308" y2="44" stroke="#6E1738" stroke-opacity=".12"/>
+          <circle cx="42" cy="33" r="2.6" fill="#D88CA8"/>
+          <circle cx="52" cy="33" r="2.6" fill="#941F4D"/>
+          <circle cx="62" cy="33" r="2.6" fill="#6E1738" fill-opacity=".28"/>
+          <!-- URL bar pill -->
+          <rect x="86" y="28" width="152" height="10" rx="5" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".16"/>
+          <rect x="96" y="31.5" width="46" height="3" rx="1.5" fill="#941F4D" fill-opacity=".4"/>
+          <rect x="278" y="28.5" width="18" height="9" rx="4.5" fill="#E9C6D4"/>
+          <circle cx="283" cy="33" r="2.6" fill="#6E1738"/>
+
+          <!-- Viewport Content (scrolling smoothly) -->
+          <g clip-path="url(#pf-screen-clip)">
+            <g class="pf-scroll">
+              <!-- Mini Nav -->
+              <rect x="44" y="54" width="14" height="5" rx="2.5" fill="#6E1738"/>
+              <g fill="#6B4554" fill-opacity=".35">
+                <rect x="172" y="55" width="20" height="3" rx="1.5"/>
+                <rect x="198" y="55" width="20" height="3" rx="1.5"/>
+                <rect x="224" y="55" width="20" height="3" rx="1.5"/>
+                <rect x="250" y="55" width="24" height="3" rx="1.5" fill="#941F4D" fill-opacity=".8"/>
+              </g>
+              <!-- Mini Hero Left (Typography bars + CTAs) -->
+              <rect x="44" y="72" width="48" height="5" rx="2.5" fill="#D88CA8"/>
+              <rect x="44" y="84" width="96" height="11" rx="3" fill="#2A0C19"/>
+              <rect x="44" y="100" width="76" height="11" rx="3" fill="#941F4D"/>
+              <rect x="44" y="117" width="112" height="3.2" rx="1.6" fill="#6B4554" fill-opacity=".55"/>
+              <rect x="44" y="124" width="88" height="3.2" rx="1.6" fill="#6B4554" fill-opacity=".38"/>
+              <!-- Mini CTAs -->
+              <rect x="44" y="135" width="46" height="12" rx="6" fill="#6E1738"/>
+              <rect x="96" y="135" width="40" height="12" rx="6" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".35"/>
+
+              <!-- Click ripple on primary CTA -->
+              <circle class="pf-ring-pulse" cx="67" cy="141" r="6" fill="none" stroke="#941F4D" stroke-width="1"/>
+
+              <!-- Mini Hero Right (Circular Portrait Ring) -->
+              <circle cx="244" cy="102" r="34" fill="#D88CA8" fill-opacity=".28"/>
+              <circle class="pf-spin" cx="244" cy="102" r="39" fill="none" stroke="#941F4D" stroke-opacity=".42" stroke-width="1" stroke-dasharray="3 6"/>
+              <circle cx="244" cy="102" r="28" fill="#FFFFFF" stroke="#941F4D" stroke-opacity=".42" stroke-width="1.2"/>
+              <circle cx="244" cy="95" r="8" fill="#941F4D" fill-opacity=".8"/>
+              <path d="M227 121 C228 110 260 110 261 121" fill="#6E1738" fill-opacity=".75"/>
+
+              <!-- Mini Bento Cards Row underneath -->
+              <g transform="translate(44 162)">
+                <rect x="0" y="0" width="70" height="44" rx="7" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+                <rect x="9" y="10" width="24" height="4" rx="2" fill="#941F4D"/>
+                <rect x="9" y="19" width="52" height="3" rx="1.5" fill="#6E1738" fill-opacity=".2"/>
+                <rect x="9" y="26" width="40" height="3" rx="1.5" fill="#6E1738" fill-opacity=".14"/>
+                <rect x="9" y="34" width="22" height="4" rx="2" fill="#D88CA8"/>
+
+                <rect x="78" y="0" width="70" height="44" rx="7" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+                <rect x="87" y="10" width="28" height="4" rx="2" fill="#6E1738"/>
+                <rect x="87" y="19" width="48" height="3" rx="1.5" fill="#6E1738" fill-opacity=".2"/>
+                <rect x="87" y="26" width="36" height="3" rx="1.5" fill="#6E1738" fill-opacity=".14"/>
+                <rect x="87" y="34" width="26" height="4" rx="2" fill="#941F4D" fill-opacity=".55"/>
+
+                <rect x="156" y="0" width="70" height="44" rx="7" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+                <rect x="165" y="10" width="22" height="4" rx="2" fill="#2A0C19"/>
+                <rect x="165" y="19" width="50" height="3" rx="1.5" fill="#6E1738" fill-opacity=".2"/>
+                <rect x="165" y="26" width="42" height="3" rx="1.5" fill="#6E1738" fill-opacity=".14"/>
+                <rect x="165" y="34" width="24" height="4" rx="2" fill="#D88CA8"/>
+              </g>
+            </g>
+
+            <!-- Soft vertical viewport shimmer scan -->
+            <rect x="28" y="0" width="280" height="44" fill="url(#pj-scan)">
+              <animate attributeName="y" values="0;200" dur="4.6s" repeatCount="indefinite"/>
+            </rect>
+          </g>
+        </g>
+
+        <!-- Responsive Mobile Phone Preview (overlapping right) -->
+        <g class="pf-phone">
+          <g transform="translate(314 58)">
+            <rect width="84" height="162" rx="15" fill="#2A0C19" stroke="#6E1738" stroke-opacity=".35" stroke-width="1.6"/>
+            <rect x="6" y="8" width="72" height="146" rx="10" fill="#FDF6F8"/>
+            <rect x="28" y="11" width="28" height="4.5" rx="2.2" fill="#E9CBD7"/>
+            <circle cx="42" cy="40" r="15" fill="#FFFFFF" stroke="#941F4D" stroke-opacity=".42"/>
+            <circle cx="42" cy="36.5" r="4.5" fill="#941F4D"/>
+            <path d="M33 50 C34 44 50 44 51 50" fill="#6E1738" fill-opacity=".8"/>
+            <rect x="18" y="62" width="48" height="5.5" rx="2.7" fill="#2A0C19"/>
+            <rect x="24" y="71" width="36" height="4" rx="2" fill="#941F4D"/>
+            <rect x="21" y="80" width="42" height="9" rx="4.5" fill="#6E1738"/>
+            <rect x="14" y="96" width="56" height="22" rx="5" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+            <rect x="20" y="102" width="22" height="3" rx="1.5" fill="#941F4D"/>
+            <rect x="20" y="109" width="40" height="2.6" rx="1.3" fill="#6E1738" fill-opacity=".2"/>
+            <rect x="14" y="123" width="56" height="22" rx="5" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+            <rect x="20" y="129" width="26" height="3" rx="1.5" fill="#6E1738"/>
+            <rect x="20" y="136" width="34" height="2.6" rx="1.3" fill="#6E1738" fill-opacity=".2"/>
+          </g>
+        </g>
+
+        <!-- Floating Theme Palette / Light-Dark Chip (top-right) -->
+        <g class="pf-float-a">
+          <g transform="translate(278 14)">
+            <rect width="74" height="30" rx="15" fill="url(#pf-glass)" stroke="#6E1738" stroke-opacity=".24" stroke-width="1"/>
+            <circle cx="17" cy="15" r="7" fill="#FDF6F8" stroke="#6E1738" stroke-opacity=".3" stroke-width=".8"/>
+            <path d="M17 8 A7 7 0 0 0 17 22 Z" fill="#6E1738"/>
+            <circle cx="34" cy="15" r="4" fill="#6E1738"/>
+            <circle cx="46" cy="15" r="4" fill="#941F4D"/>
+            <circle cx="58" cy="15" r="4" fill="#D88CA8"/>
+          </g>
+        </g>
+
+        <!-- Floating Motion / Easing Curve Chip (bottom-left) -->
+        <g class="pf-float-b">
+          <g transform="translate(14 182)">
+            <rect width="98" height="46" rx="10" fill="#FFFFFF" fill-opacity=".96" stroke="#6E1738" stroke-opacity=".22" stroke-width="1"/>
+            <line x1="12" y1="34" x2="86" y2="34" stroke="#6E1738" stroke-opacity=".14"/>
+            <line x1="12" y1="12" x2="12" y2="34" stroke="#6E1738" stroke-opacity=".14"/>
+            <path d="M12 34 C30 34, 34 12, 86 12" fill="none" stroke="#941F4D" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="32" cy="34" r="2.2" fill="#D88CA8"/>
+            <circle cx="34" cy="12" r="2.2" fill="#D88CA8"/>
+            <circle r="3.4" fill="#6E1738">
+              <animateMotion dur="3.4s" repeatCount="indefinite" path="M12 34 C30 34, 34 12, 86 12"/>
+            </circle>
+          </g>
+        </g>
+
+        <!-- Subtle floating pointer cursor clicking hero area -->
+        <g>
+          <path d="M0 0 L0 12 L3.4 9.2 L6 14 L8 13 L5.4 8.2 L9.5 7.8 Z" fill="#2A0C19" stroke="#FFFFFF" stroke-width=".9">
+            <animateTransform attributeName="transform" type="translate" values="110 156; 70 140; 70 140; 218 118; 110 156" keyTimes="0; .32; .52; .78; 1" dur="6.4s" repeatCount="indefinite"/>
+          </path>
+        </g>
       </g>
-      <g transform="translate(166 168)">
-        <rect width="234" height="52" rx="10" fill="#FFFFFF" fill-opacity=".96" stroke="#6E1738" stroke-opacity=".22"/>
-        <text class="pj-mono" x="14" y="21" font-size="11.5" fill="#2A0C19">UI · Responsive &amp; Interactive</text>
-        <text class="pj-mono" x="14" y="39" font-size="11.5" fill="#6E1738">UX · Smooth animations</text>
-      </g>
+      <rect width="420" height="244" rx="14" fill="none" stroke="#6E1738" stroke-opacity=".2"/>
     </g>
   </g></g>
 </svg>
