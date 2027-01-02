@@ -84,6 +84,11 @@
     .d1 { animation-delay: .1s; } .d2 { animation-delay: .25s; } .d3 { animation-delay: .42s; }
     .d4 { animation-delay: .62s; } .d5 { animation-delay: .82s; } .d6 { animation-delay: 1.05s; }
     .h-frame { stroke-dasharray: 980; stroke-dashoffset: 980; animation: h-draw 2s cubic-bezier(.65,0,.35,1) .7s forwards; }
+    .h-social { cursor: pointer; }
+    .h-social-bg { fill: #941F4D; fill-opacity: 0; stroke: #D88CA8; stroke-opacity: 0; transition: fill-opacity .24s ease, stroke-opacity .24s ease; }
+    .h-social-label { transition: fill .24s ease; }
+    .h-social:hover .h-social-bg { fill-opacity: .28; stroke-opacity: .55; }
+    .h-social:hover .h-social-label { fill: #F6EDF0; }
     @keyframes h-rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes h-fade { from { opacity: 0; } to { opacity: 1; } }
     @keyframes h-draw { to { stroke-dashoffset: 0; } }
@@ -185,11 +190,11 @@
     </g></g>
 
     <g class="h-fade d6"><g transform="translate(68 456)" font-size="14.5" fill="#DFD0D7">
-      <text class="h-sans" x="0" y="0">Mail</text>
-      <text class="h-sans" x="64" y="0">GitHub</text>
-      <text class="h-sans" x="148" y="0">LinkedIn</text>
-      <text class="h-sans" x="242" y="0">GeeksForGeeks</text>
-      <text class="h-sans" x="378" y="0">LeetCode</text>
+      <g class="h-social"><rect class="h-social-bg" x="-12" y="-21" width="56" height="30" rx="15"/><text class="h-sans h-social-label" x="16" y="0" text-anchor="middle">Mail</text></g>
+      <g class="h-social"><rect class="h-social-bg" x="52" y="-21" width="74" height="30" rx="15"/><text class="h-sans h-social-label" x="89" y="0" text-anchor="middle">GitHub</text></g>
+      <g class="h-social"><rect class="h-social-bg" x="136" y="-21" width="84" height="30" rx="15"/><text class="h-sans h-social-label" x="178" y="0" text-anchor="middle">LinkedIn</text></g>
+      <g class="h-social"><rect class="h-social-bg" x="230" y="-21" width="128" height="30" rx="15"/><text class="h-sans h-social-label" x="294" y="0" text-anchor="middle">GeeksForGeeks</text></g>
+      <g class="h-social"><rect class="h-social-bg" x="366" y="-21" width="88" height="30" rx="15"/><text class="h-sans h-social-label" x="410" y="0" text-anchor="middle">LeetCode</text></g>
     </g></g>
 
     <!-- Seamless ticker marquee matching .ticker -->

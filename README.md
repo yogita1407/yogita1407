@@ -8,13 +8,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://yogita1407.github.io/yogita1407/"><img src="https://img.shields.io/badge/Explore_My_Work-Live_Portfolio-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=githubpages" alt="Explore My Work — Live Portfolio"></a>
-  <a href="https://yogita1407.github.io/yogita1407/resume.html"><img src="https://img.shields.io/badge/View_Resume-HTML_/_PDF-941F4D?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=readthedocs" alt="View Resume"></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lyogita009@gmail.com"><img src="https://img.shields.io/badge/Mail-lyogita009@gmail.com-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=gmail" alt="Mail lyogita009@gmail.com"></a>
-  <a href="https://www.linkedin.com/in/yogita14"><img src="https://img.shields.io/badge/LinkedIn-yogita14-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=linkedin" alt="LinkedIn yogita14"></a>
-</p>
-
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/about-section.svg">
@@ -32,13 +25,19 @@
 </p>
 
 <p>
-<a href="https://github.com/yogita1407">
+<a href="https://github.com/yogita1407?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/projects-section.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/readme/projects-section-light.svg">
     <img src="assets/readme/projects-section-light.svg" width="100%" alt="03 Projects — Projects built with purpose. 01 Pathlight: AI-Powered Personalized DSA Learning Platform (React.js, JavaScript, Node.js, Express.js, SQLite, REST APIs, AI/LLM Integration, LeetCode API). 02 Personal Portfolio Website (React.js, HTML5, CSS3, JavaScript).">
   </picture>
 </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yogita1407/pathlight"><strong>Pathlight ↗</strong></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/yogita1407/portfolio_yogita"><strong>Personal Portfolio Website ↗</strong></a>
 </p>
 
 <p>

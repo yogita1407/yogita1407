@@ -37,6 +37,9 @@
     .pj-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .pj-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
     .pj-sans { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pj-title-link { cursor: pointer; }
+    .pj-title-link text { transition: fill .24s ease; }
+    .pj-title-link:hover text { fill: #E9B9CA; text-decoration: underline; }
     .pj-in { animation: pj-in 1s cubic-bezier(.16,1,.3,1) both; }
     .d1 { animation-delay: .06s; } .d2 { animation-delay: .16s; } .d3 { animation-delay: .28s; }
     .pj-draw { stroke-dasharray: 1120; stroke-dashoffset: 1120; animation: pj-draw 1.8s cubic-bezier(.65,0,.35,1) .35s forwards; }
@@ -315,7 +318,9 @@
     <!-- Copy -->
     <g transform="translate(476 44)">
       <text class="pj-mono" x="0" y="0" font-size="13" letter-spacing="2.2" fill="#B7A5AE"><tspan fill="#D88CA8">01</tspan>   AI · EDTECH · FULL-STACK</text>
-      <text class="pj-serif" x="0" y="42" font-size="38" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Pathlight</text>
+      <a class="pj-title-link" href="https://github.com/yogita1407/pathlight" target="_blank" rel="noopener">
+        <text class="pj-serif" x="0" y="42" font-size="38" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Pathlight <tspan font-size="22" fill="#D88CA8">↗</tspan></text>
+      </a>
       <text class="pj-serif" x="0" y="68" font-size="17" font-style="italic" fill="#E9B9CA">AI-Powered Personalized DSA Learning Platform</text>
 
       <text class="pj-sans" x="0" y="98" font-size="14.5" fill="#B7A5AE">Developed an AI-driven DSA learning platform that generates personalized</text>
@@ -357,7 +362,9 @@
     <!-- Copy -->
     <g transform="translate(32 42)">
       <text class="pj-mono" x="0" y="0" font-size="13" letter-spacing="2.2" fill="#B7A5AE"><tspan fill="#D88CA8">02</tspan>   FRONTEND · UI/UX</text>
-      <text class="pj-serif" x="0" y="42" font-size="35" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Personal Portfolio Website</text>
+      <a class="pj-title-link" href="https://github.com/yogita1407/portfolio_yogita" target="_blank" rel="noopener">
+        <text class="pj-serif" x="0" y="42" font-size="35" font-weight="300" letter-spacing="-1" fill="#F6EDF0">Personal Portfolio Website <tspan font-size="20" fill="#D88CA8">↗</tspan></text>
+      </a>
       <text class="pj-sans" x="0" y="76" font-size="14.5" fill="#B7A5AE">Designed and developed a modern, responsive personal portfolio website</text>
       <text class="pj-sans" x="0" y="97" font-size="14.5" fill="#B7A5AE">featuring interactive layouts, smooth animations, intuitive navigation,</text>
       <text class="pj-sans" x="0" y="118" font-size="14.5" fill="#B7A5AE">and modern UI/UX principles.</text>

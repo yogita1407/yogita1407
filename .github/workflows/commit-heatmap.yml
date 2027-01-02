@@ -29,12 +29,12 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/generate-commit-heatmap.mjs
 
-      - name: Commit updated SVG
+      - name: Commit updated SVGs
         run: |
-          if [ -n "$(git status --porcelain assets/readme/github-commit-heatmap.svg)" ]; then
+          if [ -n "$(git status --porcelain assets/readme/github-commit-heatmap.svg assets/readme/github-commit-heatmap-light.svg)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/readme/github-commit-heatmap.svg
-            git commit -m "chore: refresh GitHub commit heatmap SVG"
+            git add assets/readme/github-commit-heatmap.svg assets/readme/github-commit-heatmap-light.svg
+            git commit -m "chore: refresh GitHub commit heatmap SVGs (light & dark)"
             git push
           fi

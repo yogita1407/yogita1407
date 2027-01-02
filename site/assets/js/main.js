@@ -410,7 +410,59 @@ function initCounters() {
   els.forEach((el) => io.observe(el));
 }
 
+/* ---------------------------------------------------------------- Theme --- */
+function initTheme() {
+  const btn = $("[data-theme-toggle]");
+  const meta = $('meta[data-theme-color]');
+  const systemLight = window.matchMedia("(prefers-color-scheme: light)");
+
+  const apply = (theme, persist = false) => {
+    const resolved = theme === "light" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", resolved);
+    meta?.setAttribute("content", resolved === "light" ? "#FDF6F8" : "#10070C");
+    if (btn) {
+      const next = resolved === "light" ? "dark" : "light";
+      btn.setAttribute("aria-label", `Switch to ${next} theme`);
+      btn.setAttribute("aria-pressed", String(resolved === "light"));
+    }
+    if (persist) {
+      try {
+        localStorage.setItem("ly-theme", resolved);
+      } catch {
+        /* storage unavailable — keep runtime preference */
+      }
+    }
+  };
+
+  let initial = systemLight.matches ? "light" : "dark";
+  try {
+    const saved = localStorage.getItem("ly-theme");
+    if (saved === "light" || saved === "dark") initial = saved;
+  } catch {
+    /* storage unavailable — use system preference */
+  }
+  apply(initial, false);
+
+  btn?.addEventListener("click", () => {
+    const current =
+      document.documentElement.getAttribute("data-theme") === "light"
+        ? "light"
+        : "dark";
+    apply(current === "light" ? "dark" : "light", true);
+  });
+
+  systemLight.addEventListener("change", (e) => {
+    try {
+      if (localStorage.getItem("ly-theme")) return;
+    } catch {
+      /* ignore */
+    }
+    apply(e.matches ? "light" : "dark", false);
+  });
+}
+
 /* --------------------------------------------------------------- Boot --- */
+initTheme();
 initNav();
 initReveals();
 initScrollFallbacks();
