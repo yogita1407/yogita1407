@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" role="img" aria-labelledby="pj-t pj-d">
+  <title id="pj-t">04 Projects — Projects built with purpose.</title>
+  <desc id="pj-d">Pathlight — AI-Powered Personalized DSA Learning Platform. Personal Portfolio Website — modern, responsive personal portfolio website.</desc>
+  <defs>
+    <linearGradient id="pj-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDF6F8"/><stop offset="1" stop-color="#F5E5EC"/></linearGradient>
+    <radialGradient id="pj-glow-a" cx="22%" cy="32%" r="55%"><stop offset="0" stop-color="#D88CA8" stop-opacity=".28"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pj-glow-b" cx="82%" cy="74%" r="55%"><stop offset="0" stop-color="#D88CA8" stop-opacity=".24"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pj-orb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#941F4D" stop-opacity=".09"/><stop offset="1" stop-color="#941F4D" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pj-line" gradientUnits="userSpaceOnUse" x1="48" y1="0" x2="1152" y2="0"><stop offset="0" stop-color="#941F4D"/><stop offset=".6" stop-color="#D88CA8"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
+    <linearGradient id="pj-sheen" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#941F4D"/><stop offset=".5" stop-color="#6E1738"/><stop offset="1" stop-color="#941F4D"/><animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.4;1" dur="7s" begin="1.4s" repeatCount="indefinite"/></linearGradient>
+    <radialGradient id="pj-pulse"><stop offset="0" stop-color="#6E1738"/><stop offset=".5" stop-color="#941F4D" stop-opacity=".55"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pj-scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#941F4D" stop-opacity="0"/><stop offset=".5" stop-color="#941F4D" stop-opacity=".14"/><stop offset="1" stop-color="#941F4D" stop-opacity="0"/></linearGradient>
+    <linearGradient id="pj-trace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6E1738"/><stop offset=".45" stop-color="#941F4D"/><stop offset="1" stop-color="#D88CA8" stop-opacity="0"/></linearGradient>
+    <clipPath id="pj-clip"><rect width="1200" height="840" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .pj-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pj-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pj-sans { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .pj-in { animation: pj-in 1s cubic-bezier(.16,1,.3,1) both; }
+    .d1 { animation-delay: .06s; } .d2 { animation-delay: .16s; } .d3 { animation-delay: .28s; }
+    .pj-draw { stroke-dasharray: 1120; stroke-dashoffset: 1120; animation: pj-draw 1.8s cubic-bezier(.65,0,.35,1) .35s forwards; }
+    .pj-trace-a { stroke-dasharray: 280 2620; stroke-dashoffset: 2900; animation: pj-trace 8s linear infinite; }
+    .pj-trace-b { stroke-dasharray: 280 2520; stroke-dashoffset: 2800; animation: pj-trace 8s linear -4s infinite; }
+    @keyframes pj-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes pj-draw { to { stroke-dashoffset: 0; } }
+    @keyframes pj-trace { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .pj-in { animation: none; } .pj-draw { animation: none; stroke-dashoffset: 0; } .pj-trace-a, .pj-trace-b { display: none; } }
+  </style>
+
+  <rect width="1200" height="840" rx="20" fill="url(#pj-bg)"/>
+  <rect width="1200" height="840" rx="20" fill="url(#pj-glow-a)"/>
+  <rect width="1200" height="840" rx="20" fill="url(#pj-glow-b)"/>
+  <g clip-path="url(#pj-clip)">
+    <ellipse cx="860" cy="400" rx="340" ry="200" fill="url(#pj-orb)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-240 60;0 0" dur="20s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+    </ellipse>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="839" rx="19.5" fill="none" stroke="#6E1738" stroke-opacity=".16"/>
+
+  <!-- Heading band -->
+  <g class="pj-in d1">
+    <text class="pj-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">04</tspan>   PROJECTS</text>
+    <text class="pj-mono" x="1152" y="46" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#6B4554">SELECTED WORK</text>
+  </g>
+  <g class="pj-in d2">
+    <text class="pj-serif" x="46" y="94" font-size="40" font-weight="300" letter-spacing="-1" fill="#2A0C19">Projects built with <tspan font-style="italic" fill="url(#pj-sheen)">purpose.</tspan></text>
+  </g>
+  <path class="pj-draw" d="M48 118 H1152" stroke="url(#pj-line)" stroke-width="1"/>
+  <circle cx="48" cy="118" r="7" fill="url(#pj-pulse)" opacity="0">
+    <animate attributeName="cx" values="48;1152" dur="6s" begin="2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Project 1: Pathlight -->
+  <g class="pj-in d2"><g transform="translate(48 146)">
+    <rect width="1104" height="344" rx="16" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+    <rect class="pj-trace-a" width="1104" height="344" rx="16" fill="none" stroke="url(#pj-trace)" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Visual -->
+    <g transform="translate(26 28)">
+      <rect width="420" height="288" rx="14" fill="#FDF6F8" stroke="#6E1738" stroke-opacity=".18"/>
+      <rect x="20" y="34" width="240" height="38" rx="10" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+      <text class="pj-mono" x="36" y="58" font-size="13.5" fill="#2A0C19">“personalized DSA tutor”</text>
+
+      <g transform="translate(16 114)" class="pj-mono" font-size="11.5">
+        <rect x="0" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
+        <text x="36" y="27" text-anchor="middle" fill="#2A0C19">Roadmap</text>
+        <rect x="79" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
+        <text x="115" y="27" text-anchor="middle" fill="#2A0C19">AI Tutor</text>
+        <rect x="158" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
+        <text x="194" y="27" text-anchor="middle" fill="#2A0C19">Hints</text>
+        <rect x="237" y="0" width="72" height="46" rx="8" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".22"/>
+        <text x="273" y="27" text-anchor="middle" fill="#2A0C19">LeetCode</text>
+        <rect x="316" y="0" width="72" height="46" rx="8" fill="#6E1738" stroke="#6E1738"/>
+        <text x="352" y="27" text-anchor="middle" fill="#F6EDF0">Progress</text>
+
+        <line x1="36" y1="62" x2="352" y2="62" stroke="#6E1738" stroke-opacity=".2" stroke-width="1"/>
+        <circle cx="36" cy="62" r="4" fill="#941F4D">
+          <animate attributeName="cx" values="36;115;194;273;352;36" dur="5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".4;1;1;1;1;.4" dur="5s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <rect x="20" y="216" width="380" height="42" rx="10" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".16"/>
+      <text class="pj-mono" x="36" y="242" font-size="13" letter-spacing=".5" fill="#6E1738">progressive hints · live test cases</text>
+    </g>
+
+    <!-- Copy -->
+    <g transform="translate(476 44)">
+      <text class="pj-mono" x="0" y="0" font-size="13" letter-spacing="2.2" fill="#6B4554"><tspan fill="#941F4D">01</tspan>   AI · EDTECH · FULL-STACK</text>
+      <text class="pj-serif" x="0" y="42" font-size="38" font-weight="300" letter-spacing="-1" fill="#2A0C19">Pathlight</text>
+      <text class="pj-serif" x="0" y="68" font-size="17" font-style="italic" fill="#6E1738">AI-Powered Personalized DSA Learning Platform</text>
+
+      <text class="pj-sans" x="0" y="98" font-size="14.5" fill="#6B4554">Developed an AI-driven DSA learning platform that generates personalized</text>
+      <text class="pj-sans" x="0" y="118" font-size="14.5" fill="#6B4554">learning roadmaps based on users' career goals, knowledge levels, and</text>
+      <text class="pj-sans" x="0" y="138" font-size="14.5" fill="#6B4554">preferred programming languages.</text>
+
+      <line x1="0" y1="156" x2="600" y2="156" stroke="#6E1738" stroke-opacity=".14"/>
+      <g transform="translate(0 182)">
+        <text class="pj-serif" x="0" y="0" font-size="21" font-weight="300" fill="#2A0C19">AI Tutor</text>
+        <text class="pj-sans" x="0" y="19" font-size="12.5" fill="#6B4554">progressive AI-generated hints</text>
+
+        <text class="pj-serif" x="206" y="0" font-size="21" font-weight="300" fill="#2A0C19">LeetCode</text>
+        <text class="pj-sans" x="206" y="19" font-size="12.5" fill="#6B4554">live test case execution</text>
+
+        <text class="pj-serif" x="404" y="0" font-size="21" font-weight="300" fill="#2A0C19">Tracking</text>
+        <text class="pj-sans" x="404" y="19" font-size="12.5" fill="#6B4554">personalized practice &amp; progress</text>
+      </g>
+      <line x1="0" y1="214" x2="600" y2="214" stroke="#6E1738" stroke-opacity=".14"/>
+
+      <g transform="translate(0 232)" class="pj-mono" font-size="12" fill="#6E1738">
+        <rect x="0" y="0" width="84" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="42" y="17" text-anchor="middle">React.js</text>
+        <rect x="92" y="0" width="98" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="141" y="17" text-anchor="middle">JavaScript</text>
+        <rect x="198" y="0" width="78" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="237" y="17" text-anchor="middle">Node.js</text>
+        <rect x="284" y="0" width="96" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="332" y="17" text-anchor="middle">Express.js</text>
+        <rect x="388" y="0" width="72" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="424" y="17" text-anchor="middle">SQLite</text>
+        <rect x="468" y="0" width="92" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="514" y="17" text-anchor="middle">REST APIs</text>
+
+        <rect x="0" y="34" width="160" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".26"/><text x="80" y="51" text-anchor="middle">AI/LLM Integration</text>
+        <rect x="168" y="34" width="122" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".26"/><text x="229" y="51" text-anchor="middle">LeetCode API</text>
+      </g>
+    </g>
+  </g></g>
+
+  <!-- Project 2: Personal Portfolio Website -->
+  <g class="pj-in d3"><g transform="translate(48 514)">
+    <rect width="1104" height="296" rx="16" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".18"/>
+    <rect class="pj-trace-b" width="1104" height="296" rx="16" fill="none" stroke="url(#pj-trace)" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Copy -->
+    <g transform="translate(32 42)">
+      <text class="pj-mono" x="0" y="0" font-size="13" letter-spacing="2.2" fill="#6B4554"><tspan fill="#941F4D">02</tspan>   FRONTEND · UI/UX</text>
+      <text class="pj-serif" x="0" y="42" font-size="35" font-weight="300" letter-spacing="-1" fill="#2A0C19">Personal Portfolio Website</text>
+      <text class="pj-sans" x="0" y="76" font-size="14.5" fill="#6B4554">Designed and developed a modern, responsive personal portfolio website</text>
+      <text class="pj-sans" x="0" y="97" font-size="14.5" fill="#6B4554">featuring interactive layouts, smooth animations, intuitive navigation,</text>
+      <text class="pj-sans" x="0" y="118" font-size="14.5" fill="#6B4554">and modern UI/UX principles.</text>
+
+      <line x1="0" y1="138" x2="594" y2="138" stroke="#6E1738" stroke-opacity=".14"/>
+      <g transform="translate(0 164)">
+        <text class="pj-serif" x="0" y="0" font-size="21" font-weight="300" fill="#2A0C19">Responsive</text>
+        <text class="pj-sans" x="0" y="19" font-size="12.5" fill="#6B4554">mobile to desktop layouts</text>
+
+        <text class="pj-serif" x="200" y="0" font-size="21" font-weight="300" fill="#2A0C19">Interactive</text>
+        <text class="pj-sans" x="200" y="19" font-size="12.5" fill="#6B4554">smooth motion &amp; layouts</text>
+
+        <text class="pj-serif" x="398" y="0" font-size="21" font-weight="300" fill="#2A0C19">Intuitive</text>
+        <text class="pj-sans" x="398" y="19" font-size="12.5" fill="#6B4554">modern UI/UX navigation</text>
+      </g>
+      <line x1="0" y1="196" x2="594" y2="196" stroke="#6E1738" stroke-opacity=".14"/>
+
+      <g transform="translate(0 214)" class="pj-mono" font-size="12" fill="#6E1738">
+        <rect x="0" y="0" width="84" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="42" y="17" text-anchor="middle">React.js</text>
+        <rect x="94" y="0" width="76" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="132" y="17" text-anchor="middle">HTML5</text>
+        <rect x="180" y="0" width="68" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="214" y="17" text-anchor="middle">CSS3</text>
+        <rect x="258" y="0" width="98" height="26" rx="13" fill="#F8ECF1" stroke="#6E1738" stroke-opacity=".22"/><text x="307" y="17" text-anchor="middle">JavaScript</text>
+      </g>
+    </g>
+
+    <!-- Visual -->
+    <g transform="translate(656 26)">
+      <rect width="420" height="244" rx="14" fill="#FDF6F8" stroke="#6E1738" stroke-opacity=".18"/>
+      <rect x="74" y="30" width="146" height="180" rx="10" fill="#F4E3EB" stroke="#6E1738" stroke-opacity=".16" transform="rotate(-8 147 120)"/>
+      <g transform="translate(134 24) rotate(3 73 90)">
+        <rect width="146" height="182" rx="10" fill="#FFFFFF" stroke="#6E1738" stroke-opacity=".24"/>
+        <rect x="18" y="26" width="110" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
+        <rect x="18" y="46" width="82" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
+        <rect x="18" y="66" width="110" height="6" rx="3" fill="#D88CA8"/>
+        <rect x="18" y="86" width="94" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
+        <rect x="18" y="106" width="72" height="6" rx="3" fill="#941F4D"/>
+        <rect x="18" y="126" width="102" height="6" rx="3" fill="#6E1738" fill-opacity=".14"/>
+        <rect x="0" y="0" width="146" height="44" fill="url(#pj-scan)">
+          <animate attributeName="y" values="-44;182" dur="3.8s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <g transform="translate(166 168)">
+        <rect width="234" height="52" rx="10" fill="#FFFFFF" fill-opacity=".96" stroke="#6E1738" stroke-opacity=".22"/>
+        <text class="pj-mono" x="14" y="21" font-size="11.5" fill="#2A0C19">UI · Responsive &amp; Interactive</text>
+        <text class="pj-mono" x="14" y="39" font-size="11.5" fill="#6E1738">UX · Smooth animations</text>
+      </g>
+    </g>
+  </g></g>
+</svg>
