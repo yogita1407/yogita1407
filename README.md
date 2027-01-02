@@ -25,15 +25,31 @@
 </p>
 
 <p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/title-projects.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/title-projects-light.svg">
+  <img src="assets/readme/title-projects-light.svg" width="100%" alt="03 Projects — Projects built with purpose.">
+</picture>
+</p>
+
+<p>
+<a href="https://github.com/yogita1407/pathlight">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/projects-section.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/projects-section-light.svg">
-    <img
-      src="assets/readme/projects-section-light.svg"
-      width="100%"
-      alt="Projects — Pathlight and Personal Portfolio Website"
-    >
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-pathlight.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-pathlight-light.svg">
+    <img src="assets/readme/project-pathlight-light.svg" width="100%" alt="Pathlight — AI-Powered Personalized DSA Learning Platform">
   </picture>
+</a>
+</p>
+
+<p>
+<a href="https://github.com/yogita1407/portfolio_yogita">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-portfolio.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-portfolio-light.svg">
+    <img src="assets/readme/project-portfolio-light.svg" width="100%" alt="Personal Portfolio Website">
+  </picture>
+</a>
 </p>
 
 <p>
