@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 504" width="1200" height="504" role="img" aria-labelledby="hm-title hm-desc">
+  <title id="hm-title">GitHub contributions for @yogita1407</title>
+  <desc id="hm-desc">13 contributions from 28 Dec 2025 to 2 Jan 2027: 1 active day of 371, longest streak 1 consecutive day, busiest day 13 (2 Jan 2027). Source: public GitHub contribution calendar for @yogita1407.</desc>
+  <defs>
+    <linearGradient id="hm-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#FDF6F8"/>
+      <stop offset="1" stop-color="#F6E8EE"/>
+    </linearGradient>
+    <radialGradient id="hm-glow-bg" cx="12%" cy="8%" r="65%">
+      <stop offset="0" stop-color="#D88CA8" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hm-orb-a" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#D88CA8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hm-orb-b" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#941F4D" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#941F4D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hm-trace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6E1738"/>
+      <stop offset=".45" stop-color="#941F4D"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hm-line" gradientUnits="userSpaceOnUse" x1="52" y1="0" x2="1148" y2="0">
+      <stop offset="0" stop-color="#941F4D" stop-opacity=".45"/>
+      <stop offset=".55" stop-color="#D88CA8" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#941F4D" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="hm-stat-sheen" gradientUnits="userSpaceOnUse" x1="-260" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#941F4D" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#D88CA8" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#941F4D" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1500 0;1500 0" keyTimes="0;.45;1" dur="7.5s" begin="1.2s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="hm-grid-scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#941F4D" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#941F4D" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#941F4D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hm-pulse">
+      <stop offset="0" stop-color="#6E1738"/>
+      <stop offset=".45" stop-color="#941F4D" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#D88CA8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hm-empty-cells" x="96" y="266" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="0.5" y="0.5" width="15" height="15" rx="3.2" fill="#F0DFE5" stroke="#6E1738" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="hm-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="hm-clip"><rect width="1200" height="504" rx="24"/></clipPath>
+    <clipPath id="hm-grid-clip"><rect x="96" y="266" width="1060" height="140" rx="4"/></clipPath>
+  </defs>
+  <style>
+    .hm-serif { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hm-mono { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hm-sans { font-family: "Fraunces", Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .hm-fade { animation: hm-fade .9s ease both; }
+    .hm-d2 { animation-delay: .18s; }
+    .hm-d3 { animation-delay: .36s; }
+    .hm-trace { stroke-dasharray: 320 3020; stroke-dashoffset: 3340; animation: hm-trace 9s linear infinite; }
+    .hm-draw { stroke-dasharray: 1120; stroke-dashoffset: 1120; animation: hm-draw 1.8s cubic-bezier(.65,0,.35,1) .3s forwards; }
+    @keyframes hm-fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes hm-trace { to { stroke-dashoffset: 0; } }
+    @keyframes hm-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hm-fade { animation: none; }
+      .hm-trace, .hm-anim { display: none; }
+      .hm-draw { animation: none; stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#hm-clip)">
+    <rect width="1200" height="504" rx="24" fill="url(#hm-bg)"/>
+    <rect width="1200" height="504" rx="24" fill="url(#hm-glow-bg)"/>
+
+    <g class="hm-anim">
+      <ellipse cx="260" cy="140" rx="340" ry="200" fill="url(#hm-orb-a)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;160 30;0 0" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      </ellipse>
+      <ellipse cx="980" cy="360" rx="320" ry="180" fill="url(#hm-orb-b)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;-140 -40;0 0" dur="22s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      </ellipse>
+    </g>
+
+    <rect x="48" y="106" width="1104" height="106" rx="14" fill="url(#hm-stat-sheen)" class="hm-anim"/>
+
+    <rect x=".5" y=".5" width="1199" height="503" rx="23.5" fill="none" stroke="#6E1738" stroke-opacity=".18"/>
+    <rect class="hm-trace" x=".5" y=".5" width="1199" height="503" rx="23.5" fill="none" stroke="url(#hm-trace)" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Top bar -->
+    <g class="hm-fade">
+      <g transform="translate(52 44)">
+        <rect width="268" height="44" rx="22" fill="#F4E4EB" stroke="#6E1738" stroke-opacity=".16"/>
+        <rect x="4" y="4" width="88" height="36" rx="18" fill="#6E1738">
+          <animate attributeName="fill-opacity" values=".9;1;.9" dur="3.6s" repeatCount="indefinite"/>
+        </rect>
+        <text class="hm-sans" x="48" y="27" text-anchor="middle" font-size="14.5" font-weight="500" fill="#F6EDF0">Full year</text>
+        <text class="hm-sans" x="136" y="27" text-anchor="middle" font-size="14.5" fill="#6B4554">6 months</text>
+        <text class="hm-sans" x="220" y="27" text-anchor="middle" font-size="14.5" fill="#6B4554">90 days</text>
+      </g>
+
+      <g transform="translate(860 50)">
+        <rect x="0" y="-12" width="88" height="20" rx="4" fill="#941F4D" fill-opacity=".12">
+          <animate attributeName="fill-opacity" values=".1;.2;.1" dur="3.2s" repeatCount="indefinite"/>
+        </rect>
+        <text class="hm-mono" x="44" y="2" text-anchor="middle" font-size="12" letter-spacing="1" fill="#6E1738">REAL DATA</text>
+        <text class="hm-mono" x="96" y="2" font-size="13" fill="#6B4554">Public GitHub calendar for</text>
+        <text class="hm-mono" x="288" y="22" text-anchor="end" font-size="13" fill="#6E1738">@yogita1407<tspan fill="#6B4554"> · snapshot 2 Jan 2027</tspan></text>
+      </g>
+    </g>
+
+    <!-- 4-column Stats Row -->
+    <g class="hm-fade hm-d2">
+      <g transform="translate(52 132)">
+        <text class="hm-mono" x="0" y="0" font-size="13.5" letter-spacing="1.8" fill="#6B4554">CONTRIBUTIONS</text>
+        <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#2A0C19">13</text>
+        <text class="hm-mono" x="0" y="70" font-size="13" fill="#6B4554">28 Dec 2025 – 2 Jan 2027</text>
+      </g>
+      <g transform="translate(332 132)">
+        <text class="hm-mono" x="0" y="0" font-size="13.5" letter-spacing="1.8" fill="#6B4554">ACTIVE DAYS</text>
+        <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#2A0C19">1</text>
+        <text class="hm-mono" x="0" y="70" font-size="13" fill="#6B4554">of 371 days</text>
+      </g>
+      <g transform="translate(600 132)">
+        <text class="hm-mono" x="0" y="0" font-size="13.5" letter-spacing="1.8" fill="#6B4554">LONGEST STREAK</text>
+        <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#2A0C19">1</text>
+        <text class="hm-mono" x="0" y="70" font-size="13" fill="#6B4554">consecutive days</text>
+      </g>
+      <g transform="translate(868 132)">
+        <text class="hm-mono" x="0" y="0" font-size="13.5" letter-spacing="1.8" fill="#6B4554">BUSIEST DAY</text>
+        <text class="hm-serif" x="0" y="48" font-size="46" font-weight="300" fill="#2A0C19">13</text>
+        <text class="hm-mono" x="0" y="70" font-size="13" fill="#6B4554">2 Jan 2027</text>
+      </g>
+    </g>
+
+    <!-- Animated divider line -->
+    <path class="hm-draw" d="M52 224 H1148" stroke="url(#hm-line)" stroke-width="1"/>
+    <circle class="hm-anim" cx="52" cy="224" r="8" fill="url(#hm-pulse)" opacity="0">
+      <animate attributeName="cx" values="52;1148" dur="6.5s" begin="1.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/>
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6.5s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Month labels -->
+    <g class="hm-fade hm-d2 hm-mono" font-size="14.5" fill="#6B4554">
+      <text x="96" y="252">Jan</text>
+      <text x="196" y="252">Feb</text>
+      <text x="276" y="252">Mar</text>
+      <text x="356" y="252">Apr</text>
+      <text x="436" y="252">May</text>
+      <text x="536" y="252">Jun</text>
+      <text x="616" y="252">Jul</text>
+      <text x="696" y="252">Aug</text>
+      <text x="796" y="252">Sept</text>
+      <text x="876" y="252">Oct</text>
+      <text x="976" y="252">Nov</text>
+      <text x="1056" y="252">Dec</text>
+      <text x="1136" y="252">Jan</text>
+    </g>
+
+    <!-- Weekday labels -->
+    <g class="hm-mono" font-size="13.5" fill="#6B4554" text-anchor="end">
+      <text x="84" y="298">Mon</text>
+      <text x="84" y="338">Wed</text>
+      <text x="84" y="378">Fri</text>
+    </g>
+
+    <!-- Exact 53x7 contribution grid with gentle light sweep -->
+    <g class="hm-fade hm-d3">
+      <rect x="96" y="266" width="1060" height="140" fill="url(#hm-empty-cells)"/>
+      <g clip-path="url(#hm-grid-clip)" class="hm-anim">
+        <rect x="-180" y="266" width="180" height="140" fill="url(#hm-grid-scan)">
+          <animate attributeName="x" values="-180;1220" dur="9s" begin="1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+      <rect class="hm-anim" x="1132" y="382" width="24" height="24" rx="6" fill="none" stroke="#941F4D" stroke-width="1.4" opacity="0">
+        <animate attributeName="opacity" values="0;.65;0" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="1136" y="386" width="16" height="16" rx="3.5" fill="#6E1738" filter="url(#hm-glow)">
+        <animate attributeName="fill-opacity" values=".84;1;.84" dur="2.8s" repeatCount="indefinite"/>
+        <title>13 contributions · Saturday, 2 January 2027</title>
+      </rect>
+    </g>
+
+    <!-- Footer readout & Legend -->
+    <g class="hm-fade hm-d3">
+      <text class="hm-sans" x="52" y="458" font-size="16" fill="#6B4554"><tspan font-weight="600" fill="#2A0C19">13 contributions</tspan> · Saturday, 2 January 2027</text>
+      <g transform="translate(996 446)">
+        <text class="hm-mono" x="0" y="11" font-size="14.5" fill="#6B4554">Less</text>
+        <rect x="36" y="0" width="13" height="13" rx="3" fill="#F0DFE5" stroke="#6E1738" stroke-opacity=".08"/>
+        <rect x="53" y="0" width="13" height="13" rx="3" fill="#DFACC0"/>
+        <rect x="70" y="0" width="13" height="13" rx="3" fill="#BF6C8C"/>
+        <rect x="87" y="0" width="13" height="13" rx="3" fill="#941F4D"/>
+        <rect x="104" y="0" width="13" height="13" rx="3" fill="#6E1738"/>
+        <text class="hm-mono" x="125" y="11" font-size="14.5" fill="#6B4554">More</text>
+      </g>
+    </g>
+  </g>
+</svg>

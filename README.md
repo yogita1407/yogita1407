@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://yogita1407.github.io/yogita1407/"><img src="https://img.shields.io/badge/Explore_My_Work-Live_Portfolio-6E1738?style=flat-square&labelColor=190B12&logoColor=F6EDF0&logo=githubpages" alt="Explore My Work — Portfolio"></a>
-  <a href="https://yogita1407.github.io/yogita1407/resume.html"><img src="https://img.shields.io/badge/View_Resume-HTML_/_PDF-941F4D?style=flat-square&labelColor=190B12&logoColor=F6EDF0&logo=readthedocs" alt=" Resume"></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lyogita009@gmail.com"><img src="https://img.shields.io/badge/Mail-lyogita009@gmail.com-6E1738?style=flat-square&labelColor=190B12&logoColor=F6EDF0&logo=gmail" alt="Mail lyogita009@gmail.com"></a>
-  <a href="https://www.linkedin.com/in/yogita14"><img src="https://img.shields.io/badge/LinkedIn-yogita14-6E1738?style=flat-square&labelColor=190B12&logoColor=F6EDF0&logo=linkedin" alt="LinkedIn yogita14"></a>
+  <a href="https://yogita1407.github.io/yogita1407/"><img src="https://img.shields.io/badge/Explore_My_Work-Live_Portfolio-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=githubpages" alt="Explore My Work — Live Portfolio"></a>
+  <a href="https://yogita1407.github.io/yogita1407/resume.html"><img src="https://img.shields.io/badge/View_Resume-HTML_/_PDF-941F4D?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=readthedocs" alt="View Resume"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lyogita009@gmail.com"><img src="https://img.shields.io/badge/Mail-lyogita009@gmail.com-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=gmail" alt="Mail lyogita009@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/yogita14"><img src="https://img.shields.io/badge/LinkedIn-yogita14-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=linkedin" alt="LinkedIn yogita14"></a>
 </p>
 
 <p>
@@ -25,17 +25,9 @@
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/skills-section.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/skills-section-light.svg">
-  <img src="assets/readme/skills-section-light.svg" width="100%" alt="02 Skills — Technologies I work with, and apply. 01 Programming Languages (Java, Python, C++, JavaScript, SQL); 02 Frontend (React.js, HTML5, CSS3); 03 Backend (Node.js, Express.js); 04 Databases (MySQL, MongoDB, PostgreSQL); 05 Tools & Platforms (Git, GitHub, VS Code).">
-</picture>
-</p>
-
-<p>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/education-section.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/education-section-light.svg">
-  <img src="assets/readme/education-section-light.svg" width="100%" alt="03 Education — Academic foundation in IT. B.Tech in Information Technology, Ganadipathy Tulsi's Jain Engineering College, Vellore, Tamil Nadu (2024–2028), CGPA: 9.3 / 10. Relevant Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks.">
+  <img src="assets/readme/education-section-light.svg" width="100%" alt="02 Education — Academic foundation in IT. B.Tech in Information Technology, Ganadipathy Tulsi's Jain Engineering College, Vellore, Tamil Nadu (2024–2028), CGPA: 9.3 / 10. Relevant Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks.">
 </picture>
 </p>
 
@@ -44,30 +36,38 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/projects-section.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/readme/projects-section-light.svg">
-    <img src="assets/readme/projects-section-light.svg" width="100%" alt="04 Projects — Projects built with purpose. 01 Pathlight: AI-Powered Personalized DSA Learning Platform (React.js, JavaScript, Node.js, Express.js, SQLite, REST APIs, AI/LLM Integration, LeetCode API). 02 Personal Portfolio Website (React.js, HTML5, CSS3, JavaScript).">
+    <img src="assets/readme/projects-section-light.svg" width="100%" alt="03 Projects — Projects built with purpose. 01 Pathlight: AI-Powered Personalized DSA Learning Platform (React.js, JavaScript, Node.js, Express.js, SQLite, REST APIs, AI/LLM Integration, LeetCode API). 02 Personal Portfolio Website (React.js, HTML5, CSS3, JavaScript).">
   </picture>
 </a>
 </p>
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/platforms-section.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/platforms-section-light.svg">
-  <img src="assets/readme/platforms-section-light.svg" width="100%" alt="05 Coding Platforms — Problem solving, in practice. LeetCode @Yogita14, GeeksforGeeks @yogita14, GitHub @yogita1407.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/skills-section.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/skills-section-light.svg">
+  <img src="assets/readme/skills-section-light.svg" width="100%" alt="04 Skills — Technologies I work with, and apply. 01 Programming Languages (Java, Python, C++, JavaScript, SQL); 02 Frontend (React.js, HTML5, CSS3); 03 Backend (Node.js, Express.js); 04 Databases (MySQL, MongoDB, PostgreSQL); 05 Tools & Platforms (Git, GitHub, VS Code).">
 </picture>
-</p>
-<p align="center">
-  <a href="https://leetcode.com/u/Yogita14/"><img src="https://img.shields.io/badge/LeetCode-@Yogita14-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=leetcode" alt="LeetCode @Yogita14"></a>
-  <a href="https://www.geeksforgeeks.org/profile/yogita14?tab=overview"><img src="https://img.shields.io/badge/GeeksforGeeks-@yogita14-941F4D?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=geeksforgeeks" alt="GeeksforGeeks @yogita14"></a>
-  <a href="https://github.com/yogita1407"><img src="https://img.shields.io/badge/GitHub-@yogita1407-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=github" alt="GitHub @yogita1407"></a>
 </p>
 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/achievements-section.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/readme/achievements-section-light.svg">
-  <img src="assets/readme/achievements-section-light.svg" width="100%" alt="06 Achievements — Recognition & leadership. Leadership: Joint Secretary · Vice President · Director. Paper Presentation: Won paper presentation competitions across 5+ college symposiums, earning recognition among 200+ papers presented. Academics: CGPA 9.3, B.Tech in Information Technology (2024–2028).">
+  <img src="assets/readme/achievements-section-light.svg" width="100%" alt="05 Achievements — Recognition & leadership. Leadership: Joint Secretary · Vice President · Director. Paper Presentation: Won paper presentation competitions across 5+ college symposiums, earning recognition among 200+ papers presented. Academics: CGPA 9.3, B.Tech in Information Technology (2024–2028).">
 </picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/platforms-section.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/platforms-section-light.svg">
+  <img src="assets/readme/platforms-section-light.svg" width="100%" alt="06 Coding Platforms — Problem solving, in practice. LeetCode @Yogita14, GeeksforGeeks @yogita14, GitHub @yogita1407.">
+</picture>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/u/Yogita14/"><img src="https://img.shields.io/badge/LeetCode-@Yogita14-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=leetcode" alt="LeetCode @Yogita14"></a>
+  <a href="https://www.geeksforgeeks.org/profile/yogita14?tab=overview"><img src="https://img.shields.io/badge/GeeksforGeeks-@yogita14-941F4D?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=geeksforgeeks" alt="GeeksforGeeks @yogita14"></a>
+  <a href="https://github.com/yogita1407"><img src="https://img.shields.io/badge/GitHub-@yogita1407-6E1738?style=for-the-badge&labelColor=190B12&logoColor=F6EDF0&logo=github" alt="GitHub @yogita1407"></a>
 </p>
 
 <p align="center">

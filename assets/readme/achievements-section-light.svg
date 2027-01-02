@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 434" width="1200" height="434" role="img" aria-labelledby="ach-title ach-desc">
-  <title id="ach-title">06 Achievements — Recognition &amp; leadership.</title>
+  <title id="ach-title">05 Achievements — Recognition &amp; leadership.</title>
   <desc id="ach-desc">Joint Secretary, Vice President, and Director of the Rotaract Club. Paper Presentation: Won paper presentation competitions across 5+ college symposiums, earning recognition among 200+ papers presented. CGPA 9.3, B.Tech in Information Technology (2024–2028).</desc>
   <defs>
     <linearGradient id="ach-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDF6F8"/><stop offset="1" stop-color="#F5E5EC"/></linearGradient>
@@ -42,7 +42,7 @@
 
   <!-- Heading band -->
   <g class="ach-in d1">
-    <text class="ach-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">06</tspan>   ACHIEVEMENTS</text>
+    <text class="ach-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">05</tspan>   ACHIEVEMENTS</text>
     <text class="ach-mono" x="1152" y="46" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#6B4554">ON THE RECORD</text>
   </g>
   <g class="ach-in d2">
@@ -81,7 +81,7 @@
     <rect x=".5" y=".5" width="409" height="257" rx="15.5" fill="none" stroke="#6E1738" stroke-opacity=".2"/>
     <rect class="ach-trace-b" x=".5" y=".5" width="409" height="257" rx="15.5" fill="none" stroke="url(#ach-trace)" stroke-width="1.6" stroke-linecap="round"/>
     <rect x="32" y="0" width="180" height="1" fill="url(#ach-hair)"/>
-    <text class="ach-mono" x="26" y="116" font-size="11.5" letter-spacing="1.2" fill="#941F4D">COLLEGE SYMPOSIUMS · TOP IN 200+ PAPERS</text>
+    <text class="ach-mono" x="26" y="116" font-size="12" letter-spacing="0.8" fill="#941F4D">COLLEGE SYMPOSIUMS · TOP IN 200+ PAPERS</text>
     <text class="ach-serif" x="26" y="156" font-size="27" font-weight="300" fill="#2A0C19">Paper Presentation</text>
     <text class="ach-sans" x="26" y="212" font-size="14" fill="#6B4554">Won paper presentation competitions across 5+</text>
     <text class="ach-sans" x="26" y="233" font-size="14" fill="#6B4554">college symposiums, recognized among 200+ papers.</text>

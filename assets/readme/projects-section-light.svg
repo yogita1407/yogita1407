@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" role="img" aria-labelledby="pj-t pj-d">
-  <title id="pj-t">04 Projects — Projects built with purpose.</title>
+  <title id="pj-t">03 Projects — Projects built with purpose.</title>
   <desc id="pj-d">Pathlight — AI-Powered Personalized DSA Learning Platform. Personal Portfolio Website — modern, responsive personal portfolio website.</desc>
   <defs>
     <linearGradient id="pj-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDF6F8"/><stop offset="1" stop-color="#F5E5EC"/></linearGradient>
@@ -40,7 +40,7 @@
 
   <!-- Heading band -->
   <g class="pj-in d1">
-    <text class="pj-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">04</tspan>   PROJECTS</text>
+    <text class="pj-mono" x="48" y="46" font-size="14" letter-spacing="3" fill="#6B4554"><tspan fill="#941F4D" font-weight="500">03</tspan>   PROJECTS</text>
     <text class="pj-mono" x="1152" y="46" text-anchor="end" font-size="13" letter-spacing="2.4" fill="#6B4554">SELECTED WORK</text>
   </g>
   <g class="pj-in d2">
@@ -101,11 +101,11 @@
         <text class="pj-serif" x="0" y="0" font-size="21" font-weight="300" fill="#2A0C19">AI Tutor</text>
         <text class="pj-sans" x="0" y="19" font-size="12.5" fill="#6B4554">progressive AI-generated hints</text>
 
-        <text class="pj-serif" x="206" y="0" font-size="21" font-weight="300" fill="#2A0C19">LeetCode</text>
-        <text class="pj-sans" x="206" y="19" font-size="12.5" fill="#6B4554">live test case execution</text>
+        <text class="pj-serif" x="198" y="0" font-size="21" font-weight="300" fill="#2A0C19">LeetCode</text>
+        <text class="pj-sans" x="198" y="19" font-size="12.5" fill="#6B4554">live test case execution</text>
 
-        <text class="pj-serif" x="404" y="0" font-size="21" font-weight="300" fill="#2A0C19">Tracking</text>
-        <text class="pj-sans" x="404" y="19" font-size="12.5" fill="#6B4554">personalized practice &amp; progress</text>
+        <text class="pj-serif" x="388" y="0" font-size="21" font-weight="300" fill="#2A0C19">Tracking</text>
+        <text class="pj-sans" x="388" y="19" font-size="12.5" fill="#6B4554">personalized practice &amp; progress</text>
       </g>
       <line x1="0" y1="214" x2="600" y2="214" stroke="#6E1738" stroke-opacity=".14"/>
 
